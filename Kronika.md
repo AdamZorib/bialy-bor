@@ -470,7 +470,7 @@ Niektóre dzieci miały do szkoły w Białym Borze sześć albo siedem kilometr
 
 ### Radni mówią: nie
 
-Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4)
+Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4) Dopiero 20 stycznia 1898 roku, w obecności starosty, uchwalono budowę. Potem poszło o pensję dozorcy rzeźni. Radni chcieli ustalić ją raz na zawsze, inaczej rzeźni miało nie być. Urząd się nie zgodził i kazał zaczynać budowę. Radni postanowili go pozwać. Z Kwidzyna przyszedł telegram: przyjedzie radca i naradzi się z miastem, zanim urząd użyje przymusu. Po długiej i gorącej dyskusji radni w końcu się zgodzili. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
 
 W maju poszło o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy.
 
@@ -487,6 +487,14 @@ W sobotę 18 grudnia 1897 roku pewna kobieta z sąsiedniej wsi Stepień dała
 ### Z tęsknoty
 
 W Białym Borze był sąd, a przy nim areszt. W sierpniu 1897 roku uciekł stamtąd wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Zatęsknił za rodzicami, którzy mieszkali w [Koczale](https://adamzorib.github.io/koczala/). [179](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
+
+### Zamknięta szkoła
+
+W sierpniu 1898 roku w Białym Borze zachorowało na odrę ponad 260 uczniów. Landrat, czyli starosta, kazał zamknąć szkołę. Chorowali też starsi. Do połowy miesiąca zmarła jedna osoba. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
+
+### Naruszone listy
+
+Jesienią 1898 roku w Białym Borze od dawna mówiono, że listy przychodzą naruszone. Ktoś doniósł o tym dyrekcji poczty w Bydgoszczy. Przyjechał inspektor i przesłuchał pracowników poczty i mieszkańców. Zebrał tyle dowodów przeciw kierownikowi poczty Wegnerowi, że ten sam zrezygnował. Zwolniono też listonosza Kanthacka młodszego, za różne przewinienia w służbie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) Co dokładnie zrobili, gazeta nie napisała.
 
 ### Drugi raz
 
@@ -923,6 +931,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 VIII 1895** — Pogrzeb kanoniera. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1)
 
 **V 1897** — Radni postanawiają pozwać urząd o siódmą klasę. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4)
+
+**VIII 1898** — Po długim sporze radni zgadzają się na rzeźnię. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
+
+**VIII 1898** — Odra. Szkoła zamknięta. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
+
+**jesień 1898** — Kierownik poczty rezygnuje po kontroli. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8)
 
 **IV 1900** — Dwa napady na synagogę w jednym miesiącu. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798)
 
@@ -1861,6 +1875,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 214. [„Der Gesellige”, Grudziądz, nr 293, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4) · DE  
    Wiadomość z Białego Boru z 12 grudnia: hala gimnastyczna i odmowa — Odczyt ze skanu · XII 2026
+
+215. [„Der Gesellige”, Grudziądz, nr 201, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1) · DE  
+   Wiadomość z Białego Boru z 25 sierpnia: spór o budowę rzeźni — Odczyt ze skanu · XII 2026
+
+216. [„Der Gesellige”, Grudziądz, nr 190, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4) · DE  
+   Wiadomość z Białego Boru z 14 sierpnia: odra — Odczyt ze skanu · XII 2026
+
+217. [„Der Gesellige”, Grudziądz, nr 262, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) · DE  
+   Wiadomość z Białego Boru z 5 listopada: kontrola na poczcie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
