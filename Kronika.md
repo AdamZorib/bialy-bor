@@ -278,11 +278,11 @@ Zabawa była niebezpieczna. Bednarz Braasch dostał lancą w pierś. Żydowski 
 
 Potem wszyscy się uściskali. W leśnej dolinie zwanej „Ort” czekały stoły z winem, piwem i wódką. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Opisał to po latach Karl Ruß, wnuk aptekarza ze sztandarem. Urodził się dopiero w 1833 roku. [180](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/) To zatem rodzinna opowieść, nie relacja świadka.
 
-Miejsce łatwo znaleźć. Folusz jest na mapie z 1936 roku, na wąskim przesmyku między jeziorami, które dziś nazywają się Łobez i Cieszęcino. Las obok ma podpis „Ort”. [170](https://igrek.amzp.pl/TK25_2167) [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
+Miejsce łatwo znaleźć. Folusz jest na mapie z 1936 roku, na wąskim przesmyku między jeziorami, które dziś nazywają się Łobez i Cieszęcino. Las obok ma podpis „Ort”. [170](http://igrek.amzp.pl/TK25_2167) [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
 
 ![Gdzie leżał Paryż](assets/paryz-mapa.webp)
 
-Folusz („Walkmühle”) między dwoma jeziorami i las „Stadt-Ort-Wald” na mapie z 1936 roku. Tu toczyła się bitwa i tu czekały stoły. [170](https://igrek.amzp.pl/TK25_2167) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+Folusz („Walkmühle”) między dwoma jeziorami i las „Stadt-Ort-Wald” na mapie z 1936 roku. Tu toczyła się bitwa i tu czekały stoły. [170](http://igrek.amzp.pl/TK25_2167) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
 
 ![Paryż po latach](assets/folusz.webp)
 
@@ -1072,19 +1072,19 @@ Stał tu kościół ewangelicki z 1871 roku. Spłonął w 1945 roku. [69](ht
 
 ### Kąpielisko (Badeanstalt)
 
-Jezioro Ławiczka. Około 1930 roku miasto urządziło tu nowe kąpielisko. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](https://igrek.amzp.pl/TK25_2167)
+Jezioro Ławiczka. Około 1930 roku miasto urządziło tu nowe kąpielisko. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](http://igrek.amzp.pl/TK25_2167)
 
 ### Schronisko (Jugendherberge)
 
-Dawny wiatrak na wzgórzu, od 1927 roku nocleg dla młodzieży. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](https://igrek.amzp.pl/TK25_2167)
+Dawny wiatrak na wzgórzu, od 1927 roku nocleg dla młodzieży. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](http://igrek.amzp.pl/TK25_2167)
 
 ### Tartak (Sägewerk)
 
-Na mapie ma skrót „S.W.”. [170](https://igrek.amzp.pl/TK25_2167) W 1909 roku zbankrutowała tutejsza firma tartaczna Bütow i Grönke. Była winna ponad dwieście tysięcy marek. Czy to ten tartak, nie wiemy. [68](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171)
+Na mapie ma skrót „S.W.”. [170](http://igrek.amzp.pl/TK25_2167) W 1909 roku zbankrutowała tutejsza firma tartaczna Bütow i Grönke. Była winna ponad dwieście tysięcy marek. Czy to ten tartak, nie wiemy. [68](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171)
 
 ### Zatoka (Flake)
 
-Początek jeziora Bielsko. Tu wpada struga, która płynie przez miasto. [170](https://igrek.amzp.pl/TK25_2167)
+Początek jeziora Bielsko. Tu wpada struga, która płynie przez miasto. [170](http://igrek.amzp.pl/TK25_2167)
 
 ### Półwysep (Borwel)
 
@@ -1613,7 +1613,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 169. [„Student”, luty 1985 (pismo ukraińskich studentów w Kanadzie)](https://archive.org/details/student1985febru1784unse) · EN  
    Popularny chór „Werchowyna” z Białego Boru wśród zespołów festiwalu w Sopocie, 1983. — Tekst rozpoznany maszynowo · XII 2026
 
-170. [Meßtischblatt 1∶25 000, arkusze 2167 Baldenburg, 2067 Falkenhagen i 2066 Gr. Karzenburg, 1936](https://igrek.amzp.pl/TK25_2167) · MAPA  
+170. [Meßtischblatt 1∶25 000, arkusze 2167 Baldenburg, 2067 Falkenhagen i 2066 Gr. Karzenburg, 1936](http://igrek.amzp.pl/TK25_2167) · MAPA  
    Miasto, jeziora, folusz, dworzec. Mapa okolicy jest złożona z tych arkuszy i z sąsiednich. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 171. [OpenStreetMap, mapa Białego Boru i okolicy](https://www.openstreetmap.org/#map=15/53.8986/16.8378) · MAPA  
