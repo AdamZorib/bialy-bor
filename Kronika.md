@@ -506,6 +506,10 @@ W 1907 roku gimnazjum w Szczecinku wydrukowało spis dawnych maturzystów i 
 
 Paul Strömer, syn sekretarza sądowego, też poszedł do sądu. Pracował w rodzinnym mieście. [196](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63)
 
+### Pieniądze ze szkolnej kasy
+
+W szkole miejskiej działała kasa oszczędności, do której dzieci wpłacały pieniądze. Pilnował jej rektor Gustav Stemmer, czyli kierownik szkoły. W czerwcu 1907 roku stanął przed sądem w Chojnicach. Oskarżono go, że wziął dla siebie 579 marek i 93 fenigi. Dostał cztery miesiące więzienia. [203](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
+
 ### Letnie mieszkanie w Paryżu
 
 Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. Łóżko kosztowało markę i dwadzieścia fenigów. „Las z dwóch stron dochodzi do miasta”, zachęcał. Można też było wynająć letnie mieszkanie w lesie. Gdzie? W dawnym foluszu. [75](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) Najpewniej w tym samym, który w 1815 roku udawał Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Miasto miało już wtedy własną gazetę, „Baldenburger Anzeiger”. Wychodziła od 1902 roku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
@@ -893,6 +897,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1906** — Płonie hotel Oesterreicha. [199](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592164/page/n1)
 
 **3 XII 1906** — W nocy płonie osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
+
+**VI 1907** — Rektor szkoły skazany za pieniądze ze szkolnej kasy oszczędności. [203](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
 
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
@@ -1781,6 +1787,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 202. [Thorner Zeitung, 7 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1) · DE  
    Wiadomość z 5 grudnia o nocnym pożarze stodół i budynków gospodarczych. — Odczyt ze skanu · XII 2026
+
+203. [Thorner Zeitung, 9 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1) · DE  
+   Wiadomość z sądu w Chojnicach o szkolnej kasie oszczędności w Białym Borze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
