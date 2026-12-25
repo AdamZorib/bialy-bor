@@ -474,6 +474,24 @@ Pod koniec miesiąca napastnicy weszli przez okna do środka. Odłamali ramiona 
 
 W marcu 1901 roku przez dwadzieścia pięć minut padały na miasto krople koloru gliny. Był to pył z północnej Afryki. Spadł wtedy na pół Europy. [92](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
 
+### Lato w foluszu
+
+Fritz Römer, nauczyciel, już wcześniej przyjeżdżał nad tutejsze jeziora. Latem 1905 roku zamieszkał w foluszu, w lesie między Łobezem a Cieszęcinem. Pisał, że jest tu samotnie i cicho. Kto lubi piękną przyrodę, musi to miejsce pokochać. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+Roślin chciał szukać tylko przy okazji. Napisał jednak do Królewca po książki. Doktor Abromeit odpowiedział, że wcześniejsze badania pominęły właśnie tę część powiatu. Zaproponował, żeby zbadał ją Römer. Zajęło to czas od 10 do 25 lipca. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+Zaczął od kąpieli. W małych jeziorach na zachód od folusza woda była czysta, a dno piaszczyste. Po kilku krokach stanął na roślinach. Brzeżyca pokrywała dno jak dywan. Dokąd sięgała, nie sprawdził, bo nie miał łodzi. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+![Zaproszenie do kąpieli](assets/kapiel-1905.webp)
+
+Początek opisu trzech małych jezior. „Piaszczyste dno i czysta woda zapraszały do kąpieli”, pisze Fritz Römer. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+Rybak opowiedział mu, że trzy lata wcześniej brzeżyca rosła jeszcze w sąsiednim jeziorze. Gęsi chętnie ją jadły. Teraz stała tam moczarka, wysoka na człowieka. W Łobezie też się rozrosła. Miejscami łódź ledwo przez nią szła. A w 1900 roku duże części jeziora były jeszcze białe od kwiatów włosienicznika. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+Römerowi opowiadano, że w lesie „Keil” aptekarze zbierali kiedyś zioła. Na stromym brzegu Cieszęcina kwitła żółta naparstnica. Römer sądził, że nikt jej prędko nie zniszczy. Z alejki nie było jej widać, a od wody trudno było do niej dojść. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+Był też na górze Burgwall, 239 metrów, na skraju lasu Schönberg. Zobaczył stamtąd gołym okiem wieżę kościoła w [Człuchowie](https://adamzorib.github.io/czluchow/#widok1905). To około 46 kilometrów. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
 ### Co robili w 1907 roku
 
 W 1907 roku gimnazjum w Szczecinku wydrukowało spis dawnych maturzystów i dopisało, co robią. Byli wśród nich chłopcy z Białego Boru. Karl Kapitzke, syn miejskiego skarbnika, był emerytowanym inspektorem budowlanym w Tylży. [192](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n29) Louis Rothenberg, syn kupca, z żydowskiej rodziny, był adwokatem w Gdańsku. [193](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50) Paul Mühlenbach leczył w Dreźnie, a Karl Grönke, syn właściciela tartaku, w Erkner pod Berlinem. [194](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) [195](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n62)
@@ -860,6 +878,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1900** — Dwa napady na synagogę w jednym miesiącu. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798)
 
+**10–25 VII 1905** — Fritz Römer bada rośliny nad jeziorami. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
 **1932** — Pięćset pięćdziesiąt lat miasta. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
@@ -1007,6 +1027,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Lichtfuß** — młynarz od mostu
 
 **Kohls, Friedländer, Blumenthal, Scheffler** — kupcy, około 1885 roku
+
+**Fritz Römer** — nauczyciel i botanik, 1905 rok
 
 **Georg Maercker** — generał, urodzony w mieście
 
@@ -1725,6 +1747,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 196. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63) · DE  
    S. 62: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+197. [F. Römer, Ergebnis der botanischen Durchforschung des nordwestlichen Teiles des Kreises Schlochau in Westpreußen, w: Jahres-Bericht des Preußischen Botanischen Vereins](https://archive.org/details/jahresbericht00veregoog/page/n45) · DE  
+   S. 34–42: badania od 10 do 25 lipca 1905 roku. S. 34: letnie mieszkanie w foluszu. S. 35: Burgwall i widok na Człuchów, kąpiel, rybak. S. 36: moczarka w Łobezie. S. 37: las „Keil”, naparstnica. Rok wynika z tekstu: ostatni pobyt „przed pięcioma laty”, w lipcu 1900. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
