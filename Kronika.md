@@ -246,6 +246,8 @@ Czy miasto było gotowe na następny ogień? Nie miało metalowej sikawki. Miejs
 
 Dwa lata wcześniej burmistrz Sorgatz napisał do samego Fryderyka II. Prosił o posadę inspektora soli w Chojnicach. Król odpowiedział z Poczdamu 1 kwietnia 1775 roku. O ile pamiętał, miejsce dostał już pewien kapitan zwolniony z wojska. Gdyby jednak było wolne, urzędnicy z Kwidzyna mieli mu napisać, co sądzą o tej prośbie. [41](https://www.digitale-sammlungen.de/de/view/bsb11426660?page=132) Co było z Sorgatzem dalej, nie wiemy.
 
+Więcej wiemy o jego synu. George Carl Ludwig urodził się w Białym Borze 7 sierpnia 1773 roku i chodził do gimnazjum w Szczecinku. W 1789 roku na publiczny egzamin napisał pracę o tym, skąd się bierze deszcz. Sześć lat później zapisał się na prawo we Frankfurcie nad Odrą. [189](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n25)
+
 ### W potocznej mowie Bal
 
 W 1783 roku mieszkało tu 815 osób. Prawie wszyscy byli luteranami. Było kilku katolików i sześć rodzin żydowskich. Pięć lat wcześniej król dał na odbudowę cztery tysiące [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86)
@@ -334,6 +336,10 @@ Syn aptekarza z Białego Boru, który opisał rybitwy i „zdobycie Paryża”
 
 Rabin Klein pisze, że 6 października poświęcił w mieście nową synagogę. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686)
 
+### Trzydzieści talarów za wiersz
+
+Johann August Wahrendorff był synem żandarma z Białego Boru. Jeszcze jako uczeń gimnazjum w Szczecinku napisał wiersz na hołd dla króla Fryderyka Wilhelma IV i dostał za niego od króla trzydzieści talarów. Szkoła wydrukowała tę wiadomość w 1842 roku. Kiedy dwa lata później Johann zdawał maturę, jego ojciec już nie żył. Został pastorem w Anklam. Umarł 15 stycznia 1893 roku, w swoje siedemdziesiąte urodziny. [190](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n26) Samego wiersza nie znamy.
+
 ### Święci bez ubrań
 
 W połowie XIX wieku na Pomorzu szerzyły się nowe ruchy religijne. W Bobolicach i Białym Borze niektórzy wierni uznali, że są już tak święci, iż nie potrzebują ubrania. Kilku mężczyzn wyszło nago na ulicę. Policja zabroniła. Spróbowali jeszcze raz. [33](https://www.digitale-sammlungen.de/de/view/bsb10449560?page=175) W którym z dwóch miast, autor nie napisał. Pisał o nich niechętnie, więc lepiej mu do końca nie wierzyć.
@@ -373,6 +379,8 @@ W styczniu 1871 roku Prusacy bili się z Francuzami pod Dijon. Niemiecki kape
 W tym samym pułku służyli sąsiedzi. Kapelan zapisał też żołnierzy z Czarnego, [Biskupnicy](https://adamzorib.github.io/biskupnica/), Nowej Wsi i [Sokola](https://adamzorib.github.io/sokole/). [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
 
 Zapisał też inną historię z tego pułku. Pruski żołnierz i Francuz ranili się nawzajem. Prusak zobaczył, że z Francuzem jest gorzej. Podczołgał się, opatrzył najpierw jego, potem siebie i przykrył ich obu kocem. Leżeli tak całą dobę. Francuz szukał go później po szpitalach, żeby podziękować. Nie znalazł. [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) Nazwiska tego żołnierza nie znamy i nie wiemy, skąd był.
+
+Rudolf Michler, urodzony w Białym Borze 3 czerwca 1837 roku, nie doczekał nawet tej zimy. Zginął jako porucznik 21 października 1870 roku pod Malmaison koło Paryża, w chwili gdy zdobywano dwa działa. [191](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n36)
 
 ### Burmistrz z piosenki
 
@@ -465,6 +473,12 @@ Pod koniec miesiąca napastnicy weszli przez okna do środka. Odłamali ramiona 
 ### Żółty deszcz
 
 W marcu 1901 roku przez dwadzieścia pięć minut padały na miasto krople koloru gliny. Był to pył z północnej Afryki. Spadł wtedy na pół Europy. [92](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
+
+### Co robili w 1907 roku
+
+W 1907 roku gimnazjum w Szczecinku wydrukowało spis dawnych maturzystów i dopisało, co robią. Byli wśród nich chłopcy z Białego Boru. Karl Kapitzke, syn miejskiego skarbnika, był emerytowanym inspektorem budowlanym w Tylży. [192](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n29) Louis Rothenberg, syn kupca, z żydowskiej rodziny, był adwokatem w Gdańsku. [193](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50) Paul Mühlenbach leczył w Dreźnie, a Karl Grönke, syn właściciela tartaku, w Erkner pod Berlinem. [194](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) [195](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n62)
+
+Paul Strömer, syn sekretarza sądowego, też poszedł do sądu. Pracował w rodzinnym mieście. [196](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63)
 
 ### Letnie mieszkanie w Paryżu
 
@@ -1687,6 +1701,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 188. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 2, sprawozdanie za rok 1888/89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) · DE  
    S. 13: zaraza raków w Prusach Zachodnich od 1883 roku. — Odczyt ze skanu · XII 2026
+
+189. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n25) · DE  
+   S. 24: album uczniów gimnazjum, wpis z 1789 roku. — Odczyt ze skanu · XII 2026
+
+190. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n26) · DE  
+   S. 25: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+191. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n36) · DE  
+   S. 35: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+192. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n29) · DE  
+   S. 28: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+193. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50) · DE  
+   S. 49: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+194. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) · DE  
+   S. 58: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+195. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n62) · DE  
+   S. 61: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+196. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63) · DE  
+   S. 62: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
