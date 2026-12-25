@@ -1,0 +1,1657 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## 1382–1466 · Miasto na końcu krzyżackiego państwa
+
+Biały Bór leży między jeziorami, przy starej granicy z Pomorzem. Krzyżacy dali mu prawa miejskie najpewniej pod koniec 1382 roku. Przez następne lata miasto najwięcej kłopotów miało z sąsiadami zza tej granicy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+### Nie od boru
+
+Dziś nazwa brzmi jak opis lasu. Dawniej było inaczej. Ksiądz Paul Panske, badacz tutejszych dokumentów, uważał, że wszystko zaczęło się od wody. Do jeziora Bielsko wpada struga, którą nazywano Białą. Od niej jezioro w 1395 roku nazywało się Belitzk, a miasto było „grodem nad białą wodą”. Tak samo sąsiednie Czarne wzięło nazwę od czarnej rzeki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Niemiecki Baldenburg i polski Biały Bór mają więc wspólny początek. Ludzie z okolicy mówili krótko: „die Bal”. W 1921 roku Panske słyszał to jeszcze na co dzień. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W tej kronice piszemy Biały Bór także o dawnym Baldenburgu.
+
+### Dom przed miastem
+
+Krzyżacy mieli tu dom, w którym mieszkał ich urzędnik. Po niemiecku nazywał się „Pfleger”, czyli opiekun. Polscy historycy piszą o nim: prokurator. Zarządzał okolicą i podlegał [komturowi](https://adamzorib.github.io/czarne/slownik.html#komtur) z [Człuchowa](https://adamzorib.github.io/czluchow/). W spisie zapasów dom pojawia się po raz pierwszy 16 października 1383 roku. Było w nim dwanaście i pół worka zboża. Rok wcześniej spis jeszcze go nie wymienia. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Gdzie stał? Nie wiemy. Stara opowieść wskazuje półwysep na jeziorze Bielsko, mniej więcej kilometr za miastem. W ziemi leżały tam kawałki cegieł. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) Około 1932 roku burmistrz Döse kazał kopać. Śladów domu nie znaleziono. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+### Miasto z dwoma początkami
+
+Najstarszy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej), którego treść znamy, ma datę 17 czerwca 1395 roku. Wielki mistrz Konrad von Jungingen wystawił go w swoim dworze w Czarnem. Prosili o to burmistrz, rada i „cała gmina”. Dokument nie zakładał miasta. Odnawiał przywilej, który „przed trzynastu laty” dał poprzednik mistrza, Konrad Zöllner. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Trzynaście lat wcześniej był rok 1382. Zöllner rządził od 2 października, więc miasto powstało najpewniej pod koniec tego roku. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Pierwszy dokument zaginął. Nowy wspomina też o jakimś sporze, ale nie mówi, o co poszło. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Unsir stat Baldenburg”](assets/przywilej1395.webp)
+
+Początek przywileju w druku z 1921 roku. Wielki mistrz odnawia dokument, który miasto dostało „przed trzynastu laty”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Trzy łódki
+
+Miasto dostało 150 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Sto z nich płaciło czynsz: pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) i dwie kury z każdej, na świętego Marcina. Dwanaście wolnych włók miał wójt, sześć proboszcz. Trzydzieści dwie były wspólne. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Trzy jeziora Krzyżacy zostawili sobie. Zrobili jednak wyjątek. Proboszcz, wójt i rada mogli mieć po jednej łódce i łowić małymi sieciami „na potrzeby swojego stołu”. Mieszczanie mogli zbierać w krzyżackich lasach leżące drewno, „jak daleko zdołają je przywieźć”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Była też łaźnia. Czynsz z niej dzielono na trzy części: dla Krzyżaków, wójta i miasta. Były ławy, na których sprzedawali piekarze, rzeźnicy i szewcy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) O szewcach z Białego Boru jeszcze usłyszymy.
+
+### Claws o dziwnym nazwisku
+
+W 1397 roku tutejszy urzędnik Heinrich Krischwitz był świadkiem założenia wsi Neufeld, dziś przy Brzeźnicy. Dostał ją człowiek zapisany jako Claws Czeensnyder, czyli „obcinacz palców u nóg”. Panske przypuszczał, że był to ktoś, kto usuwa odciski. Ziemia była licha. Przez siedem lat osadnicy nic nie płacili. Potem mieli dawać z łanu pół grzywny, dwie kury i trzy dni pracy. Zboża chciano od nich tylko korzec z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Czynsz za ziemię, której nie było
+
+W 1408 roku miasto dostało trzeci przywilej. Skąd ta potrzeba? Są dwie odpowiedzi. Hans Jakob Schmitz, który napisał książkę o mieście, tłumaczył to tak: Krzyżacy brali czynsz za 150 włók, a okazało się, że tylu włók nie ma. Mieszczanie poprosili o poprawkę. Od tej pory liczono 127. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) Friedrich August Voßberg pisał w 1843 roku, że miasto spłonęło i trzeba było odnowić papiery. [7](https://www.digitale-sammlungen.de/de/view/bsb11755942?page=267) Samego dokumentu z 1408 roku nie widzieliśmy. W 1664 roku powoływali się na niego urzędnicy króla. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Wieś dla proboszcza
+
+10 sierpnia tego samego roku wielki mistrz Ulrich von Jungingen dał proboszczowi Peterowi Malzanowi całą wieś Bischofthum, czyli Biskupice. Miała sześćdziesiąt włók. Proboszcz dostał nawet prawo sądzenia i nikt nie miał mu się w to wtrącać. Tekst znamy z późniejszych odpisów. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Długo się tym nie cieszono. W opisie granicy z 1438 roku Biskupice są już po drugiej stronie. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10101_300.202089289/page/n55/mode/1up)
+
+### Dwa skojce
+
+W Wielkim Poście 1409 roku wielki mistrz jechał przez te strony. Jego skarbnik zapisywał każdy wydatek. W wiosce między Białym Borem a Czarnem położono na tacę z ofiarami dwa [skojce](https://adamzorib.github.io/czarne/slownik.html#skojec). [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Nazwy wioski nie podał.
+
+### Przed Bożym Narodzeniem
+
+W lipcu 1410 roku Krzyżacy przegrali pod Grunwaldem. 29 sierpnia król Władysław Jagiełło zapisał Biały Bór, razem z kilkoma innymi miastami, księciu słupskiemu Bogusławowi. [16](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=335)
+
+Najgorsze przyszło w grudniu. Przed Bożym Narodzeniem na miasto napadli ludzie z księstwa słupskiego. „Miasto Baldinburg całe spalone, a także kościół z całym sprzętem kościelnym”, zapisali Krzyżacy w spisie szkód. Zabito dziesięciu mężczyzn. Ośmiu albo dziewięciu porwano. Zabrano dzwon, całe bydło i sprzęty. Mieszczanie policzyli stratę stu gospodarstw na siedem tysięcy grzywien. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+To spis pokrzywdzonych, więc sumy mogą być zawyżone. Dokumenty z krzyżackiego archiwum wydał w 1930 roku Bernhard Schmid. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+![„Miasto razem z kościołem”](assets/spalenie1410.webp)
+
+Spis szkód po napadzie sprzed Bożego Narodzenia, w druku z 1930 roku. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+### „Ręką i ustami”
+
+Krzyżacy zapisali też, kogo uważają za winnego. Rycerz Claus Kameke wziął miasto w opiekę. Przyrzekł to mieszczanom „na honor i wierność”, „ręką i ustami”. Biedni ludzie mu zaufali. Potem Peter Glasenapp, książęcy wójt z Bobolic, napadł bez ostrzeżenia i spalił miasto. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Czy Kameke zdradził, czy tylko nie pomógł? Znamy skargę jednej strony. Odpowiedzi Kamekego nie znamy.
+
+### Kto komu ukradł konia
+
+Na tym się nie skończyło. Z lat 1411–1413 została lista okradzionych. To najstarsze nazwiska mieszczan, jakie mamy. Jacob Becker, Burkart Senger, Hannus Botcher, Hannos Weyner, Stelczer, kobieta zapisana jako „Reynkissche”. Sengerowi zabrano trzy konie razem z wozem. Zrobił to sołtys „von der Kuddow”, znad Gwdy albo ze wsi Gwda, ze swoimi chłopami. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Swantosch Redwan musiał odkupić od Glasenappa własne woły. Zapłacił dwadzieścia grzywien pomorskiej monety, a zwierzęta były warte osiem grzywien pruskich. To dwie różne monety, więc nie wiemy, czy przepłacił. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+![Kto komu ukradł konia](assets/konie1411.webp)
+
+Lista okradzionych mieszczan. Przy prawie każdym zapisano, co stracił i kto to zabrał. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+### Prokurator idzie po śladach
+
+Ta historia nie ma daty. Schmid umieścił ją między 1420 a 1450 rokiem. W wigilię Wniebowstąpienia ktoś ukradł prokuratorowi z Białego Boru trzy konie z pastwiska i pobił parobków. Prokurator ruszył ze swoimi ludźmi po śladach. Doszedł do dworu Eynwalta Bonina i znalazł tam włócznię, którą zabrano jego parobkom. Schwytał Bonina i drugiego człowieka. Bonina puścił na słowo. Z drugim ruszył do Szczecinka, żeby poskarżyć się na swoją krzywdę. Przodem wysłał posłańca z prośbą o bezpieczny przejazd. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Szczecinecczanie zatrzymali posłańca, a prokuratora napadli w polu i odebrali mu więźnia. Musiał też zwolnić Bonina z zarzutu, jeśli chciał „żywy i zdrowy” wrócić do domu. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+### Dąb i miecze
+
+Granicy z księstwem słupskim pilnowały drzewa. Opis z 1438 roku, wypisany ze starszego dokumentu, prowadzi od sosny z wyciętym rogiem do drzewa, w którym wyrąbano miecz i tarczę. Dalej linia biegnie „do dębu przy Baldenburgu”, a stamtąd prosto do mieczy przy drodze do Bobolic. [25](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Prawie pięćset lat później historycy pokłócili się o ten dąb. Czy rósł pod samym miastem, czy daleko, przy ostatnich gospodarstwach? [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10101_300.202089289/page/n55/mode/1up)
+
+### Dom, który nie zarabiał
+
+W 1415 roku w krzyżackim domu leżało sześć strzelb na ołowiane kule i worek prochu. W 1433 roku spis nie wymienia tu nic. Cztery lata później spisano cztery kusze, dwie strzelby, dwie krowy i dwa woły. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Dom był za drogi. W 1443 roku prokurator zebrał z czynszów i zboża niecałe pięćdziesiąt grzywien, a wydał ponad dziewięćdziesiąt osiem. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Trzy lata później miasto zapłaciło mniej, niż powinno, bo część ziemi albo domów stała pusta. Prokurator miał trzy konie i zbroję na jednego człowieka. [13](https://doi.org/10.15762/ZH.2017.38)
+
+### Miasto zamiast pieniędzy
+
+W 1454 roku wybuchła wojna trzynastoletnia. Krzyżakom szybko zabrakło pieniędzy na wojsko. 27 lutego 1455 roku wielki mistrz oddał „nasze miasto i zamek Balde” dwóm rycerzom, Antoniemu von der Osten i Kordowi Glasenappowi. Mieli je trzymać, dopóki nie dostaną zapłaty za służbę. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Czterdzieści pięć lat wcześniej to właśnie Glasenapp z Bobolic spalił Biały Bór. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+Rok później obaj pisali do wielkiego mistrza, że ponieśli w jego służbie wielkie straty i potrzebują pieniędzy. W 1457 roku Kord skarżył się na krzyżackich najemników z Chojnic. Zrobili mu szkodę, a do tego z niego drwili. Drwina, pisał, bolała bardziej. Zimą 1459 roku od ponad dziesięciu tygodni leżał chory na kamienie. Prosił, żeby lekarz mistrza przysłał mu lekarstwo, i to szybko. [26](https://www.digitale-sammlungen.de/de/view/bsb11736307?page=48)
+
+Miasto zastawiono też po drugiej stronie frontu. 19 lipca 1460 roku król Kazimierz Jagiellończyk zapisał za dług Włodkowi z Danaborza kilka miast i prawie czterdzieści wsi. Biały Bór też był na liście. Przy Chojnicach, Czarnem i Debrznie król zaznaczył, że trzyma je wróg. O Białym Borze tego nie napisał. [175](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
+## 1466–1772 · Królewskie miasteczko
+
+W 1466 roku miasto przeszło do Królestwa Polskiego. Przez trzysta lat król oddawał je starostom, a mieszczanie szyli buty, robili sukno i modlili się po luterańsku. O tym czasie najwięcej powiedzieli królewscy urzędnicy, którzy przyjechali tu w 1664 roku i zapisali wszystko. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Osiem dni po pokoju
+
+Pokój toruński podpisano 19 października 1466 roku. Osiem dni później król Kazimierz Jagiellończyk oddał Biały Bór w zastaw czterem Pomorzanom, za czterysta florenów. Potem trzymali go między innymi Kasper i Piotr Knuthowie. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Zmienił się władca, ale zwyczaj został ten sam. Komu władca był winien pieniądze, ten dostawał miasto.
+
+### Bialbork
+
+W czerwcu 1498 roku król zgodził się, żeby Jakub z Glinek wykupił te dobra. Pisarz w Krakowie zapisał w królewskiej księdze: „Hamersteyn et Bialbork”. [18](http://agadd2.home.net.pl/metrykalia/MK/0016/PL_1_4_1-016_0219.html) Jeszcze starsza jest nazwa „Byalborg” w dokumencie z 1460 roku, ale znamy go tylko z późniejszego odpisu. [175](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
+Później pisano Bialborg, Bialbork, „starostwo białemburskie”, Białembork. [19](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html) [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [22](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) Nikt nie myślał o borze. W nazwie był „biały gród”. Skąd więc las? Dowiemy się w rozdziale o 1946 roku. Zaczęło się od jednego znaku zapytania.
+
+### Nadane, odebrane i nadane znowu
+
+Feliks Konarski od młodości służył na dworze Zygmunta Augusta. Dostał za to dwa starostwa, Czarne i Biały Bór. Potem nowe prawa kazały takie dobra królowi oddawać. W 1567 roku król dał mu je więc jeszcze raz. Nie chciał, żeby Konarski został „całkiem opuszczony i bez nagrody”. [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
+
+Tym razem dostali je oboje, Feliks i jego żona Barbara, do końca życia. Czwartą część dochodu mieli oddawać państwu. [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
+
+Konarski chciał jeszcze ziemi Linow, która należała do biskupów z Kamienia Pomorskiego. Biskupem był wtedy pomorski książę Jan Fryderyk. Na jego dwór Konarski wysłał z prośbą tutejszego proboszcza, Joachima Schmidta, i szlachcica Marcina Zartena. Po śmierci męża wdowa zaczęła mierzyć tę ziemię, a podobno także sprowadzać osadników. W 1577 roku następny biskup, książę Kazimierz, poskarżył się na nią królowi. [176](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
+
+![„Hamerstein et Bialbork”](assets/bialbork1567.webp)
+
+Pisarz Zygmunta Augusta wpisuje do królewskiej księgi nadanie dla Feliksa Konarskiego. [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
+
+### Osiemdziesiąt jeden domów
+
+W 1570 roku zapisano, od czego miasto płaci podatek. Było dwadzieścia osiem domów w rynku i pięćdziesiąt trzy przy ulicach. Był też tartak i młyn z jednym kołem. W sąsiedniej Białej ogień zniszczył niedawno czternaście z trzydziestu łanów. [12](https://jbc.bj.uj.edu.pl/dlibra/publication/798568)
+
+### Panna z pieczęci
+
+Na miejskiej pieczęci z początku XVI wieku stoi dziewczyna. Ma wieniec na głowie i kwiat w ręce. [7](https://www.digitale-sammlungen.de/de/view/bsb11755942?page=267) Kto to jest, dokumenty nie mówią. Powstała więc opowieść. Wydrukowano ją w 1837 roku. [82](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
+
+Okolicą rządziła piękna Hulda. Kochała grę w piłkę i chciała wyjść za mąż tylko za kogoś, kto ją w tej grze pokona. Udało się to jednemu rycerzowi. Na pamiątkę zbudował miasto i nazwał je „Bal de Hulde”. [82](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) To legenda. Miała wyjaśnić nazwę, której już nikt nie rozumiał. W późniejszym herbie panna zamiast kwiatu trzyma piłkę. Może to ślad tej opowieści. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) [72](https://commons.wikimedia.org/wiki/File:Siegelmarke_Magistrat_Baldenburg_W0309649.jpg)
+
+![Panna z kwiatem](assets/pieczec.webp)
+
+Pieczęć miasta na rycinie z 1843 roku. Napis: BALDEN BORCH. Rok 1394 dopisał wydawca. [7](https://www.digitale-sammlungen.de/de/view/bsb11755942?page=267)
+
+### Student w Rostocku
+
+Latem 1611 roku na uniwersytet w Rostocku zapisał się „Iacobus Ferraeus Baldenburgensis”, Jakub z Białego Boru. [27](https://www.digitale-sammlungen.de/de/view/bsb11626548?page=26) To najstarszy student z miasta, jakiego znaleźliśmy. Więcej o nim nie wiemy.
+
+### Strzał przed ołtarzem
+
+Mieszczanie zostali luteranami. Niemieckie zestawienie, oparte na książce Schmitza, podaje rok 1560. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Dokumentu z tą datą nie widzieliśmy. Pastorem w latach 1614–1619 miał być Johann Wordelmann. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) Inny dawny pastor, Samuel, zmarł około 1632 roku. Starzy ludzie pamiętali, że był tu bardzo długo. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711) Modlono się w ratuszu. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) W 1645 roku król zwołał do Torunia rozmowę katolików z protestantami. Pod luterańskim wyznaniem wiary podpisano się tam także w imieniu Białego Boru. Zrobił to teolog z Gdańska. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711)
+
+O kościół był spór. W 1887 roku konserwator zabytków zapisał, co opowiadano w parafii: w 1640 roku ostatniego katolickiego proboszcza zastrzelono przed ołtarzem. Pokazywano nawet czerwony ornat, w którym miał zginąć. [9](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Schmitz też pisał o gwałtownej śmierci księdza. Nie chciał on oddać kościoła luteranom. Miasto musiało za to odpokutować. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+„Ostatni” ten proboszcz jednak nie był. W 1664 roku katolicki pleban nadal dostawał od miasta pieniądze. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Kobiety oskarżone o czary
+
+Schmitz wspomniał jeszcze o jednej sprawie. Miejski sąd skazał kilka kobiet jako czarownice i spalono je. Za to także miasto „musiało pokutować”. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) Imion ani dat w krótkim artykule nie podał. Są może w jego książce, której nie udało nam się znaleźć.
+
+### „Zamku żadnego nie masz”
+
+13 listopada 1664 roku przyjechali urzędnicy króla. O siedzibie starosty napisali krótko: „Zamku żadnego w tym starostwie nie masz”. [Starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) miał tylko drewniany dwór w Białej. Trzecia strona była niedokończona, a dachy z gontów, ułożone „w karpiową łuskę”, trzeba było naprawić. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Okolica podnosiła się po wojnach ze Szwedami. W Białej było kiedyś czternastu gospodarzy. Teraz tylko trzech miało własne konie i woły do pracy, innym bydło dał starosta. W Trzmielewie z siedmiu zostało dwóch. W mieście siedem włók leżało odłogiem. Na folwarku starosty grochu siano tylko tyle, ile trzeba, „bo się też bardzo słaby rodzi”. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Miasto też było zniszczone. Urzędnicy zapisali, że „patrząc na wielką ruinę miasteczka tego”, którą zrobiły wojna i „ustawiczne przechody żołnierskie”, zmniejszają daninę w owsie. Na cztery lata, prawie o połowę. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Patrząc na wielką ruinę”](assets/lustracja1664.webp)
+
+Urzędnicy króla zmniejszają miastu daninę w owsie. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Te same siatki
+
+Kto czytał przywilej z 1395 roku, rozpozna znajome rzeczy. Mieszczanie dalej oddawali po dwie kury z włóki. Ksiądz, rada i wójt dalej łowili ryby „małymi siatkami na swoją potrzebę”. Minęło dwieście sześćdziesiąt dziewięć lat. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Leżące drewno na opał dalej wolno im było zbierać. W 1661 roku król Jan Kazimierz pozwolił też staroście rąbać drwa dla Białego Boru w lasach starostwa czarneńskiego. „I aby takiego wyrębu nikt nie bronił, poważnie rozkazuje”. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Dwa cechy, trzy folusze
+
+Sukiennicy mieli dwa cechy. Jeden robił sukna wąskie i szerokie, drugi tylko szerokie. Świeże sukno trzeba było ubijać w wodzie, żeby zgęstniało. Służył do tego folusz, czyli młyn z ciężkimi stępami. W 1664 roku były trzy. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Zapamiętaj to słowo. Sto pięćdziesiąt lat później jeden folusz zagra najważniejszą rolę w historii miasta.
+
+Szewcy mieli statut potwierdzony przez króla w 1637 roku i nie płacili dworowi nic. „Ani dawać powinni”, zapisali urzędnicy. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Szkoła w domu Macieja Kola
+
+Mieszczanie mieli zbudować katolicką szkołę. Nie zbudowali. Na razie zastępował ją dom Macieja Kola. Miał te same wolności co dobra kościelne, „dokąd szkoła nie będzie zbudowana”. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Czy ktoś się tam uczył, urzędnicy nie zapisali.
+
+### Młynarz i cztery wieprze
+
+Młynarz Gerzy Nest oddawał dworowi żyto i krupy z tatarki. Miał też tuczyć co roku cztery pańskie wieprze. „Podupadł” jednak, więc przez trzy lata wystarczyły dwa. Młyn w samym mieście był w takim stanie, że groził zawaleniem, i nie miał młynarza. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Ołtarz z drugiej ręki
+
+W 1681 roku Debrzno oddało Białemu Borowi swój stary ewangelicki ołtarz. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=16) Jak wyglądał, nie wiemy. Jeśli dotrwał do 1765 roku, najpewniej zabrał go pożar.
+
+### Świadek w cudzej sprawie
+
+W 1683 roku Chojnice poprosiły burmistrza i radę o przysługę. Biały Bór zaświadczył na piśmie, jak dzielono podatek między trzy inne miasta. Chojnice płaciły połowę, [Debrzno](https://adamzorib.github.io/debrzno/) jedną trzecią, Człuchów jedną szóstą. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=16)
+
+### Szewcy za bramą
+
+Szewcy z Białego Boru jeździli na jarmarki. W 1726 roku Debrzno i Człuchów ich nie wpuściły. Miasto poskarżyło się na zjeździe w Gniewie. Zjazd zlecił sprawę Chojnicom. Napisały do Debrzna, że to przecież nie jest miasto „pod obcym monarchą”, tylko takie samo królewskie miasto jak inne. Zaprosiły wszystkich do siebie, żeby pogodzić ich „z miłości do pokoju”. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=16) Czy się pogodzili, nie wiemy.
+
+### Proboszcz ma tu mieszkać
+
+Katolików było mało. Jeden ksiądz obsługiwał Biały Bór i [Koczałę](https://adamzorib.github.io/koczala/). W 1741 roku prymas Krzysztof Antoni Szembek nakazał mu zamieszkać przy kościele w Białym Borze, a do Koczały przyjąć wikarego. [24](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Pewnie wcześniej było odwrotnie. W 1789 roku msza była tu raz na trzy tygodnie, a ksiądz przyjeżdżał właśnie z Koczały. [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86)
+
+### Pięćdziesiąt trzy lata
+
+Pastor Bertholdus Proeleus urodził się w Słupsku. Kiedy powołano go do Białego Boru, miał niecałe trzydzieści lat. Był tu pastorem od 1694 do 1747 roku. Zrezygnował 9 maja, w osiemdziesiątym drugim roku życia. Tydzień później sam był pochowany. Leżąc już na łożu śmierci, doradził, kogo wybrać po nim. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711)
+
+Gmina kazała go namalować „w naturalnej wielkości” i ustawiła obraz w kościele. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711) Stał tam najwyżej osiemnaście lat, jeśli nikt go nie uratował.
+
+### 19 kwietnia 1765 roku
+
+Tego dnia kościół na rynku spłonął „razem z miastem”. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) Ogień zabrał też ratusz i wszystkie stare dokumenty. [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86) Niemieckie zestawienie mówi o siedemdziesięciu czterech domach, młynie i dwudziestu stodołach. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) To dlatego o wielu sprawach piszemy tu „nie wiemy”.
+
+Zubożały szlachcic Anton von dem Borne dzierżawił w Białym Borze pole księdza. Potem przyszły nieszczęścia, a wśród nich pożar, wspominał w 1789 roku. [177](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) Daty nie podał. Mógł to być ten pożar.
+
+Starosta Franciszek Teodor Weyher sprzeciwiał się odbudowie luterańskiego kościoła. We wrześniu rada napisała o tym do Gdańska, Elbląga i mniejszych miast. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=67) Może to pomogło. Nowy kościół stanął w 1766 albo 1768 roku, źródła się różnią. [23](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Jeszcze w 1765 roku odlano w Gdańsku mały dzwon z napisem „Niech imię Pańskie będzie błogosławione”. Większy odlano w Szczecinku. Według jednego opisu w 1766 roku, według drugiego dopiero w 1797. [9](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [23](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2)
+
+### Ostatni starosta
+
+29 marca 1768 roku król Stanisław August pozwolił Weyherowi oddać starostwo generałowi Henrykowi Goltzowi i jego żonie Zofii. [21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm) Zofia była wcześniej żoną ojca Weyhera. [14](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783) Zostało więc w rodzinie. Na krótko. Cztery lata później Prusy zabrały całą okolicę w pierwszym rozbiorze. Goltz dostał czternaście tysięcy talarów odszkodowania. [14](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783)
+
+![Ostatni starosta](assets/starostwo1768.webp)
+
+Zgoda króla. Franciszek Teodor Weyher może oddać starostwo generałowi Goltzowi i jego żonie. [21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm)
+
+## 1772–1860 · Paryż nad jeziorem
+
+Po pierwszym rozbiorze miasto miało niewiele ponad sześćset mieszkańców i puste place po pożarze. Sto lat później było trzy razy większe. Po drodze straciło sukno, przeżyło głód i jeden dzień udawało, że leży pod Paryżem. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390) [44](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
+
+### Czterdzieści dziewięć pustych placów
+
+W 1777 roku pruscy urzędnicy policzyli wszystko. Miasto miało 634 mieszkańców, z tego prawie połowę stanowiły dzieci. Było pięćdziesięciu sukienników, czterdziestu dwóch szewców i jeden piekarz. Dwanaście lat po pożarze stało 116 domów. Obok było czterdzieści dziewięć pustych placów. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386)
+
+Czy miasto było gotowe na następny ogień? Nie miało metalowej sikawki. Miejski sprzęt to były cztery drabiny, cztery bosaki, dwanaście skórzanych wiader i dwanaście drewnianych sikawek, w dodatku w złym stanie. Część braków nadrabiał sprzęt w domach. W całym mieście naliczono sto wiader i sto drewnianych sikawek. Zorganizowanej pomocy dla ubogich nie było, bo „mieszczanie sami nic nie mają”. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386)
+
+### Burmistrz szuka posady
+
+Dwa lata wcześniej burmistrz Sorgatz napisał do samego Fryderyka II. Prosił o posadę inspektora soli w Chojnicach. Król odpowiedział z Poczdamu 1 kwietnia 1775 roku. O ile pamiętał, miejsce dostał już pewien kapitan zwolniony z wojska. Gdyby jednak było wolne, urzędnicy z Kwidzyna mieli mu napisać, co sądzą o tej prośbie. [41](https://www.digitale-sammlungen.de/de/view/bsb11426660?page=132) Co było z Sorgatzem dalej, nie wiemy.
+
+### W potocznej mowie Bal
+
+W 1783 roku mieszkało tu 815 osób. Prawie wszyscy byli luteranami. Było kilku katolików i sześć rodzin żydowskich. Pięć lat wcześniej król dał na odbudowę cztery tysiące [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86)
+
+Autor opisu z 1789 roku chwalił łąki, bukowe lasy i duże leszcze w jeziorach. Ziemi nie chwalił. [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86) Żydowski cmentarz założono w 1785 roku. Tutejsi Żydzi podpisywali się w sądzie hebrajskimi literami, bo po niemiecku nie pisali. [93](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=39)
+
+![„W potocznej mowie Bal”](assets/goldbeck1789.webp)
+
+Początek opisu miasta w książce Johanna Friedricha Goldbecka. [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86)
+
+### Miasto na planie
+
+W 1810 roku urzędnicy zmierzyli i narysowali miasto. Z zachodu jest Staw Miejski, dziś jezioro Ławiczka, zwane też Białoborskim. [181](https://bialybor.com.pl/pliki/bialybor/pliki/Ulotka%20FORTYFIKACJE_poprawne.pdf) [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378) Z południa łąki i jezioro Bielsko z zadrzewionym półwyspem. Pośrodku kwadratowy rynek z kościołem. Przez miasto płynie struga, a przy niej stoi młyn. [74](https://dlibra.bibliotekaelblaska.pl//Content/68264/PDF%20czarno-bia%C5%82y/1935czb.pdf) Układ ulic niewiele się zmienił do wojny. [74](https://dlibra.bibliotekaelblaska.pl//Content/68264/PDF%20czarno-bia%C5%82y/1935czb.pdf) [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+
+![Miasto na planie](assets/plan1810.webp)
+
+Pośrodku rynek z kościołem, z lewej Staw Miejski, na dole początek jeziora Bielsko. Rysunek z 1810 roku w druku z 1935 roku. [74](https://dlibra.bibliotekaelblaska.pl//Content/68264/PDF%20czarno-bia%C5%82y/1935czb.pdf)
+
+### Zdobycie Paryża
+
+Był niedzielny ranek 1815 roku. Skończyły się wojny z Napoleonem. W Białym Borze dzwony biły na alarm, zamiast wzywać na nabożeństwo. Mieszczanie ustawiali się na rynku z karabinami, lancami i szablami. Przed nimi szła pięcioosobowa orkiestra i „jedyny w swoim rodzaju” bęben. Szli zdobywać Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Paryżem był mały folusz między jeziorami. Napoleonem został folusznik Plath. Bronili go dawni żołnierze pod wodzą urzędnika Grauppmanna, który przysiągł, że nie odda cesarza żywego. Prusaków grali mieszczanie. Prowadził ich poborca podatków Ladendorff, „mały, trochę krzywy człowiek”. To on ułożył program i rozdał role. Generałem Blücherem był karczmarz Hoyer. U boku dowódcy jechała na koniu harfistka Ortmann, w pełnym rynsztunku, z trąbką. Ruß pisze, że przeszła całą wojnę w oddziale ochotników Lützowa. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Ludzie z okolicznych wsi grali Austriaków, Rosjan i Anglików. Ci z Sępolna Wielkiego nie mieli bębna, więc bili w miedziany kocioł z dworu. Zamiast trąbek mieli szyjki od butelek. Armat też nie było. Strzelano więc w stare beczki na wozach, żeby przynajmniej był hałas. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Prusacy przerzucili przez strugę kilka desek. Francuzi wypadli z folusza, porwali most i atakujący wpadli do wody. Sztandar niósł aptekarz Ruß. Już go otaczano, już pękł drzewiec. Wtedy podbiegł sukiennik Koblitz, wielki chłop, i odrzucił trzech czy czterech napastników. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Zabawa była niebezpieczna. Bednarz Braasch dostał lancą w pierś. Żydowski handlarz David Saalfeld odbił ostrze karabinem w ostatniej chwili i sam został głęboko ranny w udo. W końcu most odbudowano, a szańce zdobyto. „Napoleon” uciekł łódką rybacką. Widzowie na wzgórzach śmiali się na całe gardło. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Potem wszyscy się uściskali. W leśnej dolinie zwanej „Ort” czekały stoły z winem, piwem i wódką. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Opisał to po latach Karl Ruß, wnuk aptekarza ze sztandarem. Urodził się dopiero w 1833 roku. [180](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/) To zatem rodzinna opowieść, nie relacja świadka.
+
+Miejsce łatwo znaleźć. Folusz jest na mapie z 1936 roku, na wąskim przesmyku między jeziorami, które dziś nazywają się Łobez i Cieszęcino. Las obok ma podpis „Ort”. [170](https://igrek.amzp.pl/TK25_2167) [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
+
+![Gdzie leżał Paryż](assets/paryz-mapa.webp)
+
+Folusz („Walkmühle”) między dwoma jeziorami i las „Stadt-Ort-Wald” na mapie z 1936 roku. Tu toczyła się bitwa i tu czekały stoły. [170](https://igrek.amzp.pl/TK25_2167) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+![Paryż po latach](assets/folusz.webp)
+
+Dawny folusz pod miastem na pocztówce. Najpewniej to on w 1815 roku udawał stolicę Francji. [71](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Walkmühle_(Zeno_Ansichtskarten).jpg) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+### Porcelana kupca Lewina
+
+Ta historia ma drugi koniec. Bal w mieście trwał do rana. O świcie mężczyźni poszli z orkiestrą grać pod oknami najładniejszych pań. Ladendorff z fagotem i nadleśniczy z laską wybijali przy tym szyby, w rytm muzyki. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Żydowski kupiec Lewin usłyszał ich wcześniej i zamknął okiennice. „Na to nie można było pozwolić”, pisze Ruß. Na komendę Ladendorffa tłum obrzucił kamieniami piętro. Wiedziano, że nikt tam nie mieszka. O tym, że stoi tam droga porcelana na sprzedaż, podobno nie wiedziano. Kamienie ją rozbiły. O skardze i odszkodowaniu Lewin „nie mógł nawet pomyśleć”, tak samo jak inni, którym wybito szyby. Przecież świętowano pokój. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+Ruß nazwał ten ostrzał „bardzo miłym”. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Dziś trudno się przy tym uśmiechnąć. W Białym Borze jeszcze dwa razy polecą kamienie w żydowskie okna. Wtedy już nikt nie będzie udawał, że to zabawa.
+
+### Raz, dwa, trzy
+
+Dzieci też śpiewały o wojnie. W Białym Borze zapisano wyliczankę: „Raz, dwa, trzy, z Francuzami koniec. Prusacy go utuczyli, Rosjanie go zarżnęli”. [62](https://www.digitale-sammlungen.de/de/view/bsb11809647?page=102)
+
+### Pastor, który uczył nauczycieli
+
+Wiejscy nauczyciele często sami niewiele umieli. Pastor Ulrich zaczął ich uczyć. W 1818 roku miał na kursie dwudziestu ośmiu. Potem otworzył w mieście małe seminarium. W 1834 roku wyszło z niego dwudziestu siedmiu nauczycieli. Seminaria w całych Prusach Zachodnich wykształciły ich wtedy razem dwudziestu dziewięciu. [61](https://www.digitale-sammlungen.de/de/view/bsb10692391?page=911)
+
+Jesienią tego roku stary pastor odszedł, bo zabrakło mu sił. Bez niego szkoła upadła. [60](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=25)
+
+### Nauczyciel, który został
+
+Samuel Orthmann urodził się w Białym Borze 27 marca 1798 roku. 1 kwietnia 1824 roku objął szkołę w Breitenfelde, dziś [Sierpowie](https://adamzorib.github.io/sierpowo/). Czterdzieści siedem lat później wciąż tam uczył. Na jubileusz król dał mu order, a nauczyciele fotel. [178](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+
+### Jedenaście stodół w kwadrans
+
+25 maja 1830 roku wieczorna burza już cichła. Po kwadransie wróciła z gradem. W mieście przewróciła jedenaście stodół, wybiła okna i zerwała część dachów. [84](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=506) [100](https://www.digitale-sammlungen.de/de/view/bsb10013916?page=378)
+
+### Chłopiec i rybitwa
+
+Karl Ruß był synem aptekarza. Jako chłopiec siadał rano nad jeziorem. Nad wodą krążyły setki rybitw. Czasem ktoś do nich strzelał, a z nieba spadała tylko rybka, prawie zawsze mały okoń. Chłopiec nie mógł tego zrozumieć. W książkach pisano, że rybitwa takiego okonia nie zje. [30](https://www.digitale-sammlungen.de/de/view/bsb10478944?page=74)
+
+Popłynął z myśliwym na wyspę i zabrał młodego ptaka do domu. Oswoił go. Rybitwa latała nad jezioro i wracała na gwizdek, a potem siadała mu na dłoni. Zagadkę rozwiązał myśliwy z lunetą. Ptak kładł okonia na starym palu i czekał. Ryba w słońcu ściągała muchy. Rybitwa jadła muchy. [30](https://www.digitale-sammlungen.de/de/view/bsb10478944?page=74)
+
+Późną jesienią much zabrakło i ptak padł. [30](https://www.digitale-sammlungen.de/de/view/bsb10478944?page=74) Chłopiec wyrósł na znawcę ptaków. Pisał o nich książki i wydawał pismo. [83](https://www.digitale-sammlungen.de/de/view/bsb12059701?page=40) W Białym Borze nazwano potem jego imieniem park ochrony ptaków. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+![Karl Ruß](assets/russ1900.webp)
+
+Syn aptekarza z Białego Boru, który opisał rybitwy i „zdobycie Paryża”. [83](https://www.digitale-sammlungen.de/de/view/bsb12059701?page=40)
+
+### Nowa synagoga
+
+6 października 1842 roku rabin J. Klein ze Słupska poświęcił w mieście nową synagogę. Wspomniał o tym w liście do gazety tylko jednym zdaniem. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686) Dzięki temu znamy dokładny dzień.
+
+![List rabina](assets/synagoga1842.webp)
+
+Rabin Klein pisze, że 6 października poświęcił w mieście nową synagogę. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686)
+
+### Święci bez ubrań
+
+W połowie XIX wieku na Pomorzu szerzyły się nowe ruchy religijne. W Bobolicach i Białym Borze niektórzy wierni uznali, że są już tak święci, iż nie potrzebują ubrania. Kilku mężczyzn wyszło nago na ulicę. Policja zabroniła. Spróbowali jeszcze raz. [33](https://www.digitale-sammlungen.de/de/view/bsb10449560?page=175) W którym z dwóch miast, autor nie napisał. Pisał o nich niechętnie, więc lepiej mu do końca nie wierzyć.
+
+### Szewc Lange
+
+W 1851 roku szewc Johann Lange dostał od władz nagrodę pieniężną. Narażając życie, uratował pięcioletniego syna kupca Ehrenwertha. [40](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=89) Przed czym, w dzienniku nie zapisano.
+
+### Głód stoi u drzwi
+
+Trzy lata z rzędu były złe zbiory. Pojawiła się nawet szarańcza. [59](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=775) 30 stycznia 1860 roku siedmiu ludzi z Człuchowa poprosiło o pomoc w gazetach. W okolicach Białego Boru i na Kaszubach tysiącom ludzi brakowało najpotrzebniejszych rzeczy. „Głód ze swoją grozą stoi u drzwi”, napisali. Podpisali się dziekan, sędzia, adwokat, poczmistrz, lekarz, aptekarz i urzędnik państwowych dóbr. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
+
+Rząd dał ludziom pracę. Budowano szosę w stronę *Rummelsburga*, dziś Miastka. [59](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=775)
+
+![„Głód stoi u drzwi”](assets/glod1860.webp)
+
+Odezwa z Człuchowa w gazecie z Magdeburga. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
+
+### Koniec sukna
+
+Cech sukienników dostał nowy statut jeszcze w 1854 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=446) Był to raczej ostatni gest. Rosja zamknęła granicę, więc sukno z Białego Boru nie miało dokąd jechać. „Starzy, kiedyś tak zamożni mistrzowie umarli z goryczą w sercu”, pisał Ruß w 1871 roku. Ich synowie orali lichą ziemię wołami albo krowami. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+W kościele została po nich empora, czyli balkon, ze złotym napisem: „Prześwietny Cech Sukienników”. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+## 1860–1918 · Miasteczko z dworcem w polu
+
+Szosa, telegraf i kolej połączyły Biały Bór ze światem. Na rynku stanął nowy kościół. Dwa razy w ciągu dwudziestu lat wybijano w mieście żydowskie okna. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951) [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
+
+### Poczta, szosa, telegraf
+
+Od maja 1851 roku codziennie jeździł tędy dyliżans z Miastka do Człuchowa. [87](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Szosę do Miastka otwarto 1 maja 1862 roku. [99](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172) We wrześniu 1865 roku zaczął działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
+
+### Dwóch ludzi z jednego pułku
+
+W styczniu 1871 roku Prusacy bili się z Francuzami pod Dijon. Niemiecki kapelan spisywał tych, których pochował. Wśród nich jest dwóch ludzi z Białego Boru, obaj z 21 pułku piechoty. 31 stycznia pobłogosławił ciało sierżanta Carla Roggenbucka. 7 lutego pochował Alberta Reimanna i mówił o wierności „aż do śmierci”. [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
+
+W tym samym pułku służyli sąsiedzi. Kapelan zapisał też żołnierzy z Czarnego, [Biskupnicy](https://adamzorib.github.io/biskupnica/), Nowej Wsi i [Sokola](https://adamzorib.github.io/sokole/). [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
+
+Zapisał też inną historię z tego pułku. Pruski żołnierz i Francuz ranili się nawzajem. Prusak zobaczył, że z Francuzem jest gorzej. Podczołgał się, opatrzył najpierw jego, potem siebie i przykrył ich obu kocem. Leżeli tak całą dobę. Francuz szukał go później po szpitalach, żeby podziękować. Nie znalazł. [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) Nazwiska tego żołnierza nie znamy i nie wiemy, skąd był.
+
+### Burmistrz z piosenki
+
+W tej samej wojnie całe Niemcy śpiewały żołnierską piosenkę o Kutschkem. Mówiono, że nazwisko jest zmyślone. Nieprawda, odpowiedział autor książeczki o tej piosence. W Koszalinie jest urzędnik Kutschke, „dawniej burmistrz Białego Boru”. [89](https://www.digitale-sammlungen.de/de/view/bsb11004157?page=38)
+
+### Kościół bez fundamentów
+
+Kościół postawiony po pożarze z 1765 roku miał drewniany szkielet i nie miał fundamentów. Po stu latach nie nadawał się już do użytku. W 1868 roku go zamknięto. Przez trzy lata modlono się w szkole. W 1871 roku na rynku stanął nowy, murowany, na planie krzyża. Miał dwa dzwony, małe organy i obraz Chrystusa według Rubensa. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+Siedem lat później nowy kościół mieli też katolicy. [23](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Jakiś katolicki kościół stał tu już wcześniej, bo wymienia go podręcznik z lat pięćdziesiątych XIX wieku. [98](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956)
+
+### Żmija
+
+15 sierpnia 1872 roku ośmioletnia Pauline pasła krowy. Spłoszona żmija ukąsiła ją w kostkę. Rodzice obmyli ranę zimną wodą, a nogę posmarowali smołą. Noga spuchła aż po biodro. Po lekarza posłali dopiero pod koniec trzeciego dnia. [39](https://www.digitale-sammlungen.de/de/view/bsb10943870?page=340)
+
+Doktor Putz przypomniał sobie artykuł z gazety lekarskiej. Wstrzyknął dziewczynce rozcieńczony amoniak. Po ośmiu dniach opuchlizna zeszła i dziecko mogło wstać. W miejscu zastrzyku powstała jednak rana wielkości talara. Goiła się pięć tygodni. Opisał to w berlińskim piśmie. [39](https://www.digitale-sammlungen.de/de/view/bsb10943870?page=340) Dziś ukąszeń żmii tak się nie leczy.
+
+### Oddać miasto Pomorzu
+
+Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na Pomorze, do powiatu miasteckiego. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896) Nic z tego nie wyszło. Osiemdziesiąt dwa lata później inny rząd zrobił to naprawdę. [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
+
+### Dworzec w polu
+
+W 1862 roku planowano kolej z Białogardu przez Biały Bór aż do Tczewa. [91](https://www.digitale-sammlungen.de/de/view/bsb10934031?page=815) Nie powstała. 1 października 1878 roku ruszyły za to pociągi ze Szczecinka do Słupska. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Tory ominęły miasto. Dworzec stoi półtora kilometra od rynku. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+
+### Trąbka o dziewiątej
+
+W lecie 1881 roku przez Pomorze szła fala napadów na Żydów. Zaczęła się w Szczecinku i szła wzdłuż szos i kolei. [63](https://archive.org/details/jbc.bj.uj.edu.pl.0360_NDIGCZAS041932_112400625) W Białym Borze stało się to 1 sierpnia, jak pisała gazeta, albo dzień później, jak podał sąd. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [35](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=156) O dziewiątej wieczorem tłum zwołano sygnałem trąbki. Wybijano szyby we wszystkich żydowskich mieszkaniach. Gazeta zapisała, że wyróżniały się w tym kobiety. Potem ludzie poszli pod synagogę i grozili, że ją podpalą. Wybili w niej czterdzieści dwie szyby. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+Trwało to do pierwszej w nocy. Żydzi chowali się w najdalszych kątach domów. Nikogo nie aresztowano. Policję stanowił jeden człowiek, który miał osiemdziesiąt lat. Dopiero 3 sierpnia miasto wystawiło straż obywatelską. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+Kupiec Lefèvre wyszedł z żoną przed drzwi. „Rzućcie mu kamień w głowę, to wejdzie do środka”, krzyczał ktoś z tłumu. Kamień trafił w głowę jego żonę. [35](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=156) [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+![Czterdzieści dwie szyby](assets/rozruchy1881.webp)
+
+Gazeta z Dolnej Bawarii o nocy w Białym Borze. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+### Trzy miesiące
+
+Rok później przed sądem w Chojnicach stanął krawiec Wilhelm Winde. W mieście uchodził za „duszę antysemitów”. Prokurator żądał roku więzienia. Sąd dał trzy miesiące. [35](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=156)
+
+### Czternaście metrów
+
+Młynarz Lichtfuß miał na głowie cudzy kłopot. Przy jego młynie był most, a przez most szła brukowana ulica miejska. Naprawiać musiał go sam. W grudniu 1882 roku napisał do władz prowincji. Prosił o pieniądze albo o prawo pobierania opłaty od przejeżdżających. [66](https://www.digitale-sammlungen.de/de/view/bsb11480785?page=519)
+
+Zarząd prowincji sprawdził drogę i poradził sejmikowi odmówić. Szosa prowincji kończy się czternaście metrów przed mostem, napisał. Niech młynarz idzie do powiatu. [66](https://www.digitale-sammlungen.de/de/view/bsb11480785?page=519) Jak sejmik zagłosował, nie sprawdziliśmy.
+
+### Kto miał sklep
+
+Około 1885 roku międzynarodowa książka adresowa wymieniła firmy z Białego Boru. Aptekarz Scheffler był zarazem karczmarzem. Hermann Kohls handlował szkłem, porcelaną, skórami i wysyłał miód. Albert Lefevre sprzedawał zboże i drewno. Friedländer i wdowa Blumenthal mieli sklepy z materiałami. Byli powroźnik, garbarz, sześciu bednarzy i browar. [81](https://www.digitale-sammlungen.de/de/view/bsb11654085?page=184) Sukiennika nie ma na liście ani jednego.
+
+### Sześćdziesiąt siedem dzieci na nauczyciela
+
+Szkoła miejska w 1887 roku miała 404 uczniów i sześciu nauczycieli. Najstarszy miał sześćdziesiąt cztery lata, najmłodszy dwadzieścia dwa. [77](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf) W tamtym roku założono też związek kobiet. Co środę czterdzieści pań szyło w hotelowej sali ubrania dla miejscowych biednych, na Boże Narodzenie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84455)
+
+### Cztery tysiące metrów nad miastem
+
+29 września 1893 roku o 14.37 nad Białym Borem przeleciał balon „Phönix”. Rano wystartował z Berlina. W koszu było trzech ludzi. Mierzyli temperaturę i ciśnienie. Na sznurach zamarzała woda. Lotnicy włożyli futrzane buty i pili sherry. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
+
+„Byliśmy nad miasteczkiem Baldenburg w Prusach Zachodnich”, zapisali. Właśnie tu osiągnęli największą wysokość, około czterech tysięcy metrów. Wylądowali półtorej godziny później w powiecie bytowskim. Tam pies starosty zjadł im pieczone kwiczoły. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
+
+![Jeziora z balonu](assets/balon1893.webp)
+
+Pomorze z „Phönixa”, 29 września 1893 roku. Zdjęcie zrobiono w czasie lotu, który przeszedł nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
+
+### „Skusił mnie diabeł”
+
+W sobotę 18 grudnia 1897 roku pewna kobieta z sąsiedniej wsi Stepień dała się zamknąć na noc w kościele. Zabrała srebrny świecznik, świece, czarne nakrycie i śpiewniki. Rano kościelny otworzył drzwi i ją złapał. Skusił mnie diabeł, tłumaczyła. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_300_264841)
+
+### Z tęsknoty
+
+W Białym Borze był sąd, a przy nim areszt. W sierpniu 1897 roku uciekł stamtąd wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Zatęsknił za rodzicami, którzy mieszkali w [Koczale](https://adamzorib.github.io/koczala/). [179](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
+
+### Drugi raz
+
+W marcu 1900 roku w *Konitz*, czyli Chojnicach, zamordowano gimnazjalistę. Winnego nie znaleziono. Po okolicy rozeszła się plotka, że to mord rytualny dokonany przez Żydów. To było kłamstwo. Miało jednak skutki także w Białym Borze. Na początku kwietnia wybito szyby synagogi i okna wystawowe Blumenthala i Friedländera. Do szyb strzelano. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
+
+Pod koniec miesiąca napastnicy weszli przez okna do środka. Odłamali ramiona trzech żyrandoli, rozbili miejsce kantora, zniszczyli ławki i zasłony. Miasto wyznaczyło sto marek nagrody. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798) Przysłano trzech dodatkowych żandarmów. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798) [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196) Jedna z antysemickich gazet zapytała, kto właściwie zniszczył synagogę. Pismo, które walczyło z antysemityzmem, odczytało to tak: gazeta chce zrzucić winę na samych Żydów. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
+
+### Żółty deszcz
+
+W marcu 1901 roku przez dwadzieścia pięć minut padały na miasto krople koloru gliny. Był to pył z północnej Afryki. Spadł wtedy na pół Europy. [92](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
+
+### Letnie mieszkanie w Paryżu
+
+Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. Łóżko kosztowało markę i dwadzieścia fenigów. „Las z dwóch stron dochodzi do miasta”, zachęcał. Można też było wynająć letnie mieszkanie w lesie. Gdzie? W dawnym foluszu. [75](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) Najpewniej w tym samym, który w 1815 roku udawał Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Miasto miało już wtedy własną gazetę, „Baldenburger Anzeiger”. Wychodziła od 1902 roku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+### Wielka wojna
+
+W pruskich listach strat z lat 1914–1919 jest około czterystu wpisów, które indeks łączy z Białym Borem. To blisko trzysta różnych imion i nazwisk. Prawie przy dziewięćdziesięciu stoi słowo „tot”, czyli zabity. Najczęściej powtarza się nazwisko Gauerke. [172](https://doi.org/10.5281/zenodo.18330751) W 1910 roku miasto miało 2469 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
+
+W lipcu 1917 roku Karl wysłał stąd pocztówkę do Emmy, która mieszkała na wsi w Prusach Wschodnich. „Napisz do mnie kiedyś kartkę stamtąd. Chciałbym zobaczyć, jak tam wygląda”. Emmy dopisała na niej później: „proszę zachować”. [70](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Bölzigsee_(Zeno_Ansichtskarten).jpg)
+
+![Łodzie nad Bielskiem](assets/jezioro1917.webp)
+
+Pocztówka wysłana w lipcu 1917 roku. W głębi miasto i wiatrak. [70](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Bölzigsee_(Zeno_Ansichtskarten).jpg)
+
+## 1918–1945 · Miasto, które stawiało na letników
+
+Po pierwszej wojnie Biały Bór został w Niemczech. Miał ładne jeziora i mało pieniędzy, więc zapraszał letników. W 1932 roku świętował 550 lat. Trzynaście lat później większość miasta spłonęła. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+### Generał z Białego Boru
+
+Georg Maercker urodził się tu 21 września 1865 roku, bo jego ojciec był w mieście sędzią. Został żołnierzem w koloniach. W Afryce Południowo-Zachodniej, dziś Namibii, walczył z ludem Herero i został ciężko ranny. Potem dowodził tam północnym okręgiem. [42](https://www.digitale-sammlungen.de/de/view/bsb00016333?page=652) W tej wojnie zginęła co najmniej jedna trzecia Herero, może nawet dwie trzecie. Dziś nazywa się to ludobójstwem. [173](https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904)
+
+W grudniu 1918 roku utworzył jeden z pierwszych ochotniczych oddziałów do walki z rewolucją. W lutym 1919 roku jego ludzie pilnowali w Weimarze parlamentu, który pisał nową konstytucję. Tłumili też powstania robotników. Zwolniono go w kwietniu 1920 roku. W czasie nieudanego zamachu stanu pośredniczył i nie stanął jasno po stronie rządu. Umarł w 1924 roku. [42](https://www.digitale-sammlungen.de/de/view/bsb00016333?page=652)
+
+### Jedna uczennica
+
+W 1927 roku miejska szkoła miała 308 uczniów. Ewangelików było 290, katolików siedemnaścioro. Była też jedna dziewczynka wyznania żydowskiego. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77) Cztery lata później otwarto nowy budynek szkoły. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) W 1895 roku mieszkało w mieście 93 Żydów, w 1910 roku już tylko 57. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
+
+### Nocleg w wiatraku
+
+Na wzgórzu za miastem stał wiatrak. W 1925 roku spalił się w środku. Dwa lata później urządzono w nim schronisko młodzieżowe. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Na mapie z 1936 roku jest podpisane. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Nad wodą powstała Nowa Promenada i nowe kąpielisko, a na Starej Promenadzie park ochrony ptaków imienia Karla Rußa. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+### Pięćset pięćdziesiąt lat
+
+W 1932 roku miasto obchodziło urodziny. Historyk Hans Jakob Schmitz napisał na tę okazję całą książkę. Na półwyspie w jeziorze burmistrz Döse kazał nawet kopać w poszukiwaniu krzyżackiego domu. Nic nie znaleziono. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+Schmitz był z Piły, ale miasto chwalił. Pisał, że mieszczanie „po męsku stawiali czoło” pożarom, wojnom i zarazom. Ostatni wielki spór mieli z pruskimi lasami państwowymi. Proces o ziemię trwał dziesiątki lat i wygrali go. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+![Panna z piłką](assets/herb1932.webp)
+
+Herb miasta w kalendarzu wydanym na jubileusz 550 lat. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+### Armata pod szopą
+
+W 1934 roku przy głównej drodze, najpewniej pod miastem, zbudowano betonowy schron na przeciwpancerne działko. Żeby nikt go nie zauważył, przykryto go szopą. W drugiej izbie stało sześć prycz dla żołnierzy. [181](https://bialybor.com.pl/pliki/bialybor/pliki/Ulotka%20FORTYFIKACJE_poprawne.pdf) Schron należał do Wału Pomorskiego, długiej linii umocnień wzdłuż ówczesnej granicy. Na dzisiejszej mapie wokół Białego Boru zaznaczono kilkanaście schronów. [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
+
+W 1985 roku gazeta pisała turystom, że w samym mieście wciąż stoją „domy-bunkry o grubych, betonowych ścianach zbrojonych stalą”. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3515)
+
+### Żydzi z Białego Boru
+
+Co stało się z synagogą w listopadzie 1938 roku? Nie znaleźliśmy żadnego źródła z tamtych dni. Nie wiemy też, kiedy wyjechali ostatni Żydzi. Cmentarz był przy ulicy Bobolickiej. Dziś rosną tam drzewa i stoi pomnik. [78](https://www.esjf-cemeteries.org/survey/bialy-bor-jewish-cemetery/) Ankieta z 1991 roku podaje, że niszczono go jeszcze przed drugą wojną. Zostało najwyżej dwadzieścia nagrobków, żaden nie stał na swoim miejscu. [79](https://cdp.jewishgen.org/kuqw)
+
+Znamy za to losy kilku osób, które się w Białym Borze urodziły i wyjechały wcześniej.
+
+### Ernestine z domu Kohls
+
+Ernestine urodziła się tu 11 października 1873 roku. W 1894 roku wyszła za tapicera Georga Jacksa, urodzonego w Londynie, i wyjechała z nim do Berlina. Mieli ośmioro dzieci. W pierwszej wojnie światowej Georg stracił wzrok od gazu. Nie mógł podpisywać dokumentów, więc firmę rozbiórkową i handel złomem Ernestine założyła na swoje nazwisko. Prowadziła ją z czterema synami. [94](https://www.stolpersteine-berlin.de/de/otto-braun-str/87/adolf-jacks)
+
+7 września 1942 roku wywieziono ich oboje do getta w Theresienstadt. Georg umarł w listopadzie. Ernestine 28 kwietnia 1943 roku. Zginęło też co najmniej siedmioro ich dzieci. [94](https://www.stolpersteine-berlin.de/de/otto-braun-str/87/adolf-jacks) [95](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Hohen_Neuendorf)
+
+### Erna, Hedwig i Ruth
+
+Erna Freimann, z domu Lefevre, urodziła się w Białym Borze w 1889 roku. Mieszkała w Berlinie. W październiku 1942 roku wywieziono ją do Rygi i trzy dni później zamordowano. [54](https://www.stolpersteine-berlin.de/en/biografie/8251) To samo rzadkie nazwisko nosił kupiec, którego dom obrzucono kamieniami w 1881 roku. Czy byli rodziną, nie wiemy.
+
+Hedwig Margoniner, z domu Kohls, urodziła się tu w 1898 roku. We wrześniu 1942 roku trafiła do obozu w Ravensbrück, a stamtąd najpewniej do Auschwitz. [55](https://www.bundesarchiv.de/gedenkbuch/en924757) [96](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe)) Jej córka Ruth przyszła na świat w Białym Borze w 1926 roku. W lutym 1943 roku wywieziono ją do Auschwitz razem z ojcem i siostrą. Miała szesnaście albo siedemnaście lat. [96](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe))
+
+### Jeńcy i autostrada
+
+W 1940 roku wycięto w lesie koło folusza pas pod autostradę ze Szczecina do Gdańska. Nigdy jej nie zbudowano. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) We wrześniu 1944 roku w Białym Borze i okolicy pracowało 125 francuskich jeńców. [174](https://adamzorib.github.io/czarne/jency.html)
+
+### Ostatni obrońcy
+
+Niemcy urządzili w mieście punkt oporu, z bunkrami, barykadami i rowem przeciw czołgom. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) W lutym 1945 roku walczyć musiał także Volkssturm, czyli pospolite ruszenie. Na liście zaginionych Czerwonego Krzyża jedenastu mężczyzn ma ten sam ostatni ślad: Biały Bór, luty 1945. Tylko czterech było z miasta: ślusarz, stelmach, robotnik i zawodowy żołnierz. Ślusarz miał czterdzieści jeden lat, żołnierz pięćdziesiąt dziewięć. Pozostali byli z innych stron, na przykład urzędnik z Czarnego, rolnik z Kołobrzegu i sługa kościelny. [43](https://archive.org/details/vc-vbl)
+
+### Pociąg z paliwem
+
+17 lutego 1945 roku nadleciały polskie samoloty. Były to Jaki pułku myśliwskiego „Warszawa”, który stał w Bydgoszczy. Między Białym Borem a Barnowcem wysadziły pociąg z cysternami. Ostrzelały też pociągi na stacji Biały Bór. Osłaniały również polskie szturmowce, które leciały na „stację i miasto Biały Dwór”. To najpewniej pomyłka w nazwie i chodzi o Biały Bór. [162](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008) Do upadku miasta zostało dziewięć dni.
+
+### Dwa czołgi
+
+Wieczorem 25 lutego 1945 roku pod miasto dotarł batalion radzieckich czołgów majora Sorokina. Piechota została dwadzieścia kilometrów z tyłu. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Sorokin nie czekał. Kazał dwóm czołgom przejechać główną ulicą na pełnej szybkości, aż na północny koniec miasta. Dowodzili nimi podporucznicy Łoszak i Makarienkow. Plan był prosty. Niemcy zaczną strzelać do pierwszego czołgu i pokażą, gdzie stoją ich działa. Drugi te działa zniszczy. [52](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+Przejechały prawie całe miasto. Oba trafiono tuż przed celem. Droga była jednak otwarta. O piątej rano Rosjanie byli po drugiej stronie, a około dziesiątej, 26 lutego, miasto było zajęte. [52](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski poświęcił temu we wspomnieniach jedno zdanie. [53](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
+
+Tak opisali tę noc wojskowi, którzy wygrali. Nie znaleźliśmy ani jednej relacji mieszkańca. Według niemieckich mieszkańców powiatu żołnierze spalili potem siedemdziesiąt procent miasta, razem z kościołem na rynku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Miasto podaje dziś osiemdziesiąt procent zabudowy. [112](https://www.bialybor.com.pl/strona/historia)
+
+## 1945–1989 · Miasto za małe na miasto
+
+Po wojnie z rynku zostały głównie schody do domów, których nie było. Przyjechali Polacy, a dwa lata później Ukraińcy wysiedleni w akcji „Wisła”. Potem przyjechały konie, a za nimi filmowcy. [119](https://archive.org/details/film-1968-10-20-nr-42) [102](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) [113](https://www.bialybor.com.pl/strona/tradycje-jezdzieckie-w-bialym-borze)
+
+### Trzy naboje
+
+W 1945 roku pewien osadnik dostał zadanie: uruchomić gorzelnię między Białym Borem a Szczecinkiem. Radzieccy żołnierze przyjeżdżali po spirytus i kilka razy doszło do strzelaniny. Do obrony dostał stary niemiecki karabin i trzy naboje. Musiał też podpisać, że żadnego Rosjanina nie zastrzeli. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Nazwa ze znakiem zapytania
+
+W 1879 roku historyk Wojciech Kętrzyński wydał spis polskich nazw z Prus. Przy Baldenburgu wpisał dwie: „(Białybór?), Białembork”. Druga była dawna i pewna. Pierwsza była domysłem. Wziął ją w nawias i dodał znak zapytania. [159](https://polona.pl/item-view/f417abaa-b712-4931-8517-c0825c127c3c)
+
+![Nazwa ze znakiem zapytania](assets/nazwa1879.webp)
+
+Pierwszy wiersz listy Wojciecha Kętrzyńskiego: „Baldenburg — (Białybór?), Białembork”. [159](https://polona.pl/item-view/f417abaa-b712-4931-8517-c0825c127c3c)
+
+W 1920 roku inny spis powtórzył obie. Domysł stał już na pierwszym miejscu, bez pytajnika. [160](https://polona.pl/item-view/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) 4 marca 1945 roku krakowska gazeta pisała, że wojska zajęły „Białybór”. [158](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1945_003) W grudniu 1945 roku poczta miała na liście to samo miasto dwa razy, raz jako Białembork, raz jako Białybór. [156](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS059403_1945_001)
+
+Rok później sprawę zamknięto. „Monitor Polski” z 16 grudnia 1946 roku ogłosił: Biały Bór. [125](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf) Poczta zmieniła szyld 1 maja 1947 roku. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS049906_1947_053) Tak znak zapytania stał się urzędową nazwą. „Kto to, ciekawym, wymyślił”, żeby na drodze do miasta sadzić białe brzozy, zastanawiał się w 1948 roku reporter. „Czy Niemiec znał sens nazwy miasteczka, czy też podsunął ktoś z ludowego podłoża najpospolitsze drzewa okolicy?”. [157](https://archive.org/details/pbc.gda.pl.Nr_045_82423) Raczej nie znał. Urzędowa nazwa „Biały Bór” miała wtedy dwa lata.
+
+![Od dziś urzędowo](assets/monitor1946.webp)
+
+„Monitor Polski” z 16 grudnia 1946 roku. Biały Bór jest w siódmym wierszu. [125](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf)
+
+### Za małe na miasto
+
+8 lipca 1946 roku rada powiatowa uznała, że w Białym Borze jest za mało ludzi na miasto. Zaleciła, żeby rządzić nim jak gminą wiejską. [101](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) Często pisze się, że Biały Bór stracił wtedy prawa miejskie. Dokumentu, który by to stwierdzał, nie znaleźliśmy. W urzędowych pismach z lat 1947, 1948, 1954 i 1957 jest cały czas miastem. [121](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038538_106406084) [145](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119) [124](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106109760) [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
+
+### Fabryka beczek
+
+W 1947 roku państwo spisywało niemieckie zakłady do przejęcia. W Białym Borze były to między innymi dwie cegielnie, wytwórnia dachówek, piekarnia, stolarnia i fabryka beczek. Do tego trzy stacje benzynowe „przy arteriach wylotowych”. [122](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085) [123](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086) Lista nie mówi, czy coś z tego działało. „Miasteczko mocno ucierpiało od wojny. Nie zatrzymujemy się w jego ułomkach”, napisał w 1948 roku reporter tygodnika „Odra”. „Może fabryka beczek mogłaby być ciekawa?”. I pojechał dalej. [157](https://archive.org/details/pbc.gda.pl.Nr_045_82423)
+
+![Fabryka beczek](assets/beczki1947.webp)
+
+Zakłady do przejęcia. Przy numerze 4588 jeszcze dwie nazwy: „Baldenburg / Białybór”. [123](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086)
+
+### Osiemdziesiąt osiem rodzin
+
+Wiosną i latem 1947 roku władze wysiedliły Ukraińców i Łemków z południowo-wschodniej Polski. Nazwano to [akcją „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Do Białego Boru trafiło tak wielu, że 14 września mieszkało tu osiemdziesiąt osiem rodzin ukraińskich i osiemdziesiąt jeden polskich. W żadnym innym mieście powiatu tak nie było. W Człuchowie Ukraińcy stanowili trochę ponad trzy procent. [102](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+Jechali po dwa, trzy tygodnie w wagonach towarowych, po trzy, cztery rodziny w jednym. Na postojach kobiety rwały trawę dla krów. Dostawali domy bez okien i drzwi albo jeden dom na sześć rodzin. Długo trzymali spakowane tobołki, bo „zaraz wyjedziemy z powrotem”. [126](https://journals.ur.edu.pl/jhss/article/download/143/130/258)
+
+### Żelazne grabie
+
+Dziesięcioletnia dziewczynka z Bieszczadów trafiła z rodziną do domu, w którym mieszkało jeszcze dwoje starych Niemców. Ugotowali przyjezdnym obiad. Staruszek zawołał ją i pokazał, że kłosy zebrane na polu daje się kurom. Przed wyjazdem zaprowadził ją do piwnicy. Pokazał żelazne grabie, widły i motyki. To będzie wasze. [126](https://journals.ur.edu.pl/jhss/article/download/143/130/258)
+
+Nigdy wcześniej nie widziała żelaznych grabi. W domu były drewniane. [126](https://journals.ur.edu.pl/jhss/article/download/143/130/258) Opowiedziała to badaczowi z Rzeszowa po blisko siedemdziesięciu latach. Nazwy wsi nie podał.
+
+### Kto kogo się bał
+
+„Przyjechali bandyci”, mówili sąsiedzi. Jeden spał z karabinem. A wysiedleni opowiadali, że wieczorami ktoś staje pod oknem i słucha, w jakim języku mówią. Swoje święta obchodzili po cichu. [126](https://journals.ur.edu.pl/jhss/article/download/143/130/258)
+
+### Miasto jeździ do wsi
+
+W 1948 roku urzędnik starosty przyjmował ludzi raz w miesiącu, na miejscu. Mieszkańcy miasta Biały Bór mieli jednak przyjeżdżać do niego do wsi, do [Brzezia](https://adamzorib.github.io/brzezie/). W pierwszą środę miesiąca, o dziesiątej. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119)
+
+W 1949 roku było odwrotnie. 5 listopada to wieś miała przyjechać do miasta, z wagami, odważnikami i miarkami do sprawdzenia. Za ważenie na niesprawdzonej wadze groziła grzywna, a nawet areszt. [161](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406159)
+
+![Środa w Brzeziu](assets/roki1948.webp)
+
+Kiedy i gdzie urzędnik starosty przyjmuje mieszkańców. Dla miasta Biały Bór: we wsi Brzezie. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119)
+
+### Kapitaliści przegrywają
+
+Latem 1950 roku odpoczywali tu harcerze z powiatu wyrzyskiego. Jedna z dziewcząt opisała w gazecie występ zespołu z Bydgoszczy. Była deklamacja „o walce robotników z kapitalistami i o zwycięstwie robotników”. [164](https://archive.org/details/swiat-mlodych-1950-07-31-nr-030) W 1979 roku harcerze z Łodzi mieli tu swoją jedyną stałą bazę, obóz w lesie. Przez całe lato chcieli w nim szkolić drużynowych. [168](https://archive.org/details/swiat-mlodych-1979-06-28-nr-076)
+
+### Pola przy ulicy Sądowej
+
+W 1954 roku urzędnicy przejrzeli miasta w województwie. Szukali gospodarstw i ziemi dla rolnictwa. W Białym Borze znaleźli 67 nieruchomości, w Czarnem 50, w Ustce dwie. Były przy Sądowej, Podgórnej, Polnej i Dworcowej. [124](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106109760) Czternaście lat później dziennikarz pisał, że miasteczko ma prawie pięć tysięcy hektarów. „Zmieściłbym na tym miejscu dwa miasta powiatowe z przyległościami”, żartował. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68088)
+
+![Ulice przepisane na pola](assets/ulice1954.webp)
+
+Miejskie nieruchomości, które mogą służyć rolnictwu. [124](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106109760)
+
+### Do Miastka
+
+29 listopada 1957 roku rząd przeniósł miasto z powiatu człuchowskiego do miasteckiego. [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf) To był koniec bardzo starej sprawy. Biały Bór leżał w ziemi człuchowskiej już za Krzyżaków. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![Do powiatu miasteckiego](assets/powiat1957.webp)
+
+„Dziennik Ustaw” przenosi miasto z powiatu człuchowskiego. [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
+
+### „Nie jest realne”
+
+Ukraińcy chcieli mieć szkołę. 19 czerwca 1958 roku dyrektor z ministerstwa napisał do kuratora w Koszalinie, że utworzenie osobnej szkoły z internatem w Białym Borze „nie jest realne”, bo nie będzie miała „warunków rozwoju i trwałości”. We wrześniu szkoła ruszyła. W 1961 roku dostała imię Tarasa Szewczenki. [114](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) W 1990 roku doszło liceum. Działa do dziś. [127](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+
+Śpiewano też po ukraińsku. W lipcu 1983 roku chór „Werchowyna” z Białego Boru wystąpił na festiwalu ukraińskich zespołów w Sopocie. Było ich tam około trzydziestu. [169](https://archive.org/details/student1985febru1784unse)
+
+![Szewczenko przed szkołą](assets/szkola2010.webp)
+
+Ukraińska szkoła i pomnik jej patrona. Zdjęcie: Krzysztof Masloch, CC BY-SA 3.0, Wikimedia Commons. [132](https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_Szk%C3%B3%C5%82_Og%C3%B3lnokszta%C5%82c%C4%85cych_im._Tarasa_Szewczenki_w_Bia%C5%82ym_Borze_oraz_pomnik_Tarasa_Szewczenki.jpg)
+
+### Kaplica na cmentarzu
+
+Cerkwi nie było. Od 1958 roku grekokatolicy modlili się w cmentarnej kaplicy. Miejscowy proboszcz z początku się nie zgadzał. Przyjeżdżał do nich ksiądz Stefan Dziubyna. Urzędnicy pilnie to śledzili. W poufnym piśmie z 1973 roku policzyli, że kaplica mieści około pięciuset osób i jest „dobrze utrzymana”. [134](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/3998/3839) Modlili się tam blisko czterdzieści lat. [115](https://www.bialybor.com.pl/strona/cerkiew-greckokatolicka-pw-npb-w-bialym-borze)
+
+### Gęsi w różach
+
+W 1967 roku miasto miało tysiąc ośmiuset mieszkańców i ani jednego bloku. Wodę brano z pomp. Kawiarenkę „Niespodzianka” urządzono w dawnej stajni. Osiemdziesiąt rodzin wyprowadziło się na lato do przybudówek, żeby wynająć pokoje wczasowiczom. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66712)
+
+Dwa lata później ta sama reporterka zapisała, że gęsi chodzą po różach, a na całe miasteczko jest jedna taksówka. Dodała: „W Białym Borze robi się problemy z tego, kto się komu ukłoni”. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70072)
+
+W 1985 roku gęsi miały się dobrze. Urząd szykował właśnie „decyzje administracyjne” dla mieszkańców za bałagan na podwórkach. Reporterka zajrzała na podwórko urzędu. „Pasą się tam gęsi, fruwają papiery i różne inne śmieci”, zapisała. [163](https://archive.org/details/glos-pomorza-iv-1985)
+
+### Stado, broń Boże stadnina
+
+Miasto miało jeszcze jednych mieszkańców. W Państwowym Stadzie Ogierów trzymano konie, które rozsyłano jako ojców źrebiąt. Dyrektor Zygmunt Krzysztofik rządził nim od 1956 do 1973 roku. [113](https://www.bialybor.com.pl/strona/tradycje-jezdzieckie-w-bialym-borze) Dziennikarze mylili nazwę. „Stada (broń boże Stadniny!)”, poprawiał jeden z nich. [119](https://archive.org/details/film-1968-10-20-nr-42) W 1965 roku działał już klub „Hubertus”, a cudzoziemcy płacili dewizami za wczasy w siodle. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900)
+
+### Step pod miastem
+
+Latem 1968 roku pod Biały Bór przyjechała ekipa „Pana Wołodyjowskiego”. Szukali stepu. Myśleli o Związku Radzieckim. Wybrali łąki pod miastem, bo przypominały step i blisko było do koni. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68641)
+
+Zdjęcia trwały czterdzieści pięć dni. Czterdzieści pięć razy ponad dwustu jeźdźców, Tatarów i Kozaków, przejeżdżało uliczkami Białego Boru. Chłopcy szli za nimi i wołali: „Panie ułan, rzuć pan strzałę!”. Dziennikarz „Filmu” zauważył, że wokół rynku zostały po wojnie „tylko kamienne schodki”, które „nie prowadzą do nikąd”. [119](https://archive.org/details/film-1968-10-20-nr-42)
+
+Kaskaderzy ze Związku Radzieckiego musieli wrócić do Moskwy. Reżyser Jerzy Hoffman spytał masztalerzy ze stada: „Kto na ochotnika?”. Zgłosiło się więcej chętnych, niż się spodziewano. [119](https://archive.org/details/film-1968-10-20-nr-42) Jeden z nich miał własne sumiaste wąsy. Po zdjęciach chciano mu je odkleić, bo wzięto je za sztuczne. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+
+Daniel Olbrychski polubił to miejsce. Wracał co roku. Za pierwszym razem przyjechał z Markiem Perepeczką na rowerach. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
+
+### Koń pozuje
+
+W sierpniu 1970 roku do stada przyjechali młodzi malarze. Masztalerze trzymali ogiery i ustawiali je „zgodnie z życzeniem artystów”. W niedzielę obrazy stanęły na dziedzińcu, a miasto przyszło je oglądać. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70562)
+
+### Pociąg o 4.52
+
+W grudniu 1971 roku remontowano tory do Słupska. Poranny pociąg się spóźniał, więc kolej kazała mu wyjeżdżać wcześniej. Z Białego Boru ruszał osiem minut przed piątą. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) A dworzec, przypomnijmy, stoi w polu.
+
+![Dworzec](assets/dworzec2014.webp)
+
+Półtora kilometra od rynku. Zdjęcie: Tomasz Sienicki, CC BY 3.0, Wikimedia Commons. [133](https://commons.wikimedia.org/wiki/File:Dworzec_kolejowy_w_Bia%C5%82ym_Borze_08_2014_ubt.JPG) [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+
+### Razem ze wsiami
+
+W grudniu 1972 roku postanowiono, że miasto i okoliczne wsie będą miały wspólną radę i wspólny urząd. Gazeta policzyła wtedy, że w miasteczku mieszka prawie dwa tysiące ludzi, o czterystu więcej niż dwanaście lat wcześniej. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72421)
+
+### Pod pawilonami od świtu
+
+W październiku 1982 roku reporterka stanęła na rynku w tłumie. Ludzie czekali, aż coś wreszcie „rzucą”. „Kto to widział, żeby zmuszać człowieka do stania w kolejce od świtu do popołudnia, i to na darmo”, usłyszała. W piątek o 12.10 sklep mięsny był zamknięty. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3678)
+
+### Przetańczmy kryzys
+
+Około 1980 roku ktoś w Białym Borze wypożyczył z biblioteki powieść „Czyż nie dobija się koni?”. „Wiadomo, koński temat”, skomentował recenzent „Filmu”. Naprawdę jest to książka o maratonie tańca. Działacze miejscowej młodzieżówki obejrzeli jeszcze film i rzucili hasło: „Przetańczmy kryzys”. Ktoś na górze zmienił je na „Przetańczmy lato”. [165](https://archive.org/details/film-1986-12-07-nr-49)
+
+Od 1980 roku tańczono co roku. [166](https://archives.cinemadureel.org/?p=9058) Dla zwycięzców było dwanaście tysięcy złotych. „Marne dwanaście tysięcy”, powiedział ktoś, „tyle kosztują sztruksy”. Latem 1983 roku wystartowało trzydzieści sześć par, w tym cieśla z uczennicą i bibliotekarka ze studentem. Za oknem wstawał kolejny świt. Jedni płakali, innych wynoszono nieprzytomnych. Po czterdziestu sześciu godzinach upadł Piotrek. [165](https://archive.org/details/film-1986-12-07-nr-49)
+
+Nakręciła to Beata Postnikoff. Jej „Maraton” pokazano w 1984 roku w konkursie festiwalu Cinéma du réel w Paryżu, [166](https://archives.cinemadureel.org/?p=9058) a dwa lata później w Nowym Jorku. [165](https://archive.org/details/film-1986-12-07-nr-49) W 1815 roku miasto udawało, że zdobywa Paryż. Tym razem naprawdę tam trafiło.
+
+### Dwudziestu siedmiu z czterdziestu czterech
+
+1 czerwca 1985 roku na mistrzostwach Polski jeźdźcy ruszyli w teren i lunęło. Trudną trasę ukończyło dwudziestu siedmiu z czterdziestu czterech. Wygrał Bogusław Jarecki. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3414) Trzy lata później jeździec miejscowego „Hubertusa”, Krzysztof Rogowski, był trzynasty na igrzyskach olimpijskich, na koniu Alkierz. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3963)
+
+### Rzeczpospolita Końska
+
+W świątecznym numerze z grudnia 1987 roku „Głos Pomorza” wydrukował reportaż ze stada. Na tym skraju miasta, pisał autor, „częściej można spotkać ślady kopyt niż kół”. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+
+Józef Mioduszewski uczył konie chodzić pod siodłem. Był kawalerzystą w 1939 roku, partyzantem i powstańcem. Jego szwadron liczył stu dwunastu żołnierzy. Zostało szesnastu. O sobie nie mówił prawie wcale. Sześć lat wcześniej przeszedł na emeryturę i obiecał sobie spać do dziewiątej. Pierwszego dnia obudził go dyrektor, bo koń dostał wysypki. Potem Mioduszewski skopał ogródek, uznał, że to nie ma sensu, i wrócił do stajni. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+
+### W piątek na okazję
+
+W lutym 1989 roku uczniowie szkoły rolniczej napisali do gazety. Od maja nie było autobusu z Koszalina do Chojnic. „W piątki tworzą się kilkudziesięcioosobowe kolejki, bez względu na pogodę”, skarżyli się. Stali na szosie i łapali okazję, żeby wrócić do domu. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3924)
+
+### 1438 rubli i 25 kopiejek
+
+Tyle zebrali mieszkańcy Iwano-Frankiwska, wtedy w Związku Radzieckim, na budowę ukraińskiej szkoły w Białym Borze. Wysłać pieniędzy nie mogli, bo przepisy na to nie pozwalały. Napisali więc do moskiewskich „Izwiestii”. List znamy z przeglądu prasy z kwietnia 1989 roku. [167](https://archive.org/details/jprs-report_jprs-eer-89-040) Czy ruble dotarły, nie wiemy.
+
+## 1989–2026 · Granatowa cerkiew i pusta stajnia
+
+Na początku lat dziewięćdziesiątych miasto było znane z koni i jeźdźców. Dziś przyjeżdża się tu do cerkwi. Stada już nie ma, a szkoła, która miała być nierealna, uczy dzieci z Ukrainy. [136](https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lpo~p_13_188_201403141059171394794757~id0~02,typ,kj.pdf) [135](https://centrumwolnosci.uksw.edu.pl/wp-content/uploads/sites/30/2026/02/Rola-kosciola-grekokatolickiego-4-1.pdf) [127](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+
+### „Od dziecka marzyłem”
+
+Jerzy Nowosielski był jednym z najważniejszych polskich malarzy. „Od dziecka marzyłem, żeby zaprojektować obiekt sakralny”, mówił. Spełniło się to w Białym Borze. Cerkiew budowano od 1992 do 1997 roku. [115](https://www.bialybor.com.pl/strona/cerkiew-greckokatolicka-pw-npb-w-bialym-borze)
+
+Nie przypomina innych. Fasada jest granatowa, a troje drzwi czerwonych. Między nimi stoją Matka Boska z Dzieckiem i Chrystus. Mają ciemne twarze. [129](https://commons.wikimedia.org/wiki/File:Bia%C5%82y_B%C3%B3r,_cerkiew_2025_08_31_005.jpg) Boczne ściany są bordowe, a obok wznosi się biała dzwonnica. [130](https://commons.wikimedia.org/wiki/File:Greek_Catholic_church_in_Bia%C5%82y_B%C3%B3r_(winter)_(2).jpg)
+
+![Ciemna twarz](assets/chrystus2019.webp)
+
+Chrystus na fasadzie cerkwi. Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [131](https://commons.wikimedia.org/wiki/File:Greek_Catholic_church_in_Bia%C5%82y_B%C3%B3r_(mural)_(1).jpg)
+
+### Pięć tysięcy gości
+
+Co roku we wrześniu, na odpust, przyjeżdża około pięciu tysięcy pielgrzymów. To ponad dwa razy więcej, niż miasto ma mieszkańców. [135](https://centrumwolnosci.uksw.edu.pl/wp-content/uploads/sites/30/2026/02/Rola-kosciola-grekokatolickiego-4-1.pdf) [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) W 2013 roku przyjechał zwierzchnik Kościoła greckokatolickiego, Światosław Szewczuk. [144](https://gosc.pl/doc/1705633.Wielkie-swieto-u-grekokatolikow) Rok później modlono się za zabitych w wojnie na Ukrainie. [118](https://koszalin.gosc.pl/doc/2169410.Panachyda-za-ofiary-wojny)
+
+![Cerkiew zimą](assets/zima2019.webp)
+
+Styczeń 2019 roku. Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [130](https://commons.wikimedia.org/wiki/File:Greek_Catholic_church_in_Bia%C5%82y_B%C3%B3r_(winter)_(2).jpg)
+
+### Pomnik na kopcu
+
+Przy szkole stoi na kopcu wielkie popiersie. To Taras Szewczenko, ukraiński poeta. Pomnik odsłonięto 22 września 1991 roku. [114](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) W roku szkolnym 2020/2021 w tutejszej podstawówce uczyło się sześćdziesięcioro troje dzieci. Trzydzieścioro ośmioro przyjechało z Ukrainy. [127](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+
+### Kamień nad Łobezem
+
+Chłopiec, który oswoił rybitwę, też ma swój pomnik. Nad jeziorem Łobez stoi kamień z tablicą po polsku i po niemiecku. Karl Ruß jest na niej „pisarzem ludowym”. [180](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/) Niecałe dwa kilometry na północ leży Paryż. [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378) [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+### Trudna rozmowa
+
+7 marca 2005 roku otwarto w mieście wystawę „Polacy–Ukraińcy 1939–1947”. Zrobił ją Instytut Pamięci Narodowej. [128](https://ipn.gov.pl/pl/aktualnosci/496,Otwarcie-wystawy-PolacyUkraincy-19391947-Bialy-Bor-7-marca-2005-r.html) Wiele tutejszych rodzin znało tę historię z własnego życia.
+
+### Wóz z Salzhausen
+
+We wrześniu 1997 roku Biały Bór podpisał umowę z niemiecką gminą Salzhausen. Z tej przyjaźni jest wóz strażacki. Miasto ma też partnerów w Niemczech, w Pasewalku i Bosau, oraz na Ukrainie. [116](https://www.bialybor.com.pl/strona/kontakty-zagraniczne)
+
+### Koniec stada
+
+W 2011 roku odbyły się tu jeszcze mistrzostwa Polski jeźdźców i zawody międzynarodowe. Potem państwowa spółka, która zarządzała stadem, zlikwidowała je. Do połowy 2013 roku sprzedano dwadzieścia koni hodowlanych. W 2011 roku brano za nie średnio siedem i pół tysiąca złotych. Pensjonat „Hubertus”, świeżo po remoncie, oddano państwowej agencji. [136](https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lpo~p_13_188_201403141059171394794757~id0~02,typ,kj.pdf)
+
+### Wybory w styczniu
+
+31 października 2012 roku zmarł burmistrz Franciszek Lech Kwaśniewski. [141](https://kadencja.pkw.gov.pl/obs/pl/320000/321503.html) Nowego wybierano 27 stycznia 2013 roku. Kandydatów było pięcioro. Wygrał Paweł Mikołajewski, który rządzi do dziś. [142](https://kadencja.pkw.gov.pl/aw/pl/20130127-321503-WBPP/index.html) [137](https://koszalin.kbw.gov.pl/uploaded_files/1712711991_1712665606obwieszczenie-wbp-tura-1-szczecin.pdf)
+
+### Od fotoradarów do pustelni
+
+W 2019 roku biskup Edward Dajczak poświęcił ziemię między Białym Borem a Miastkiem. Ma tam stanąć czternaście domków dla ludzi, którzy szukają ciszy. „Ma być dziko, niedostępnie”, mówił ksiądz, szef stowarzyszenia, które buduje pustelnię. Burmistrz zażartował, że miasto słynęło dotąd z fotoradarów. [143](https://koszalin.gosc.pl/doc/5758239.Miejsce-dotykania-Tajemnicy)
+
+### Ilu nas jest
+
+Na koniec 2025 roku miasto miało 2053 mieszkańców. W 1998 roku podawano 2454, a rok później 2156, bo najpewniej zmieniono sposób liczenia. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) Najwięcej, 2611, zapisano w 1925 roku. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Ulice pamiętają
+
+Z nazw ulic można złożyć krótką historię miasta. 26 Lutego to dzień z 1945 roku. Święty Hubert jest patronem myśliwych i jeźdźców. Bazyli Hrynyk był księdzem greckokatolickim. [138](https://wybory2010.pkw.gov.pl/geo/pl/320000/321503.html)
+
+### Fontanna na rynku
+
+Rynek ma się zmienić. Przebudowę zaplanowano od czerwca 2026 do końca 2027 roku, za ponad pięć i pół miliona złotych. Stanie na nim fontanna. Zaplanowano też badania archeologów. [117](https://www.bialybor.com.pl/strona/zagospodarowanie-zabytkowej-przestrzeni-publicznej-w-centrum-bialego-boru) Może znajdą coś z miasta, które spłonęło przed Bożym Narodzeniem 1410 roku.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**16 X 1383** — Pierwsza wzmianka o krzyżackim domu. Miasto powstało najpewniej kilka miesięcy wcześniej. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+**17 VI 1395** — Wielki mistrz odnawia przywilej. To najstarszy, którego treść znamy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**10 VIII 1408** — Proboszcz dostaje wieś Biskupice. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**XII 1410** — Ludzie z księstwa słupskiego palą miasto. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+**1443** — Dom prokuratora wydaje dwa razy więcej, niż zarabia. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**27 II 1455** — Wielki mistrz oddaje miasto w zastaw dwóm rycerzom. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+**27 X 1466** — Król oddaje miasto w zastaw, osiem dni po pokoju. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+**VI 1498** — Pisarz króla zapisuje nazwę „Bialbork”. [18](http://agadd2.home.net.pl/metrykalia/MK/0016/PL_1_4_1-016_0219.html)
+
+**1567** — Starostwo do końca życia dla Feliksa i Barbary Konarskich. [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
+
+**1570** — Osiemdziesiąt jeden domów. [12](https://jbc.bj.uj.edu.pl/dlibra/publication/798568)
+
+**5 IV 1661** — Jan Kazimierz pozwala staroście rąbać drwa dla miasta w sąsiednich lasach. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**13 XI 1664** — Urzędnicy króla opisują miasto i „wielką ruinę”. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**23 V 1726** — Chojnice bronią szewców z Białego Boru. [11](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=16)
+
+**27 V 1741** — Prymas każe proboszczowi mieszkać w mieście. [24](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
+**16 V 1747** — Pogrzeb pastora Proeleusa, po pięćdziesięciu trzech latach służby. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711)
+
+**19 IV 1765** — Wielki pożar. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+**29 III 1768** — Ostatni starosta, Henryk Goltz. [21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm)
+
+**1777** — 634 mieszkańców i czterdzieści dziewięć pustych placów. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386)
+
+**1815** — Miasto odgrywa zdobycie Paryża. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
+
+**1834** — Dwudziestu siedmiu nowych nauczycieli i koniec seminarium. [61](https://www.digitale-sammlungen.de/de/view/bsb10692391?page=911) [60](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=25)
+
+**6 X 1842** — Poświęcenie synagogi. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686)
+
+**30 I 1860** — Odezwa o pomoc dla głodujących. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
+
+**20 IX 1865** — Zaczyna działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
+
+**1871** — Nowy kościół na rynku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+**1 X 1878** — Pierwsze pociągi. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
+
+**VIII 1881** — Napad na Żydów. Czterdzieści dwie wybite szyby synagogi. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+**29 IX 1893** — Balon „Phönix” nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
+
+**IV 1900** — Dwa napady na synagogę w jednym miesiącu. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798)
+
+**1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+**1932** — Pięćset pięćdziesiąt lat miasta. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+**17 II 1945** — Polskie samoloty wysadzają pociąg z paliwem. [162](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008)
+
+**25/26 II 1945** — Nocny szturm. Rano miasto jest zajęte. [52](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+**8 VII 1946** — Rada powiatowa uważa, że miasto jest za małe na miasto. [101](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+**16 XII 1946** — Urzędowa nazwa: Biały Bór. [125](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf)
+
+**14 IX 1947** — Osiemdziesiąt osiem rodzin ukraińskich, osiemdziesiąt jeden polskich. [102](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**29 XI 1957** — Rząd przenosi miasto do powiatu miasteckiego. [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
+
+**IX 1958** — Szkoła z ukraińskim językiem. [127](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+
+**lato 1968** — Czterdzieści pięć dni „Pana Wołodyjowskiego”. [119](https://archive.org/details/film-1968-10-20-nr-42)
+
+**XII 1972** — Zapada decyzja: miasto i wsie będą miały wspólną radę i urząd. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72421)
+
+**lato 1983** — Maraton tańca i film, który trafił do Paryża. [165](https://archive.org/details/film-1986-12-07-nr-49) [166](https://archives.cinemadureel.org/?p=9058)
+
+**1 VI 1985** — Mistrzostwa Polski jeźdźców w ulewie. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3414)
+
+**22 IX 1991** — Pomnik Tarasa Szewczenki. [114](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor)
+
+**1997** — Cerkiew Jerzego Nowosielskiego jest gotowa. [115](https://www.bialybor.com.pl/strona/cerkiew-greckokatolicka-pw-npb-w-bialym-borze)
+
+**2011–2013** — Koniec stada ogierów. [136](https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lpo~p_13_188_201403141059171394794757~id0~02,typ,kj.pdf)
+
+**27 I 2013** — Wybory burmistrza w środku kadencji. [142](https://kadencja.pkw.gov.pl/aw/pl/20130127-321503-WBPP/index.html)
+
+**2019** — Ziemia pod pustelnię. [143](https://koszalin.gosc.pl/doc/5758239.Miejsce-dotykania-Tajemnicy)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Białym Borze?
+
+*Samo miasto, bez wsi z gminy*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1773 | 636 | Pierwszy rok po rozbiorze. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) |
+| 1777 | 634 | Pruski opis miasta. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) |
+| 1783 | 815 | Pruski opis miasta. [31](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86) |
+| 1820 | 700 | Druk z 1930 roku. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) |
+| 1846 | 1461 | Pruska lista miast. [97](https://www.digitale-sammlungen.de/de/view/bsb10813953?page=164) |
+| 1867 | 2186 | Spis powszechny. [44](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 2144 | 1993 ewangelików, 51 katolików, 93 Żydów. [44](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1875 | 2177 | Spis powszechny. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1880 | 2419 | Spis powszechny. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1885 | 2399 | 2269 ewangelików, 47 katolików, 83 Żydów. [45](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) |
+| 1890 | 2237 | Spis powszechny. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1895 | 2468 | 2308 ewangelików, 63 katolików, 93 Żydów. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
+| 1905 | 2511 | 2361 ewangelików, 74 katolików, 76 Żydów. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67) |
+| 1910 | 2469 | 2334 ewangelików, 70 katolików, 57 Żydów wśród mówiących po niemiecku. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) |
+| 1925 | 2611 | Spis powszechny. Najwyższa liczba, jaką znamy. Druk z 1930 roku podaje 2603. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) |
+| 1933 | 2396 | Spis powszechny. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 2294 | Spis powszechny. [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1950 | 800 | W zaokrągleniu. [155](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
+| 1955 | 1200 | W zaokrągleniu. [155](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
+| 1960 | 1400 | W zaokrągleniu. [155](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
+| 1967 | 1800 | Liczba z gazety. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66712) |
+| 1995 | 2377 | Stan na koniec roku. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+| 1998 | 2454 | Rok później podano już tylko 2156, najpewniej przez inny sposób liczenia. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+| 2002 | 2113 | Stan na koniec roku. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+| 2010 | 2246 | Stan na koniec roku. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+| 2019 | 2210 | Stan na koniec roku. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+| 2025 | 2053 | Stan na koniec roku. [152](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) |
+
+### Imiona i nazwiska
+
+**Konrad Zöllner** — wielki mistrz, dał miastu pierwszy przywilej
+
+**Heinrich Krischwitz** — prokurator, 1397 rok
+
+**Peter Malzan** — proboszcz, dostał całą wieś
+
+**Claus Kameke** — rycerz, obiecał bronić miasta
+
+**Peter Glasenapp** — wójt z Bobolic, spalił miasto
+
+**Jacob Becker, Burkart Senger, Swantosch Redwan** — okradzeni mieszczanie
+
+**Eynwalt Bonin** — sąsiad oskarżony o kradzież koni
+
+**Kord Glasenapp** — wierzyciel Krzyżaków
+
+**Feliks i Barbara Konarscy** — starostowie
+
+**Iacobus Ferraeus** — student w Rostocku, 1611 rok
+
+**Samuel** — pastor, zmarł około 1632 roku
+
+**Maciej Kol** — właściciel domu zamiast szkoły
+
+**Gerzy Nest** — młynarz, tuczył pańskie wieprze
+
+**Bertholdus Proeleus** — pastor przez 53 lata
+
+**Franciszek Teodor Weyher** — starosta
+
+**Henryk i Zofia Goltzowie** — ostatni starostowie
+
+**Sorgatz** — burmistrz, szukał posady w Chojnicach
+
+**Ladendorff** — poborca podatków, reżyser „Paryża”
+
+**Plath** — folusznik, „Napoleon”
+
+**Hoyer** — karczmarz, „Blücher”
+
+**Ortmann** — harfistka i trębaczka
+
+**David Saalfeld** — handlarz, uratował bednarza
+
+**Lewin** — kupiec, stracił porcelanę
+
+**Joachim Schmidt** — proboszcz, XVI wiek
+
+**Anton von dem Borne** — zubożały szlachcic
+
+**Samuel Orthmann** — nauczyciel, urodzony w mieście
+
+**Ulrich** — pastor, uczył nauczycieli
+
+**Karl Ruß** — znawca ptaków, urodzony w mieście
+
+**J. Klein** — rabin ze Słupska
+
+**Johann Lange** — szewc, uratował dziecko
+
+**Carl Roggenbuck, Albert Reimann** — żołnierze pochowani pod Dijon
+
+**Kutschke** — burmistrz, 1868 rok
+
+**Putz** — lekarz
+
+**Lefèvre** — kupiec i jego żona
+
+**Wilhelm Winde** — krawiec, skazany za rozruchy
+
+**Lichtfuß** — młynarz od mostu
+
+**Kohls, Friedländer, Blumenthal, Scheffler** — kupcy, około 1885 roku
+
+**Georg Maercker** — generał, urodzony w mieście
+
+**Hans Jakob Schmitz** — historyk miasta
+
+**Ernestine Jacks** — z domu Kohls, ofiara Zagłady
+
+**Erna Freimann** — z domu Lefevre, ofiara Zagłady
+
+**Hedwig i Ruth Margoniner** — ofiary Zagłady
+
+**Sorokin, Łoszak, Makarienkow** — radzieccy pancerniacy
+
+**Stefan Dziubyna** — pierwszy proboszcz greckokatolicki
+
+**Zygmunt Krzysztofik** — dyrektor stada ogierów
+
+**Jerzy Hoffman, Daniel Olbrychski** — filmowcy
+
+**Beata Postnikoff** — reżyserka filmu o maratonie tańca
+
+**Krzysztof Rogowski** — jeździec, olimpijczyk
+
+**Józef Mioduszewski** — kawalerzysta, uczył konie
+
+**Jerzy Nowosielski** — malarz, autor cerkwi
+
+**Franciszek Lech Kwaśniewski, Paweł Mikołajewski** — burmistrzowie
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich papierach szukaj nazwy *Baldenburg*, zwykle z dopiskiem *Kreis Schlochau*. Ludzie z gospodarstw pod miastem mają wpis *Abbau Baldenburg*. [172](https://doi.org/10.5281/zenodo.18330751) W polskich sprzed rozbiorów trafisz na *Bialbork*, *Bialborg* i *Białembork*, a w pierwszych latach po wojnie na *Białybór*. [20](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) [22](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) [122](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085)
+
+Prawie wszyscy mieszkańcy byli ewangelikami. Do tutejszej parafii ewangelickiej należały też między innymi Grabowo, Brzeźnica, Biała, Trzebiele i Pieniężnica. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) Rodziny wysiedlone w akcji „Wisła” mają swoje ślady w wykazach przesiedleńców z 1947 roku.
+
+Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik niemieckich słów](https://adamzorib.github.io/czarne/slownik.html) z metryk i map. [182](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia rynku sprzed 1945 roku i z pierwszych lat po wojnie. Fotografie z planu „Pana Wołodyjowskiego”. Pamiątki po stadzie ogierów. Wspomnienia o drodze w wagonach w 1947 roku i o szkole Szewczenki. Listy ludzi, którzy musieli stąd wyjechać w 1945 roku.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Białym Borem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Biały Bór (Baldenburg)
+
+Miasto najpewniej od 1382 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+### Folusz (Walkmühle)
+
+W 1815 roku udawał Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) W 1909 roku mieszkali w nim letnicy. [75](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf)
+
+### Biała (Wittfelde)
+
+W 1664 roku stał tu drewniany dwór starosty. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Trzmielewo (Stremlau)
+
+W 1664 roku z siedmiu gospodarzy zostało dwóch. [8](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1947 roku wszystkie rodziny były ukraińskie. [102](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+### Biskupice (Bischofthum)
+
+W 1408 roku cała wieś przypadła proboszczowi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Stepień (Stepen)
+
+Stąd była kobieta, którą w 1897 roku „skusił diabeł”. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_300_264841)
+
+### Brzeźnica (Briesnitz)
+
+Obok w 1397 roku założono wieś Neufeld, na lichej ziemi. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Brzezie (Eickfier)
+
+W 1948 roku mieszkańcy miasta jeździli tu do urzędnika. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119)
+
+### Pieniężnica (Penkuhl)
+
+Należała do ewangelickiej parafii w Białym Borze. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+### Drzonowo (Schönau)
+
+W 1875 roku rząd chciał oddać je Pomorzu razem z miastem. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896)
+
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Koczała](https://adamzorib.github.io/koczala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Starzno](https://adamzorib.github.io/starzno/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Biały Bór na mapie z 1936 roku
+
+Zaczynamy na rynku, kończymy tam, gdzie mógł stać krzyżacki dom.
+
+### Rynek (Markt)
+
+Stał tu kościół ewangelicki z 1871 roku. Spłonął w 1945 roku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+### Kąpielisko (Badeanstalt)
+
+Jezioro Ławiczka. Około 1930 roku miasto urządziło tu nowe kąpielisko. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](https://igrek.amzp.pl/TK25_2167)
+
+### Schronisko (Jugendherberge)
+
+Dawny wiatrak na wzgórzu, od 1927 roku nocleg dla młodzieży. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](https://igrek.amzp.pl/TK25_2167)
+
+### Tartak (Sägewerk)
+
+Na mapie ma skrót „S.W.”. [170](https://igrek.amzp.pl/TK25_2167) W 1909 roku zbankrutowała tutejsza firma tartaczna Bütow i Grönke. Była winna ponad dwieście tysięcy marek. Czy to ten tartak, nie wiemy. [68](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171)
+
+### Zatoka (Flake)
+
+Początek jeziora Bielsko. Tu wpada struga, która płynie przez miasto. [170](https://igrek.amzp.pl/TK25_2167)
+
+### Półwysep (Borwel)
+
+Opowiadano, że stał tu krzyżacki dom. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) Około 1932 roku kopano, ale śladów nie znaleziono. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Na dzisiejszej mapie jest tu podpis „Miejsce dawnego Zamku Białoborskiego”. [171](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
+
+## Baldenburg, die Stadt am weißen Wasser
+
+Baldenburg erhielt sein Stadtrecht wohl Ende 1382. Die erste Handfeste ist verloren. Am 17. Juni 1395 erneuerte sie der Hochmeister Konrad von Jungingen. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Vor Weihnachten 1410 brannten Leute aus dem Herzogtum Stolp die Stadt mit der Kirche nieder. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Ab 1466 gehörte sie zum Königreich Polen. In den Büchern des Königs heißt sie 1498 „Bialbork”. [18](http://agadd2.home.net.pl/metrykalia/MK/0016/PL_1_4_1-016_0219.html)
+
+Am 19. April 1765 brannte die Stadt ab. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) 1815 spielten die Bürger die Einnahme von Paris nach. Paris war die Walkmühle zwischen den Seen. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Aufgeschrieben hat das Karl Ruß, der Vogelkundler, 1833 hier geboren. [83](https://www.digitale-sammlungen.de/de/view/bsb12059701?page=40) [180](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/)
+
+Am 6. Oktober 1842 wurde die neue Synagoge geweiht. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686) 1881 und 1900 wurde sie angegriffen. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) 1878 kam die Eisenbahn. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) In der Nacht zum 26. Februar 1945 nahm die Rote Armee die Stadt ein. Danach brannte sie zum größten Teil nieder. [52](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+Einwohner: 634 im Jahr 1777, 2469 im Jahr 1910, 2611 im Jahr 1925. [32](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) [49](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Seit Dezember 1946 heißt die Stadt amtlich Biały Bór. [125](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf) 1947 kamen viele Ukrainer, die aus Südostpolen vertrieben worden waren. [102](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+Wir suchen das Buch von Hans Jakob Schmitz über die Stadt (Schneidemühl 1932), Fotos und Berichte über den Februar 1945 und über die jüdischen Familien.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 157–158, nr 151 (obrazy 179–180): odnowiony przywilej miejski, Czarne (Hammerstein), 17 VI 1395; pod spodem objaśnienie nazwy miasta. — Odczyt ze skanu · XII 2026
+
+2. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 155–156, nr 149 (obrazy 177–178): 8 V 1391, świadek „bruder Vlrich von Lichtenberg pflegir zcur Baldinburg”. — Odczyt ze skanu · XII 2026
+
+3. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 161–162, nr 153 (obrazy 183–184): 19 IV 1397, przywilej wsi Neufeld (osada przy Brzeźnicy) dla Clawsa Czeensnydera; świadek Heynrich Krischwitz, prokurator w Białym Borze. — Odczyt ze skanu · XII 2026
+
+4. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 167–168, nr 159 i 160 (obrazy 189–190): 10 VIII 1408, wieś Bischofthum dla proboszcza Petera Malzana; niżej o pożarze i odnowieniu przywileju miasta w 1408 r. — Odczyt ze skanu · XII 2026
+
+5. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 191, nr 180 (obraz 213): „Des pflegers rechenschafft zcu Baldenburg”, rachunek prokuratora za 1443 rok. — Odczyt ze skanu · XII 2026
+
+6. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) · DE  
+   S. 535: 2 skojce „of dy tofel im dorfe zwischen Baldenburg und Hamersteyne”, wiosna 1409. — Odczyt ze skanu · XII 2026
+
+7. [F. A. Vossberg, Geschichte der Preußischen Münzen und Siegel, Berlin 1843](https://www.digitale-sammlungen.de/de/view/bsb11755942?page=267) · DE  
+   S. 50 (obraz 64): pożar i odnowienie przywileju w 1408 roku; tablica XVIII, nr 73 (obraz 267): najstarsza znana pieczęć miasta, panna między dwiema gałęziami, napis BALDEN BORCH. — Odczyt ze skanu · XII 2026
+
+8. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 476–485 (obrazy 494–503): „Lustracya Starostwa Baldemburskiego” z 13 XI 1664, dwór w Wittfeldzie, miasto (s. 478–479), wsie. — Odczyt ze skanu · XII 2026
+
+9. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreußen, Kreis Schlochau, Gdańsk 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
+   S. 396 (obraz 167): czerwony ornat, w którym miano zastrzelić proboszcza w 1640 roku; kościoły i dzwony. — Odczyt ze skanu · XII 2026
+
+10. [Preußische Lieferung alter und neuer Urkunden, t. 1, Lipsk 1755](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711) · DE  
+   S. 701–703 (obrazy 711–713): kaznodzieje luterscy w Białym Borze od około 1632 do 1747 roku. — Odczyt ze skanu · XII 2026
+
+11. [P. Brennecke, Urkunden der Stadt Pr. Friedland aus den Jahren 1650–1750, program progimnazjum w Debrznie, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=16) · DE  
+   S. 16–17 (obrazy 16–17): list Chojnic z 23 V 1726 w obronie szewców z Białego Boru; s. 8–10, 14 i 28: listy i zaświadczenia z lat 1681–1721. — Odczyt ze skanu · XII 2026
+
+12. [Źródła dziejowe, t. 23: Prusy Królewskie, rejestr poborowy z 1570 r., wyd. I. T. Baranowski, Warszawa 1911](https://jbc.bj.uj.edu.pl/dlibra/publication/798568) · ŁAC  
+   S. 230: „Baldenberg oppidum”, 28 domów w rynku, 53 przy ulicach, 77 łanów, tartak i młyn; s. 230–231 wsie parafii; s. 309 inny podatek miast. — Odczyt ze skanu · XII 2026
+
+13. [R. Kubicki, Wykaz czynszów i służb komturstwa człuchowskiego z 1446 roku, Zapiski Historyczne 82, 2017, z. 3](https://doi.org/10.15762/ZH.2017.38) · DE  
+   S. 112: konie i zbroja prokuratora z Białego Boru; s. 118: „Baldenburg hoth dyß jor getzinset 3 1/2 mr … sundir ist wuste”. — Sprawdzono ze źródłem · XII 2026
+
+14. [Nachrichten über die Familie der Grafen und Freiherrn von der Goltz, 1885](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783) · DE  
+   Heinrich von der Goltz, starosta od 29 III 1768, i 14 000 talarów odszkodowania po 1772 roku. — Odczyt ze skanu · XII 2026
+
+15. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=67) · DE  
+   S. 53, przyp. 34: po pożarze kościoła starosta Weiher sprzeciwia się odbudowie, list z 18 IX 1765 w archiwum toruńskim. — Opracowanie wtórne · odczyt XII 2026
+
+16. [Scriptores rerum Prussicarum, t. 3, Lipsk 1866](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=335) · DE  
+   S. 325, przyp. 5: nadanie z 29 VIII 1410 r. dla Bogusława VIII słupskiego. — Odczyt ze skanu · XII 2026
+
+17. [Bernhard Schmid, Baldenburg zur Ordenszeit, Altpreußische Forschungen 7, 1930, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) · DE  
+   S. 1–10 artykuł, s. 11–16 sześć dokumentów z archiwum w Królewcu: spis szkód z 1410 r., szkody mieszczan z lat 1411–1413, skarga na Kamekego, kradzież koni prokuratora, zastaw z 27 II 1455. — Odczyt ze skanu · XII 2026
+
+18. [Metryka Koronna, księga MK 16, s. 212, Archiwum Główne Akt Dawnych](http://agadd2.home.net.pl/metrykalia/MK/0016/PL_1_4_1-016_0219.html) · ŁAC  
+   Zgoda na wykup „Hamersteyn et Bialbork” dla Jakuba z Glinek, Kraków, czerwiec 1498 r. — Odczyt ze skanu · XII 2026
+
+19. [Metryka Koronna, księga MK 70, s. 108a, Archiwum Główne Akt Dawnych](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html) · ŁAC  
+   „Hamerschteyn, Bialborg” na liście dóbr człuchowskich, 1545 r. — Odczyt ze skanu · XII 2026
+
+20. [Metryka Koronna, księga MK 100, k. 368v–369, Archiwum Główne Akt Dawnych](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) · ŁAC  
+   „Donatio Praefecturarum Hamerstein et Bialbork”: starostwa w dożywociu Feliksa Konarskiego i Barbary z Żelisławia, 1567 r. — Odczyt ze skanu · XII 2026
+
+21. [Metryka Koronna, Sigillata 33, s. 13, Archiwum Główne Akt Dawnych](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm) · ŁAC  
+   29 III 1768: Franciszek Teodor Weyher może odstąpić starostwo małżonkom Goltzom. — Odczyt ze skanu · XII 2026
+
+22. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1, Toruń 1903](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   S. 309–310: Białembork, parafia i 6 włók plebana; domysł o starszym kościele w Bielsku. — Odczyt ze skanu · XII 2026
+
+23. [Dzwony kościelne w diecezji chełmińskiej, 1926](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) · PL  
+   S. 88: kościół ewangelicki z 1766 r. i dwa dzwony z 1765 i 1766 r. — Odczyt ze skanu · XII 2026
+
+24. [Ad historiam ecclesiasticam Pomeraniae apparatus pauper, Fontes Towarzystwa Naukowego w Toruniu, 1912–1915](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · ŁAC  
+   S. 469 (obraz 517): parafia Baldeburg z filią Wittenfeld; s. 475 (obraz 523): nakaz dla proboszcza w dekrecie arcybiskupa Szembeka, Nakło, 27 V 1741. — Odczyt ze skanu · XII 2026
+
+25. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 188, nr 178 (obraz 210): opis granicy z księstwem słupskim, odpis z 1438 r., dąb przy Baldenburgu i miecze przy drodze bobolickiej. — Odczyt ze skanu · XII 2026
+
+26. [Beiträge zu der Geschichte des alt-hinterpommerschen Geschlechts der v. Glasenapp, cz. 2, 1897](https://www.digitale-sammlungen.de/de/view/bsb11736307?page=48) · DE  
+   S. 41–42: 500 łanów od biskupa Fryderyka w 1342 r. między późniejszym Baldenburgiem a Czarnem; s. 91–92: listy z lat 1453–1476 o zastawie „Stadt und Schloss Balde”. — Odczyt ze skanu · XII 2026
+
+27. [Die Matrikel der Universität Rostock, wyd. A. Hofmeister, t. 3, 1895](https://www.digitale-sammlungen.de/de/view/bsb11626548?page=26) · ŁAC  
+   S. 2, nr 86: „Iacobus Ferraeus Baldenburgensis Borussus”, lato 1611. — Odczyt ze skanu · XII 2026
+
+28. [G. Dierfeld, Die Verwaltungsgrenzen Pommerellens zur Ordenszeit, Altpreußische Forschungen 10, 1933, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10101_300.202089289/page/n55/mode/1up) · DE  
+   S. 47–49: granica z Pomorzem z 1313, 1350, 1417 i 1438 roku, dąb przy Białym Borze i spór z książką J. Schmitza. — Odczyt ze skanu · XII 2026
+
+29. [K. Ruß, Alte Geschichten aus Westpreußen und Hinterpommern. 1. Die Einnahme von Paris, „Buch der Welt”, rocznik 30, 1871](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) · DE  
+   s. 71–74: zabawa w zdobycie Paryża w 1815 r., młyn folusz jako Paryż; upadek sukiennictwa, brak dróg; s. 72 na skanie, reszta w tekście maszynowym — Odczyt ze skanu · XII 2026
+
+30. [K. Ruß, Die Seeschwalben. Eine Naturbeobachtung, „Aus der Heimath”, nr 9, 1862](https://www.digitale-sammlungen.de/de/view/bsb10478944?page=74) · DE  
+   szpalty 130–133: jezioro, wieża, rybitwy i oswojony ptak — Odczyt ze skanu · XII 2026
+
+31. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2: Westpreussen, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=86) · DE  
+   s. 72–73 (skany 86–87): opis miasta; pożar 1765, 150 dymów, 815 mieszkańców w 1783 r., 50 sukienników — Odczyt ze skanu · XII 2026
+
+32. [A. Groth o małych miastach Prus Królewskich po 1772 r., „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) · DE  
+   s. 364 (skan 380): ludność 1773 i 1777; s. 370 (skan 386): 110 majstrów, w tym 50 sukienników i 42 szewców; s. 360–368: puste place, sprzęt pożarowy — Odczyt ze skanu · XII 2026
+
+33. [J. E. Jörg, Der Irvingianismus, 1856](https://www.digitale-sammlungen.de/de/view/bsb10449560?page=175) · DE  
+   s. 167: „święci” chodzą nago po ulicy, kłopoty z policją w Bobolicach i w Białym Borze — Odczyt ze skanu · XII 2026
+
+34. [„Kurier für Niederbayern”, sierpień 1881 (wiadomość z Prus Zachodnich)](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) · DE  
+   s. 2: rozruchy przeciw Żydom w Białym Borze 1 VIII 1881, 42 szyby w synagodze, 80-letni policjant — Odczyt ze skanu · XII 2026
+
+35. [„Germania” (Berlin), 22 VII 1882, dział sądowy](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=156) · DE  
+   proces krawca Wilhelma Winde przed sądem w Chojnicach; napad na dom kupca Lefèvre’a 2 VIII 1881 — Odczyt ze skanu · XII 2026
+
+36. [„Mitteilungen aus dem Verein zur Abwehr des Antisemitismus” 10, 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) · DE  
+   skan 129: wybite szyby w synagodze i u kupców Blumenthala i Friedländera; skan 145: gazeta pyta, kto zniszczył synagogę — Odczyt ze skanu · XII 2026
+
+37. [„Thorner Ostdeutsche Zeitung”, nr 97, 27 IV 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798) · DE  
+   za „Geselliger”: wnętrze synagogi w Białym Borze zdemolowane, nagroda 100 marek, trzej żandarmi — Odczyt ze skanu · XII 2026
+
+38. [„Der Gesellige”, nr 97, 27 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196) · DE  
+   oświadczenie rządowe: do Białego Boru wysłano dodatkowych żandarmów — Odczyt ze skanu · XII 2026
+
+39. [Dr. Putz, Zur Behandlung des Schlangenbisses…, „Berliner klinische Wochenschrift”, 14 VII 1873](https://www.digitale-sammlungen.de/de/view/bsb10943870?page=340) · DE  
+   lekarz z Białego Boru leczy ośmiolatkę ukąszoną przez żmiję 15 VIII 1872 r. — Odczyt ze skanu · XII 2026
+
+40. [Amtsblatt rejencji w Kwidzynie, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=89) · DE  
+   nagroda dla szewca Johanna Lange za uratowanie pięcioletniego syna kupca Ehrenwertha, 12 II 1851 — Odczyt ze skanu · XII 2026
+
+41. [Urkundenbuch zu der Lebensgeschichte Friedrichs des Großen, 1834](https://www.digitale-sammlungen.de/de/view/bsb11426660?page=132) · DE  
+   nr 282, 1 IV 1775: burmistrz Sorgatz prosi o posadę inspektora solnego, dostał ją kapitan v. Blücher — Odczyt ze skanu · XII 2026
+
+42. [Neue Deutsche Biographie, t. 15, 1987, hasło Maercker](https://www.digitale-sammlungen.de/de/view/bsb00016333?page=652) · DE  
+   generał Georg Maercker, urodzony w Białym Borze 21 IX 1865 r. — Opracowanie wtórne · odczyt XII 2026
+
+43. [Deutsches Rotes Kreuz, Vermisstenbildliste, tom VC: Volkssturm](https://archive.org/details/vc-vbl) · DE  
+   zaginieni z Volkssturmu powiatu Człuchów; ostatnie wiadomości z Białego Boru z lutego 1945 r. — Odczyt ze skanu · XII 2026
+
+44. [Die Gemeinden und Gutsbezirke des Preussischen Staates. I. Provinz Preussen, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   s. 482–483 (skany 496–497): 2144 mieszkańców w 1871 r., 2186 w 1867 r., wyznania i umiejętność czytania — Odczyt ze skanu · XII 2026
+
+45. [Gemeindelexikon für die Provinz Westpreußen (spis 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) · DE  
+   s. 158–159 (skany 172–173): 2399 mieszkańców, 296 domów, wyznania, powierzchnia — Odczyt ze skanu · XII 2026
+
+46. [Gemeindelexikon für die Provinz Westpreußen (spis 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
+   s. 154–155 (skany 170–171): 2468 mieszkańców, 301 domów, wyznania, dworzec, więzienie, szpital — Odczyt ze skanu · XII 2026
+
+47. [Gemeindelexikon für die Provinz Westpreußen (spis 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67) · DE  
+   s. 110–111: 2511 mieszkańców, 315 domów, wyznania i język — Odczyt ze skanu · XII 2026
+
+48. [Gemeindelexikon, Regierungsbezirk Marienwerder (spis 1 XII 1910)](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) · DE  
+   s. 52–53: 2469 mieszkańców, 320 domów, język i wyznanie — Odczyt ze skanu · XII 2026
+
+49. [M. Rademacher, Deutsche Verwaltungsgeschichte, powiat Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   mieszkańcy miasta: 1875, 1880, 1890, 1925, 1933, 1939 — Opracowanie wtórne · odczyt XII 2026
+
+50. [H. Czeponko, Pod Białym Borem 25 lutego 1945, „Głos Pomorza”, 25 II 1985, nr 47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
+   s. 3: marsz 3 Korpusu Pancernego Gwardii, bunkry i barykady na ulicach miasta — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Konitzer Tageblatt”, grudzień 1887](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84455) · DE  
+   40 kobiet szyje ubrania dla ubogich w hotelu Dittmara — Tekst rozpoznany maszynowo · XII 2026
+
+52. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-Pomieranskaja nastupatielnaja opieracyja sowietskich wojsk, 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   s. 113–116: przebieg nocnej walki w Białym Borze, 25/26 II 1945 — Sprawdzono ze źródłem · XII 2026
+
+53. [K. Rokossowski, Sołdatskij dołg, 1988](http://militera.lib.ru/memo/russian/rokossovsky/23.html) · RU  
+   s. 318–319: Biały Bór zajęty rankiem 26 II 1945 — Sprawdzono ze źródłem · XII 2026
+
+54. [Stolpersteine Berlin: Erna Freimann z domu Lefevre](https://www.stolpersteine-berlin.de/en/biografie/8251) · DE  
+   urodzona w Białym Borze 10 X 1889; wywieziona 19 X 1942 do Rygi, zamordowana 22 X 1942 — Sprawdzono ze źródłem · XII 2026
+
+55. [Gedenkbuch, Bundesarchiv: Hedwig Margoniner z domu Kohls](https://www.bundesarchiv.de/gedenkbuch/en924757) · DE  
+   urodzona w Białym Borze 13 V 1898; 19 IX 1942 obóz Ravensbrück — Sprawdzono ze źródłem · XII 2026
+
+56. [Heimatkreis Schlochau: Stadt Baldenburg](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) · DE  
+   kalendarium miasta według książki H. J. Schmitza (1932) i albumu z 2006 r.; gazeta, szkoły, schronisko, park Karla Rußa — Opracowanie wtórne · odczyt XII 2026
+
+57. [„Allgemeine Zeitung des Judenthums”, 5 XI 1842, list rabina dr. J. Kleina ze Słupska](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686) · DE  
+   list z 10 X 1842: 6 października poświęcił nową synagogę w Białym Borze — Odczyt ze skanu · XII 2026
+
+58. [„Magdeburgische Zeitung”, 2 II 1860: Aufruf](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390) · DE  
+   odezwa z Człuchowa z 30 I 1860 o pomoc dla głodujących, także z „Amt Baldenburg” — Odczyt ze skanu · XII 2026
+
+59. [„Magdeburgische Zeitung”, 2 III 1860](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=775) · DE  
+   nieurodzaj i szarańcza; budowa szosy z Białego Boru do granicy Pomorza jako praca dla głodujących — Odczyt ze skanu · XII 2026
+
+60. [„Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder”, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=25) · DE  
+   s. 18–19: kursy dla nauczycieli i seminarium pomocnicze pastora Ulricha — Odczyt ze skanu · XII 2026
+
+61. [„Allgemeiner Religions- und Kirchenfreund”, 1835](https://www.digitale-sammlungen.de/de/view/bsb10692391?page=911) · DE  
+   w 1834 r. seminarium w Białym Borze wypuściło 27 nauczycieli — Odczyt ze skanu · XII 2026
+
+62. [F. Drosihn, Deutsche Kinderreime und Verwandtes aus dem Munde des Volkes, 1897](https://www.digitale-sammlungen.de/de/view/bsb11809647?page=102) · DE  
+   nr 227: wyliczanka z Białego Boru o końcu Francuzów — Odczyt ze skanu · XII 2026
+
+63. [„Breslauer Zeitung”, nr 373, 13 VIII 1881](https://archive.org/details/jbc.bj.uj.edu.pl.0360_NDIGCZAS041932_112400625) · DE  
+   mapa rozruchów: od Szczecinka wzdłuż szos i kolei; żadne z miast nie miało garnizonu — Odczyt ze skanu · XII 2026
+
+64. [„Breslauer Zeitung”, nr 487, 20 X 1875](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896) · DE  
+   plan przyłączenia Białego Boru do powiatu Miastko — Odczyt ze skanu · XII 2026
+
+65. [„Der Gesellige”, nr 300, 23 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_300_264841) · DE  
+   kobieta daje się zamknąć w kościele ewangelickim i kradnie świecznik — Odczyt ze skanu · XII 2026
+
+66. [Verhandlungen des Westpreußischen Provinzial-Landtages 6, 1883](https://www.digitale-sammlungen.de/de/view/bsb11480785?page=519) · DE  
+   prośba młynarza Lichtfußa o utrzymanie mostu na strudze młyńskiej — Odczyt ze skanu · XII 2026
+
+67. [R. Assmann, A. Berson, Wissenschaftliche Luftfahrten 2, 1900](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203) · DE  
+   s. 176–178: lot balonu „Phönix” 29 IX 1893, szczyt lotu 4000 m nad Białym Borem — Odczyt ze skanu · XII 2026
+
+68. [„Münchner neueste Nachrichten”, 12 VI 1909](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171) · DE  
+   upadłość tartaku Bütow & Grönke, długi ponad 200 000 marek — Odczyt ze skanu · XII 2026
+
+69. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) · DE  
+   s. 494–495: pożar 19 IV 1765, kościół z 1871 r., ołtarz, organy, wsie parafii — Odczyt ze skanu · XII 2026
+
+70. [Pocztówka „Baldenburg – Bölzigsee”, wyd. M. Böttcher, wysłana w lipcu 1917](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Bölzigsee_(Zeno_Ansichtskarten).jpg) · DE  
+   łodzie na jeziorze i miasto w tle; na odwrocie list dziecka (Wikimedia Commons, domena publiczna) — Odczyt ze skanu · XII 2026
+
+71. [Pocztówka „Baldenburg – Walkmühle”, wyd. Fritz Dahlke, ok. 1900–1915](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Walkmühle_(Zeno_Ansichtskarten).jpg) · DE  
+   dawny folusz z ogrodem i stołami dla gości (Wikimedia Commons, domena publiczna) — Odczyt ze skanu · XII 2026
+
+72. [Znaczek pieczętny „Magistrat Baldenburg”, 2. połowa XIX – pocz. XX w.](https://commons.wikimedia.org/wiki/File:Siegelmarke_Magistrat_Baldenburg_W0309649.jpg) · DE  
+   papierowa pieczęć magistratu z herbem (Wikimedia Commons, domena publiczna) — Odczyt ze skanu · XII 2026
+
+73. [H. J. Schmitz, 550 Jahre Baldenburg, w: kalendarz powiatu Deutsch Krone na 1933 r.](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf) · DE  
+   s. 100–101: skrót dziejów miasta, herb z panną i piłką, panorama — Odczyt ze skanu · XII 2026
+
+74. [Plan miasta Baldenburg z 1810 r., reprodukcja w kalendarzu powiatu Deutsch Krone na 1935 r.](https://dlibra.bibliotekaelblaska.pl//Content/68264/PDF%20czarno-bia%C5%82y/1935czb.pdf) · MAPA  
+   s. 111–112: urzędowy plan z archiwum rejencji w Pile, z opisem — Odczyt ze skanu · XII 2026
+
+75. [Bäder, Erholungsstätten und Ausflugsplätze in Ost- und Westpreußen, Königsberg 1909](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) · DE  
+   hasło Baldenburg: hotele, ceny, kąpielisko, letnie mieszkania w foluszu — Odczyt ze skanu · XII 2026
+
+76. [Meßtischblatt 1:25 000, arkusz 2167 Baldenburg, wyd. 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) · MAPA  
+   południowa część miasta, dworzec, kąpielisko, schronisko, tartak, półwysep na jeziorze — Odczyt ze skanu · XII 2026
+
+77. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen, 1887](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf) · DE  
+   s. 123: szkoła miejska, 404 uczniów, sześciu nauczycieli z datami urodzenia — Odczyt ze skanu · XII 2026
+
+78. [ESJF, opis cmentarza żydowskiego w Białym Borze](https://www.esjf-cemeteries.org/survey/bialy-bor-jewish-cemetery/) · PL  
+   stan dzisiejszy: ul. Bobolicka, osiem fragmentów nagrobków, pomnik — Opracowanie wtórne · odczyt XII 2026
+
+79. [International Jewish Cemetery Project, ankieta z 30 VIII 1991](https://cdp.jewishgen.org/kuqw) · PL  
+   cmentarz ok. 0,08 ha, macewy z XIX w. po hebrajsku i niemiecku — Opracowanie wtórne · odczyt XII 2026
+
+80. [Statystyka szkół ludowych w Prusach, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77) · DE  
+   s. 70, nr 19–20: szkoła miejska i szkoła na wybudowaniach — Odczyt ze skanu · XII 2026
+
+81. [Adressbuch aller Länder der Erde der Kaufleute, Fabrikanten, Gewerbetreibenden, Westpreussen, ok. 1885–1888](https://www.digitale-sammlungen.de/de/view/bsb11654085?page=184) · DE  
+   s. 118–119: kupcy i rzemieślnicy miasta z nazwiskami — Odczyt ze skanu · XII 2026
+
+82. [W. J. A. v. Tettau, J. D. H. Temme, Die Volkssagen Ostpreußens, Litthauens und Westpreußens, 1837](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) · DE  
+   s. 234–235, nr 249: skąd się wzięło miasto Baldenburg — Odczyt ze skanu · XII 2026
+
+83. [„Nürnberger Blütenkranz”, 1900, Dr. Karl Ruß](https://www.digitale-sammlungen.de/de/view/bsb12059701?page=40) · DE  
+   s. 33 portret, s. 40 dzieciństwo w Białym Borze, leśniczy, który nauczył go ptaków, bankructwo ojca — Odczyt ze skanu · XII 2026
+
+84. [„Preußische Provinzial-Blätter” 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=506) · DE  
+   burza: 11 stodół w mieście i setki uszkodzonych budynków w okolicy — Odczyt ze skanu · XII 2026
+
+85. [Amtsblatt zarządu kolei w Alzacji i Lotaryngii, X 1878](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) · DE  
+   otwarcie linii Szczecinek–Słupsk 1 X 1878 ze stacją Baldenburg — Odczyt ze skanu · XII 2026
+
+86. [„Königlich Preußischer Staats-Anzeiger”, 19 IX 1865](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951) · DE  
+   telegraf w Białym Borze od 20 IX 1865 — Odczyt ze skanu · XII 2026
+
+87. [Amtsblatt des Königlichen Post-Departements, 1851](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) · DE  
+   poczta osobowa Miastko–Człuchów przez Biały Bór i Słupię — Odczyt ze skanu · XII 2026
+
+88. [Erinnerungen eines Feldgeistlichen aus den Badischen Feldlazarethen im Kriege 1870–71, 1872](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) · DE  
+   s. 82–83 walki pod Dijon; s. 133–135 spis pogrzebów: Carl Roggenbuck i Albert Reimann z Białego Boru — Odczyt ze skanu · XII 2026
+
+89. [Das Kutschkelied vor dem Untersuchungsrichter, 1872](https://www.digitale-sammlungen.de/de/view/bsb11004157?page=38) · DE  
+   były burmistrz Białego Boru nazywał się Kutschke, jak bohater słynnej piosenki — Odczyt ze skanu · XII 2026
+
+90. [Amtsblatt Marienwerder, 1854](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=446) · DE  
+   zatwierdzony statut cechu sukienników — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Zeitung des Vereins Deutscher Eisenbahnverwaltungen, 1862](https://www.digitale-sammlungen.de/de/view/bsb10934031?page=815) · DE  
+   projekt kolei Białogard–Tczew przez Biały Bór — Odczyt ze skanu · XII 2026
+
+92. [G. Hellmann, W. Meinardus, Der große Staubfall vom 9. bis 12. März 1901, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33) · DE  
+   w Białym Borze przez 25 minut padał żółty deszcz z pyłem z Sahary — Odczyt ze skanu · XII 2026
+
+93. [M. Aschkewitz, Zur Geschichte der Juden in Westpreussen, 1967](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=39) · DE  
+   Żydzi w mieście 1772–1790, cmentarz 1785, za książką Schmitza — Opracowanie wtórne · odczyt XII 2026
+
+94. [Stolpersteine Berlin: Adolf Jacks](https://www.stolpersteine-berlin.de/de/otto-braun-str/87/adolf-jacks) · DE  
+   jego matka Ernestine z domu Kohls; ślub rodziców w Białym Borze w 1894, losy rodziny — Opracowanie wtórne · odczyt XII 2026
+
+95. [Lista kamieni pamięci w Hohen Neuendorf, Wikipedia](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Hohen_Neuendorf) · DE  
+   Ernestine Jacks, urodzona w Białym Borze 11 X 1873, zmarła w Theresienstadt 28 IV 1943 — Opracowanie wtórne · odczyt XII 2026
+
+96. [Lista kamieni pamięci w Schönebeck, Wikipedia (za Gedenkbuch)](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe)) · DE  
+   rodzina Margoniner; córka Ruth urodzona w Białym Borze w 1926 — Opracowanie wtórne · odczyt XII 2026
+
+97. [Verhandlungen der Ersten Kammer, akta, 1849](https://www.digitale-sammlungen.de/de/view/bsb10813953?page=164) · DE  
+   s. 558, ludność miast w 1846 roku: Baldenburg 1461 — Odczyt ze skanu · XII 2026
+
+98. [Die Preußische Monarchie, podręcznik dla urzędów, ok. 1858–1860](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) · DE  
+   1732 mieszkańców, komisja sądu, urząd domen, tkactwo, czynny folusz — Odczyt ze skanu · XII 2026
+
+99. [„Amts-Blatt der Königlichen Regierung zu Marienwerder”, 1862](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172) · DE  
+   ogłoszenie z 7 IV 1862: szosa Miastko–Biały Bór otwarta od 1 maja 1862 r., rogatka w Wołczy Małej — Odczyt ze skanu · XII 2026
+
+100. [„Vaterländisches Archiv” (Preußische Provinzial-Blätter), 1835, kronika roku 1830, s. 357–358](https://www.digitale-sammlungen.de/de/view/bsb10013916?page=378) · DE  
+   burza z 25 maja 1830: 11 stodół przewróconych w mieście, w urzędzie Baldenburg uszkodzone 185 domów, 126 stodół i 133 obory — Odczyt ze skanu · XII 2026
+
+101. [Stefan Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   Słupskie Studia Historyczne 2, s. 155–162: Biały Bór wśród czterech miast obwodu, uchwała z 8 VII 1946 o ustroju wiejskim, pięć miast w VI 1947, przejście do powiatu miasteckiego 1 I 1958. — Sprawdzono ze źródłem · XII 2026
+
+102. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   Słupskie Studia Historyczne 5, tab. 1, s. 236: Biały Bór 14 IX 1947: 81 rodzin polskich i 88 ukraińskich (5 kategorii A, 8 kategorii B, 75 kategorii C), 52,1%. — Odczyt ze skanu · XII 2026
+
+103. [„Głos Koszaliński”, 19/20 VIII 1967 (nr 199), reportaż o Białym Borze, s. 5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66712) · PL  
+   Róże i gęsi w miasteczku, 1800 mieszkańców, 52 gospodarstwa, ani jednego bloku, kawiarnia „Niespodzianka” ze starej stajni, 80 rodzin wynajmuje pokoje wczasowiczom, roszarnia, żwir, plan zakładu betonów; przewodniczący Witold Piaszczyński. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [„Głos Koszaliński”, 5 X 1969 (nr 264), „Z kroniki miasteczkowej”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70072) · PL  
+   Pompa w drewnianej koszulce, gęsi w różach, jedna taksówka, 53 rodziny rolników; stado ogierów, spór i kontrola NIK, „kto się komu ukłoni”. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [„Głos Koszaliński”, 3/4 VIII 1968 (nr 186), „Pan Wołodyjowski w Białym Borze”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68641) · PL  
+   Fotoreportaż z planu: końcowe zdjęcia do filmu, okolica Białego Boru jako step; Tadeusz Łomnicki i Mieczysław Pawlikowski. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [„Głos Koszaliński”/„Głos Słupski”, 20 VII 1971 (nr 201), „Powiedzieli nam”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) · PL  
+   Daniel Olbrychski: od filmu wraca co roku, pierwszy raz z Markiem Perepeczką na rowerach. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [„Głos Koszaliński”/„Głos Słupski”, 12 XII 1972 (nr 347), Z. Piś, konferencja miejsko-gminna w Białym Borze](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72421) · PL  
+   „Prawie dwutysięczne miasteczko”: dwanaście lat wcześniej 1,5 tys. mieszkańców, teraz 400 więcej; wspólna rada i urząd dla miasta i gminy. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [„Głos Koszaliński”/„Zbliżenia”, 27 VIII 1965 (nr 205)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) · PL  
+   Plany turystyczne; klub „Hubertus”, pierwsi cudzoziemcy na „wczasach w siodle”. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [„Głos Koszaliński”, 24/25 II 1968 (nr 48), „Wędrujące rogatki”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68088) · PL  
+   Biały Bór jako „miejski dziwoląg”: prawie 5 tysięcy hektarów w granicach miasta. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [„Głos Pomorza”, 3 VI 1985, XXXVI Mistrzostwa Polski w WKKW](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3414) · PL  
+   Bogusław Jarecki mistrzem; ulewa w dniu krosu, 27 z 44 jeźdźców ukończyło; 25 przeszkód; brak hotelu. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [„Głos Pomorza”, 6 VIII 1985 (nr 181), „Na dzień do Białego Boru”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3515) · PL  
+   Przewodnik po mieście: konie, cztery jeziora, „Amazonka”, bunkry w domach. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Urząd Miejski w Białym Borze, „Historia”](https://www.bialybor.com.pl/strona/historia) · PL  
+   Nazwa, herb i legenda (artykuł B. Bandrowskiej z 2002), 80% zniszczeń; zniszczony kościół, dwa tartaki, cegielnia, hotel, poczta. — Opracowanie wtórne · odczyt XII 2026
+
+113. [Urząd Miejski w Białym Borze, „Tradycje jeździeckie w Białym Borze”](https://www.bialybor.com.pl/strona/tradycje-jezdzieckie-w-bialym-borze) · PL  
+   Dyrektor Zygmunt Krzysztofik 1956–1973; filmy „Pan Wołodyjowski”, „Mazepa”, „Karino”; kierownicy zakładu treningowego. — Opracowanie wtórne · odczyt XII 2026
+
+114. [Urząd Miejski w Białym Borze, W. Fil, „Mniejszość Ukraińska w Gminie Biały Bór”](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) · PL  
+   Parafia i koło UTSK 1957, szkoła 1958, imię Szewczenki 1961, pomnik 22 IX 1991, kamień 14 V 2007, Bogdan Ficak. — Opracowanie wtórne · odczyt XII 2026
+
+115. [Urząd Miejski w Białym Borze, ks. P. Baran, o cerkwi i parafii greckokatolickiej](https://www.bialybor.com.pl/strona/cerkiew-greckokatolicka-pw-npb-w-bialym-borze) · PL  
+   Słowa Jerzego Nowosielskiego, budowa 1992–1997, kaplica cmentarna używana 40 lat, sanktuarium 23 IX 2007. — Opracowanie wtórne · odczyt XII 2026
+
+116. [Urząd Miejski w Białym Borze, „Kontakty Zagraniczne”](https://www.bialybor.com.pl/strona/kontakty-zagraniczne) · PL  
+   Pasewalk od 1978, Bosau 31 XII 1996, Salzhausen 27 IX 1997 (wóz strażacki), Łuck, Lwów, Biała Krynica 23 VI 2023. — Opracowanie wtórne · odczyt XII 2026
+
+117. [Urząd Miejski w Białym Borze, „Zagospodarowanie zabytkowej przestrzeni publicznej w centrum Białego Boru”](https://www.bialybor.com.pl/strona/zagospodarowanie-zabytkowej-przestrzeni-publicznej-w-centrum-bialego-boru) · PL  
+   Przebudowa rynku z fontanną: 5 546 313,39 zł, z tego 2 710 000 zł z Unii, 1 VI 2026 – 31 XII 2027, badania archeologiczne. — Sprawdzono ze źródłem · XII 2026
+
+118. [ks. W. Parfianowicz, „Panachyda za ofiary wojny”, „Gość Koszalińsko-Kołobrzeski”, IX 2014](https://koszalin.gosc.pl/doc/2169410.Panachyda-za-ofiary-wojny) · PL  
+   Odpust 20–21 IX 2014, ikona Matki Bożej Wygnańców, bp Włodzimierz Juszczak. — Opracowanie wtórne · odczyt XII 2026
+
+119. [„Film”, 20 X 1968, nr 42, R. Sumik, „W białoborskich stepach”, s. 10–11](https://archive.org/details/film-1968-10-20-nr-42) · PL  
+   Reportaż z planu „Pana Wołodyjowskiego”: 45 dni zdjęć, ponad dwustu jeźdźców na uliczkach, „Panie ułan, rzuć pan strzałę!”, kamienne schodki przy rynku, dyrektor Krzysztofik, Józef Mioduszewski. — Odczyt ze skanu · XII 2026
+
+120. [„Zrzesz Kaszëbskô”, 13 V 1947 (nr 53), zmiana nazw placówek pocztowych](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS049906_1947_053) · PL  
+   S. 1, prawy łam: Dyrekcja Okręgu Poczt i Telegrafów w Gdańsku ogłasza, że od 1 V 1947 agencja „Białybór na Biały Bór pow. Człuchów”. — Odczyt ze skanu · XII 2026
+
+121. [„Szczeciński Dziennik Wojewódzki” 1947, nr 4 (3 III 1947), poz. 23: wykaz miast na Ziemiach Odzyskanych](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038538_106406084) · PL  
+   S. 63, lp. 75: Biały Bór – Baldenburg – człuchowski, w wykazie miast (woj. szczecińskie, lp. 72–75 na tej stronie). — Odczyt ze skanu · XII 2026
+
+122. [„Szczeciński Dziennik Wojewódzki” 1947, nr 5 (15 III 1947), poz. 33](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085) · PL  
+   Odczytane ze skanu: lp. 3014 i 3015 dwie cegielnie wapienno-piaskowe, lp. 3018 dachówczarnia, lp. 3730 piekarnia Emila Fenskego (s. 146). Stolarnia mechaniczna tylko z tekstu maszynowego. — Odczyt ze skanu · XII 2026
+
+123. [„Szczeciński Dziennik Wojewódzki” 1947, nr 6 (29 III 1947), poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086) · PL  
+   Odczytane ze skanu: lp. 4588 fabryka beczek (Dams), lp. 4597 stolarnia przy ul. Roli-Żymierskiego, lp. 4797–4799 stacje benzynowe „przy arteriach wylotowych”. Tartak z fabryką cegły wapiennej (lp. 5645/5646) tylko z tekstu maszynowego. — Odczyt ze skanu · XII 2026
+
+124. [Dziennik Urzędowy WRN w Koszalinie 1954, nr 9: nieruchomości rolne w miastach](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106109760) · PL  
+   Nr 9 z 18 VIII 1954, poz. 24, s. 52–53: orzeczenie z 13 VIII 1954, 67 nieruchomości „w granicach administracyjnych miasta Biały Bór” zaliczonych do rolnych; ulice i numery. — Odczyt ze skanu · XII 2026
+
+125. [„Monitor Polski” nr 142, 16 XII 1946, poz. 262: rozporządzenie o przywróceniu i ustaleniu urzędowych nazw miejscowości](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf) · PL  
+   S. 1, prawa szpalta: „Biały Bór, -ego -ru, białoborski, człuchowski, Baldenburg”. — Odczyt ze skanu · XII 2026
+
+126. [Tomasz Kosiek, Wybrane doświadczenia Ziem Zachodnich w świetle narracji biograficznych osób wysiedlonych w akcji „Wisła” w 1947 r., 2017](https://journals.ur.edu.pl/jhss/article/download/143/130/258) · PL  
+   UR Journal of Humanities and Social Sciences 2(3)/2017, s. 53–73: siedem relacji mieszkańców Białego Boru i okolicy; pociągi, domy bez okien, Niemcy, sąsiedzi, szkoła. — Opracowanie wtórne · odczyt XII 2026
+
+127. [Agnieszka Hawrot, Ukraińskie instytucje oświatowe w Polsce na przykładzie szkół w Białym Borze, 2021](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000) · PL  
+   Politeja 6(75)/2021, s. 379 nn.: odmowa ministerstwa z 19 VI 1958, start IX 1958, imię Szewczenki, liceum 1990, uczniowie z Ukrainy 9 (2010/11) – 67 (2016/17), klasy 2020/21. — Opracowanie wtórne · odczyt XII 2026
+
+128. [IPN, Otwarcie wystawy „Polacy–Ukraińcy 1939–1947”, Biały Bór, 7 marca 2005](https://ipn.gov.pl/pl/aktualnosci/496,Otwarcie-wystawy-PolacyUkraincy-19391947-Bialy-Bor-7-marca-2005-r.html) · PL  
+   Wystawa w Miejsko-Gminnym Ośrodku Kultury przy ul. Tamka 3, burmistrz Lech Franciszek Kwaśniewski, tańce ukraińskie. — Sprawdzono ze źródłem · XII 2026
+
+129. [Biały Bór, cerkiew, 31 VIII 2025](https://commons.wikimedia.org/wiki/File:Bia%C5%82y_B%C3%B3r,_cerkiew_2025_08_31_005.jpg) · FOTO  
+   Fot. Pko, CC BY-SA 4.0: fasada cerkwi. — Sprawdzono ze źródłem · XII 2026
+
+130. [Cerkiew greckokatolicka w Białym Borze zimą, 19 I 2019](https://commons.wikimedia.org/wiki/File:Greek_Catholic_church_in_Bia%C5%82y_B%C3%B3r_(winter)_(2).jpg) · FOTO  
+   Fot. MOs810, CC BY-SA 4.0: widok z boku. — Sprawdzono ze źródłem · XII 2026
+
+131. [Malowidło na cerkwi w Białym Borze, 19 I 2019](https://commons.wikimedia.org/wiki/File:Greek_Catholic_church_in_Bia%C5%82y_B%C3%B3r_(mural)_(1).jpg) · FOTO  
+   Fot. MOs810, CC BY-SA 4.0: Chrystus na fasadzie. — Sprawdzono ze źródłem · XII 2026
+
+132. [Zespół Szkół im. Tarasa Szewczenki i pomnik, 20 VIII 2010](https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_Szk%C3%B3%C5%82_Og%C3%B3lnokszta%C5%82c%C4%85cych_im._Tarasa_Szewczenki_w_Bia%C5%82ym_Borze_oraz_pomnik_Tarasa_Szewczenki.jpg) · FOTO  
+   Fot. Krzysztof Masloch, CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
+
+133. [Dworzec kolejowy w Białym Borze, 30 VIII 2014](https://commons.wikimedia.org/wiki/File:Dworzec_kolejowy_w_Bia%C5%82ym_Borze_08_2014_ubt.JPG) · FOTO  
+   Fot. Tomasz Sienicki, CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
+
+134. [Witold Bobryk, Cerkiew greckokatolicka na Pomorzu Zachodnim ćwierć wieku po akcji „Wisła” w świetle sprawozdań Wydziałów do Spraw Wyznań, 2019](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/3998/3839) · PL  
+   Textus et Studia nr 3/4 (19/20) 2019, s. 39–59: poufne pismo z Koszalina z 10 I 1973 o kaplicy cmentarnej w Białym Borze; opór proboszcza w latach 1958–60. — Opracowanie wtórne · odczyt XII 2026
+
+135. [ks. Rusłan Marciszak, Rola Kościoła Greckokatolickiego w promowaniu tożsamości narodowo-kulturowej, 2025](https://centrumwolnosci.uksw.edu.pl/wp-content/uploads/sites/30/2026/02/Rola-kosciola-grekokatolickiego-4-1.pdf) · PL  
+   S. 203–204: odpust w Białym Borze, około 5 tys. pielgrzymów, kaplica cmentarna od 1958, kazania ks. Dziubyny; młodzieżowa Sarepta z 1984 z inicjatywy ks. Madzelana. — Opracowanie wtórne · odczyt XII 2026
+
+136. [NIK, Wystąpienie pokontrolne LPO-4101-17-01/2013: Stadnina Koni w Dobrzyniewie, 2013](https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lpo~p_13_188_201403141059171394794757~id0~02,typ,kj.pdf) · PL  
+   Likwidacja Stada Ogierów w Białym Borze, sprzedaż 20 koni zarodowych, mistrzostwa WKKW w 2011, przekazanie Pensjonatu „Hubertus” Agencji. — Sprawdzono ze źródłem · XII 2026
+
+137. [Obwieszczenie Komisarza Wyborczego o wynikach wyborów wójtów, burmistrzów i prezydentów w woj. zachodniopomorskim, IV 2024](https://koszalin.kbw.gov.pl/uploaded_files/1712711991_1712665606obwieszczenie-wbp-tura-1-szczecin.pdf) · PL  
+   Paweł Mikołajewski wybrany w I turze: 1212 głosów, głosowało 2128 z 3964 uprawnionych (53,68%). — Sprawdzono ze źródłem · XII 2026
+
+138. [PKW, Wybory samorządowe 2010, gmina Biały Bór](https://wybory2010.pkw.gov.pl/geo/pl/320000/321503.html) · PL  
+   5370 mieszkańców gminy, 4268 wyborców; spis ulic miasta w obwodzie nr 1 (w tym 26 Lutego, Świętego Huberta, Księdza Bazylego Hrynyka). — Sprawdzono ze źródłem · XII 2026
+
+139. [Rozporządzenie Rady Ministrów z 29 XI 1957 w sprawie zmiany granic niektórych powiatów, Dz.U. 1957 nr 59 poz. 308](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf) · PL  
+   S. 623, § 2 pkt 2: „miasto Biały Bór” oraz gromady Biały Bór i Koczała przechodzą z powiatu człuchowskiego do miasteckiego, Drzonowo do szczecineckiego. — Odczyt ze skanu · XII 2026
+
+140. [Rozporządzenie Prezesa Rady Ministrów z 29 VIII 2001 w sprawie wyborów przedterminowych do Rady Miejskiej w Białym Borze, Dz.U. 2001 nr 90 poz. 1002](https://api.sejm.gov.pl/eli/acts/DU/2001/1002/text.pdf) · PL  
+   Wybory 30 IX 2001, 18 radnych. — Sprawdzono ze źródłem · XII 2026
+
+141. [PKW, Radni i wójtowie kadencji 2010–2014: gmina Biały Bór](https://kadencja.pkw.gov.pl/obs/pl/320000/321503.html) · PL  
+   Burmistrz Franciszek Lech Kwaśniewski: mandat wygasł 31 X 2012 (śmierć); Paweł Mikołajewski od 27 I 2013. — Sprawdzono ze źródłem · XII 2026
+
+142. [PKW, Wybory przedterminowe burmistrza Białego Boru, 27 I 2013](https://kadencja.pkw.gov.pl/aw/pl/20130127-321503-WBPP/index.html) · PL  
+   Uprawnionych 4272, głosowało 1764 (41,29%); w obwodzie nr 1 w mieście Mikołajewski dostał 72,54%. — Sprawdzono ze źródłem · XII 2026
+
+143. [„Gość Niedzielny” koszalińsko-kołobrzeski: Miejsce dotykania Tajemnicy](https://koszalin.gosc.pl/doc/5758239.Miejsce-dotykania-Tajemnicy) · PL  
+   Początek budowy pustelni między Białym Borem a Miastkiem: 11 ha, 14 domków; burmistrz o fotoradarach. — Sprawdzono ze źródłem · XII 2026
+
+144. [„Gość Niedzielny”: Wielkie święto u grekokatolików, 14 IX 2013](https://gosc.pl/doc/1705633.Wielkie-swieto-u-grekokatolikow) · PL  
+   Patriarcha Światosław Szewczuk w Białym Borze, 55 lat pielgrzymek (od 1958), sanktuarium od 2007. — Sprawdzono ze źródłem · XII 2026
+
+145. [„Szczeciński Dziennik Wojewódzki” 1948, nr 12 (22 VII 1948), poz. 94: wykaz roków urzędowych](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119) · PL  
+   S. 141: w Brzeziu w pierwszą środę miesiąca o 10 „dla ludności: Miasta Biały Bór i gm. Brzezie”. — Odczyt ze skanu · XII 2026
+
+146. [„Głos Koszaliński”, 19 XII 1971 (nr 353)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) · PL  
+   Poranny pociąg Szczecinek – Słupsk rusza wcześniej: z Białego Boru o 4.52, bo trwają roboty na torach. — Tekst rozpoznany maszynowo · XII 2026
+
+147. [„Głos Pomorza”, 24–27 XII 1987 (nr 301): W. Ćwięka, „Rzeczpospolita Końska”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848) · PL  
+   S. 5: reportaż z zakładu treningowego Państwowego Stada Ogierów w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+148. [„Głos Pomorza”, 10 IV 1989 (nr 84)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3963) · PL  
+   Otwarcie wojewódzkich Dni Olimpijczyka w Białym Borze; 13. miejsce jeźdźca Hubertusa w igrzyskach. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [„Głos Pomorza”, 26 II 1985 (nr 48): dalszy ciąg relacji płk. rez. H. Czeponki](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) · PL  
+   Fortel nocny: dwa czołgi przejeżdżają przez miasto na pełnej prędkości, 26 II 1945 około piątej atak z dwóch stron. — Tekst rozpoznany maszynowo · XII 2026
+
+150. [„Głos Pomorza”, 23 II 1989 (nr 46), list uczniów Zespołu Szkół Rolniczych](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3924) · PL  
+   Skarga na zniesiony autobus Koszalin – Chojnice; kolejki czekające „na okazję” w piątki. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [„Dziennik Bałtycki”, dodatek człuchowski, 23 II 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) · PL  
+   Wspomnienie osadnika z 1945: gorzelnia między Białym Borem a Szczecinkiem, stary karabin i trzy naboje. — Tekst rozpoznany maszynowo · XII 2026
+
+152. [Główny Urząd Statystyczny, Bank Danych Lokalnych: Biały Bór – miasto, ludność 1995–2025](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) · PL  
+   Stan na 31 grudnia, ogółem: 2377 osób w 1995, 2113 w 2002, 2246 w 2010, 2074 w 2024, 2053 w 2025. — Sprawdzono ze źródłem · XII 2026
+
+153. [„Głos Pomorza”, 20 X 1982 (nr 207), reportaż z białoborskiego rynku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3678) · PL  
+   S. 5: tłumek przed pawilonami, zamknięty sklep mięsny, woda noszona wiadrami na działki, prośby o mieszkanie. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [„Głos Koszaliński”, 13 VIII 1970 (nr 224), „Plastycy w Białym Borze”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70562) · PL  
+   Czterej młodzi malarze portretują konie w stadzie; wystawa na dziedzińcu. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [„Rocznik Statystyczny Województwa Koszalińskiego”, 1964](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) · PL  
+   Ludność Białego Boru w tysiącach: 0,8 w 1950, 1,2 w 1955, 1,4 w 1960, 1,5 w latach 1961–1963 (skan czytany w dziale o Człuchowie). — Odczyt ze skanu · XII 2026
+
+156. [„Spis urzędów, agencyj i pośrednictw pocztowo-telekomunikacyjnych”, stan z 31 XII 1945, Warszawa 1946](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS059403_1945_001) · PL  
+   Ten sam urząd pocztowy IV klasy pod dwiema nazwami: „Białembork (Baldenburg)” i „Białybór”, powiat Człuchów, wymiana poczty przez Miastko. — Odczyt ze skanu · XII 2026
+
+157. [„Odra”, tygodnik, 7 XI 1948 (nr 45), reportaż „Rzecz o Ziemi Bytowskiej”](https://archive.org/details/pbc.gda.pl.Nr_045_82423) · PL  
+   S. 1: droga na Białybór wysadzana brzozami, miasteczko „mocno ucierpiało od wojny”, wzmianka o fabryce beczek. — Odczyt ze skanu · XII 2026
+
+158. [„Naprzód”, Kraków, 4 III 1945 (nr 3)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS014415_1945_003) · PL  
+   Wiadomość z frontu: zajęto Człuchów, Czarne, Białybór i Bobolice, „ważne węzły komunikacji”. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [Wojciech Kętrzyński, „Nazwy miejscowe polskie Prus Zachodnich, Wschodnich i Pomorza wraz z przezwiskami niemieckiemi”, 1879](https://polona.pl/item-view/f417abaa-b712-4931-8517-c0825c127c3c) · PL  
+   Szpalta 75, powiat człuchowski: „Baldenburg — (Białybór?), Białembork”. — Odczyt ze skanu · XII 2026
+
+160. [„Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska”, 1920](https://polona.pl/item-view/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   S. 97: „Baldenburg – Białybór, Białembork, człuchowski”. — Odczyt ze skanu · XII 2026
+
+161. [„Szczeciński Dziennik Wojewódzki” 1949, nr 14 (1 IX 1949), ogłoszenie Okręgowego Urzędu Miar](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406159) · PL  
+   „9) Białybór dnia 5. 11. br. dla miasta Białybór i gminy Brzezie”; kara do 50 000 zł i areszt do 6 tygodni. — Odczyt ze skanu · XII 2026
+
+162. [„Skrzydła i Motor”, 1949, nr 8: „Meldunki bojowe pułku «Warszawa»”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008) · PL  
+   Wpis z 17 II 1945: polskie Jaki wysadzają pociąg z cysternami za Białym Borem i ostrzeliwują pociągi na stacji. — Odczyt ze skanu · XII 2026
+
+163. [„Głos Pomorza”, 17 IV 1985 (nr 89), I. Boguszewska o wiosennych porządkach](https://archive.org/details/glos-pomorza-iv-1985) · PL  
+   S. 3: na podwórku urzędu w Białym Borze „pasą się gęsi, fruwają papiery”; stado „wręcz wymuskane”. — Odczyt ze skanu · XII 2026
+
+164. [„Świat Młodych”, 31 VII 1950 (nr 30), listy z kolonii](https://archive.org/details/swiat-mlodych-1950-07-31-nr-030) · PL  
+   S. 7: list z kolonii harcerskiej w Białym Borze, występ objazdowego zespołu z Bydgoszczy. — Odczyt ze skanu · XII 2026
+
+165. [„Film”, 7 XII 1986 (nr 49), recenzja filmu „Maraton” Beaty Postnikoff](https://archive.org/details/film-1986-12-07-nr-49) · PL  
+   Maraton taneczny w Białym Borze: 36 par, muzyka do świtu, nagroda 12 tysięcy złotych, pokaz filmu na festiwalu im. Margaret Mead. — Odczyt ze skanu · XII 2026
+
+166. [Archiwum festiwalu Cinéma du réel w Paryżu: „Maraton”, reż. Beata Postnikoff](https://archives.cinemadureel.org/?p=9058) · EN  
+   Film trwa 30 minut, zdjęcia z lata 1983; maraton odbywał się co roku od 1980. — Sprawdzono ze źródłem · XII 2026
+
+167. [JPRS Report, East Europe, 13 IV 1989 (przekład przeglądu prasy)](https://archive.org/details/jprs-report_jprs-eer-89-040) · EN  
+   List do „Izwiestii” z Iwano-Frankiwska: zebrano 1438 rubli i 25 kopiejek na ukraińską szkołę w Białym Borze, ale nie wolno ich przelać. — Tekst rozpoznany maszynowo · XII 2026
+
+168. [„Świat Młodych”, 28 VI 1979 (nr 76), rozmowa o Harcerskiej Akcji Letniej](https://archive.org/details/swiat-mlodych-1979-06-28-nr-076) · PL  
+   Biały Bór jako jedyna stała baza obozowa łódzkich harcerzy. — Tekst rozpoznany maszynowo · XII 2026
+
+169. [„Student”, luty 1985 (pismo ukraińskich studentów w Kanadzie)](https://archive.org/details/student1985febru1784unse) · EN  
+   Popularny chór „Werchowyna” z Białego Boru wśród zespołów festiwalu w Sopocie, 1983. — Tekst rozpoznany maszynowo · XII 2026
+
+170. [Meßtischblatt 1∶25 000, arkusze 2167 Baldenburg, 2067 Falkenhagen i 2066 Gr. Karzenburg, 1936](https://igrek.amzp.pl/TK25_2167) · MAPA  
+   Miasto, jeziora, folusz, dworzec. Mapa okolicy jest złożona z tych arkuszy i z sąsiednich. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
+
+171. [OpenStreetMap, mapa Białego Boru i okolicy](https://www.openstreetmap.org/#map=15/53.8986/16.8378) · MAPA  
+   Dzisiejsze nazwy jezior, schrony, pomniki i miejsce dawnego zamku, naniesione przez wolontariuszy. © autorzy OpenStreetMap, licencja ODbL. — Sprawdzono ze źródłem · XII 2026
+
+172. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks list strat. Z miejscem Baldenburg połączono 415 wpisów, w tym kilkanaście z błędną nazwą. To 297 różnych imion z nazwiskiem, 90 ze słowem „tot”. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+173. [A. Scriba, Der Herero-Krieg 1904, Deutsches Historisches Museum, 2016](https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904) · DE  
+   Przebieg wojny i liczba ofiar: od jednej do dwóch trzecich ludu Herero. — Opracowanie wtórne · odczyt XII 2026
+
+174. [Ziemia Czarne: jeńcy i ludzie wywiezieni do pracy](https://adamzorib.github.io/czarne/jency.html) · PL  
+   Liczby francuskich jeńców według okręgów, wrzesień 1944. Źródło liczb podano na tamtej stronie. — Sprawdzono ze źródłem · XII 2026
+
+175. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski, Kraków 1876](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · ŁAC  
+   S. 199–200, nr 178: zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. — Odczyt ze skanu · XII 2026
+
+176. [Metryka Koronna, Księgi Poselstw, LL 21, k. 5v–6v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) · ŁAC  
+   Archiwum Główne Akt Dawnych w Warszawie. List Kazimierza, księcia pomorskiego i biskupa kamieńskiego, do Stefana Batorego, 18 marca 1577 roku. — Odczyt ze skanu · XII 2026
+
+177. [Die Familie von dem Borne, 1887](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=196) · DE  
+   S. 191–192: Anton von dem Borne i jego zeznanie z 1789 roku. — Odczyt ze skanu · XII 2026
+
+178. [Stettiner Zeitung, nr 92, 20 IV 1871](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up) · DE  
+   Jubileusz nauczyciela i kantora Samuela Orthmanna. — Odczyt ze skanu · XII 2026
+
+179. [Thorner Ostdeutsche Zeitung, nr 204, 1 IX 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026) · DE  
+   Notatka „Baldenburg, 28. August”. — Odczyt ze skanu · XII 2026
+
+180. [Stowarzyszenie Wał Pomorski 1945, „Pomnik Karola Russa”](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/) · PL  
+   Kamień nad jeziorem Łobez, treść tablicy po polsku i po niemiecku, krótki życiorys. — Opracowanie wtórne · odczyt XII 2026
+
+181. [Fortyfikacje wśród przyrody Wału Pomorskiego, ulotka na stronie Urzędu Miejskiego w Białym Borze](https://bialybor.com.pl/pliki/bialybor/pliki/Ulotka%20FORTYFIKACJE_poprawne.pdf) · PL  
+   Szlak po schronach w powiecie szczecineckim, schron z 1934 roku na działko, zamaskowany szopą. Początek trasy w Białym Borze przy jeziorze Ławiczka. — Opracowanie wtórne · odczyt XII 2026
+
+182. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i rosyjskie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
