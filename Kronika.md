@@ -456,9 +456,29 @@ Struga płynęła przez Cieszęcino, Łobez i Bielsko. Za każdym jeziorem poru
 
 Pomorze z „Phönixa”, 29 września 1893 roku. Zdjęcie zrobiono w czasie lotu, który przeszedł nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
 
+### Kanonier i czeladnik
+
+W niedzielę 19 maja 1895 roku w lesie pod miastem odbyło się święto misyjne. Kazał pastor Stephani ze Szczecinka. Potem duchowny z Niesky na Łużycach opowiadał o Alasce i jej mieszkańcach. Do śpiewu grał na puzonach związek młodzieńców z Miastka. [205](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n5)
+
+W sierpniu w mieście stała artyleria. 24 sierpnia podczas kąpieli utonął kanonier, czyli szeregowy artylerzysta, Pipka. Godzinę wcześniej na apelu surowo zabroniono się kąpać. [207](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_200_257492/page/n4) 26 sierpnia rano jego bateria ruszyła dalej, ale kapitan, wachmistrz, pięciu podoficerów i część żołnierzy zostali na pogrzeb. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1)
+
+Wieczorem przed pogrzebem czeladnik szewski Rogowsky pokłócił się w gospodzie z parobkami. Na ulicy jeden z nich wbił mu nóż w plecy, aż do płuca. Stróż z pomocą policjanta aresztował rannego. Rano mieli go wypuścić. Dopiero wtedy policjant zobaczył, ile krwi stracił, i kazał zanieść go do szpitala. Tłumaczył, że o ranie nic nie wiedział. Gazeta wątpiła, czy Rogowsky przeżyje. Kto go ugodził, jeszcze nie ustalono. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1) Co było dalej, nie wiemy.
+
 ### Zupa dla uczniów
 
 Niektóre dzieci miały do szkoły w Białym Borze sześć albo siedem kilometrów. Na obiad do domu nie zdążyłyby wrócić. Rektor, doktor Fenselau, urządził więc dla nich kuchnię. Jesienią 1896 roku otworzył ją na trzecią zimę. Pieniądze i jedzenie dawali ludzie z dobrej woli. Ciepły obiad dostawało kilkanaścioro biednych dzieci. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n4)
+
+### Radni mówią: nie
+
+Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4)
+
+W maju poszło o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy.
+
+Bywało i na odwrót. Latem 1896 roku stanęła w mieście hala gimnastyczna. Związek gimnastyków ćwiczył w niej pilnie i chciał dostać osobowość prawną, czyli móc mieć własny majątek. Urząd w Kwidzynie odmówił. Zarząd napisał więc do samego cesarza. Też przyszła odmowa. [214](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4)
+
+### Szczury i zapałki
+
+Kupiec Hann z Białego Boru trzymał na strychu dużo zapałek. 5 sierpnia 1897 roku ktoś tam wszedł i zobaczył, że część się spaliła. Okazało się, że paczkę nadgryzły szczury. Tylko przypadkiem nie doszło do większego pożaru. [213](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_184_264669/page/n4)
 
 ### „Skusił mnie diabeł”
 
@@ -477,6 +497,14 @@ Pod koniec miesiąca napastnicy weszli przez okna do środka. Odłamali ramiona 
 ### Żółty deszcz
 
 W marcu 1901 roku przez dwadzieścia pięć minut padały na miasto krople koloru gliny. Był to pył z północnej Afryki. Spadł wtedy na pół Europy. [92](https://www.digitale-sammlungen.de/de/view/bsb12059894?page=33)
+
+### Trzysta kluczy
+
+Wiosną 1902 roku ktoś włamał się na pocztę w Białym Borze. Zniknęło podobno trzy tysiące marek. Jako podejrzanych aresztowano grupę wędrownych Romów. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528850/page/n1)
+
+Wkrótce potem w Bydgoszczy zatrzymano mężczyznę nazwiskiem Akrutat. Cztery tygodnie mieszkał tam w hotelu, dużo wydawał i dużo przegrywał w karty. Dwa dni przed Wielkanocą wyjechał, jak mówił, do Torunia. Wrócił z pieniędzmi. W niedzielę próbował sprzedać gościom restauracji zapas znaczków pocztowych. Wydało im się to dziwne i restaurator Hinz zawiadomił policję. [209](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1)
+
+W jego rzeczach znaleziono „arsenał” nowoczesnych narzędzi i co najmniej trzysta kluczy. Część narzędzi zabrał ślusarzowi z Białego Boru, do którego też się włamał. Na przesłuchaniu powiedział, że na poczcie pomagali mu dwaj Romowie. [209](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) Czy mówił prawdę i czy kogoś z aresztowanych skazano, nie wiemy. Półtora roku wcześniej Akrutat uciekł z zakładu dla chorych psychicznie. [209](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) 25 kwietnia gazeta napisała, że jest nieuleczalnie chory i sprawa zostanie pewnie umorzona. [210](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n1)
 
 ### Trzynaście rodzin
 
@@ -892,7 +920,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 IX 1893** — Balon „Phönix” nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
 
+**26 VIII 1895** — Pogrzeb kanoniera. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1)
+
+**V 1897** — Radni postanawiają pozwać urząd o siódmą klasę. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4)
+
 **IV 1900** — Dwa napady na synagogę w jednym miesiącu. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798)
+
+**IV 1902** — Włamanie na pocztę. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528850/page/n1)
 
 **IX 1904** — Cztery domy w ogniu, trzynaście rodzin bez dachu. [198](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539785/page/n1)
 
@@ -1797,6 +1831,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 204. [Der Gesellige (Grudziądz), nr 262, 6 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n4) · DE  
    Kuchnia dla biednych uczniów w Białym Borze, wiadomość z 3 listopada. — Odczyt ze skanu · XII 2026
+
+205. [„Der Gesellige”, Grudziądz, nr 119, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_119_257349/page/n5) · DE  
+   Wiadomość z Białego Boru z 19 maja: święto misyjne w lesie — Odczyt ze skanu · XII 2026
+
+206. [„Der Gesellige”, Grudziądz, nr 201, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1) · DE  
+   Wiadomość z Białego Boru z 26 sierpnia: pogrzeb kanoniera i ugodzony czeladnik — Odczyt ze skanu · XII 2026
+
+207. [„Der Gesellige”, Grudziądz, nr 200, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_200_257492/page/n4) · DE  
+   Wiadomość z Białego Boru z 24 sierpnia: utonął kanonier — Odczyt ze skanu · XII 2026
+
+208. [„Thorner Zeitung”, Toruń, kwiecień 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528850/page/n1) · DE  
+   Wiadomość z 11 kwietnia: włamanie na pocztę w Białym Borze — Odczyt ze skanu · XII 2026
+
+209. [„Thorner Zeitung”, Toruń, kwiecień 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) · DE  
+   Wiadomość z 17 kwietnia: aresztowanie Akrutata — Odczyt ze skanu · XII 2026
+
+210. [„Thorner Zeitung”, Toruń, kwiecień 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n1) · DE  
+   Wiadomość z Chojnic z 25 kwietnia: Akrutat uznany za chorego — Odczyt ze skanu · XII 2026
+
+211. [„Der Gesellige”, Grudziądz, nr 59, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4) · DE  
+   Wiadomość z Białego Boru z 8 marca: rzeźnicy bez pozwoleń — Odczyt ze skanu · XII 2026
+
+212. [„Der Gesellige”, Grudziądz, nr 118, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) · DE  
+   Wiadomość z Białego Boru z 17 maja: spór o siódmą klasę — Odczyt ze skanu · XII 2026
+
+213. [„Der Gesellige”, Grudziądz, nr 184, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_184_264669/page/n4) · DE  
+   Wiadomość z Białego Boru z 6 sierpnia: szczury i zapałki — Odczyt ze skanu · XII 2026
+
+214. [„Der Gesellige”, Grudziądz, nr 293, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4) · DE  
+   Wiadomość z Białego Boru z 12 grudnia: hala gimnastyczna i odmowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
