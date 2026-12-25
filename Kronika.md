@@ -504,6 +504,8 @@ W 1934 roku przy głównej drodze, najpewniej pod miastem, zbudowano betonowy 
 
 W 1985 roku gazeta pisała turystom, że w samym mieście wciąż stoją „domy-bunkry o grubych, betonowych ścianach zbrojonych stalą”. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3515)
 
+Dziś w południowo-zachodniej części miasta jest Szlak Zapomnianych Fortyfikacji. Ma niecałe trzy kilometry. Po drodze jest siedem schronów i ślady okopów. [185](https://bip.bialybor.com.pl/dokumenty/15201)
+
 ### Żydzi z Białego Boru
 
 Co stało się z synagogą w listopadzie 1938 roku? Nie znaleźliśmy żadnego źródła z tamtych dni. Nie wiemy też, kiedy wyjechali ostatni Żydzi. Cmentarz był przy ulicy Bobolickiej. Dziś rosną tam drzewa i stoi pomnik. [78](https://www.esjf-cemeteries.org/survey/bialy-bor-jewish-cemetery/) Ankieta z 1991 roku podaje, że niszczono go jeszcze przed drugą wojną. Zostało najwyżej dwadzieścia nagrobków, żaden nie stał na swoim miejscu. [79](https://cdp.jewishgen.org/kuqw)
@@ -767,6 +769,10 @@ Z nazw ulic można złożyć krótką historię miasta. 26 Lutego to dzień z 
 ### Fontanna na rynku
 
 Rynek ma się zmienić. Przebudowę zaplanowano od czerwca 2026 do końca 2027 roku, za ponad pięć i pół miliona złotych. Stanie na nim fontanna. Zaplanowano też badania archeologów. [117](https://www.bialybor.com.pl/strona/zagospodarowanie-zabytkowej-przestrzeni-publicznej-w-centrum-bialego-boru) Może znajdą coś z miasta, które spłonęło przed Bożym Narodzeniem 1410 roku.
+
+W wykazie zabytków są między innymi układ ulic z czasów średniowiecza, kościół, dawny sąd, w którym jest dziś szkoła, stajnie, dworzec i kolejowa wieża ciśnień. [184](https://bip.bialybor.com.pl/dokumenty/3212) Archeolodzy zapisali w mieście i tuż obok dwadzieścia dziewięć stanowisk. [183](https://bip.bialybor.com.pl/dokumenty/3219)
+
+W leśnictwie Kaliska leży głaz, który ma ponad dziesięć metrów w obwodzie i półtora metra wysokości. W leśnictwie Kamienna jest drugi, trochę szerszy i niższy. Od 1992 roku oba są pomnikami przyrody. [186](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181)
 
 ## Kalendarium
 
@@ -1651,6 +1657,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 182. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+183. [Lista stanowisk archeologicznych na terenie gminy Biały Bór, Wojewódzki Urząd Ochrony Zabytków, delegatura w Koszalinie](https://bip.bialybor.com.pl/dokumenty/3219) · PL  
+   Same numery stanowisk, bez opisu i datowania. — Sprawdzono ze źródłem · XII 2026
+
+184. [Wykaz zabytków z terenu gminy Biały Bór w wojewódzkiej ewidencji zabytków](https://bip.bialybor.com.pl/dokumenty/3212) · PL  
+   Budynki, cmentarze i układ ulic, z adresami. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+185. [Studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy Biały Bór, 2025](https://bip.bialybor.com.pl/dokumenty/15201) · PL  
+   Rozdział o szlakach turystycznych, w tym szlak schronów. — Sprawdzono ze źródłem · XII 2026
+
+186. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
+   Tabela pomników przyrody: obwód, wysokość, podstawa prawna. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
