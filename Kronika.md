@@ -470,15 +470,33 @@ Niektóre dzieci miały do szkoły w Białym Borze sześć albo siedem kilometr
 
 ### Radni mówią: nie
 
-Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4) Dopiero 20 stycznia 1898 roku, w obecności starosty, uchwalono budowę. Potem poszło o pensję dozorcy rzeźni. Radni chcieli ustalić ją raz na zawsze, inaczej rzeźni miało nie być. Urząd się nie zgodził i kazał zaczynać budowę. Radni postanowili go pozwać. Z Kwidzyna przyszedł telegram: przyjedzie radca i naradzi się z miastem, zanim urząd użyje przymusu. Po długiej i gorącej dyskusji radni w końcu się zgodzili. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
+Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4) Potem wszyscy rzeźnicy z miasta stanęli za to przed sądem. Dwóch uniewinniono. Ośmiu dostało po jednej marce kary albo dzień aresztu. Odwołali się i 8 października 1897 roku przegrali. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_239_264763/page/n2) Dopiero 20 stycznia 1898 roku, w obecności starosty, uchwalono budowę. Potem poszło o pensję dozorcy rzeźni. Radni chcieli ustalić ją raz na zawsze, inaczej rzeźni miało nie być. Urząd się nie zgodził i kazał zaczynać budowę. Radni postanowili go pozwać. Z Kwidzyna przyszedł telegram: przyjedzie radca i naradzi się z miastem, zanim urząd użyje przymusu. Po długiej i gorącej dyskusji radni w końcu się zgodzili. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
 
-W maju poszło o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy.
+W maju 1897 roku poszło też o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy.
 
-Bywało i na odwrót. Latem 1896 roku stanęła w mieście hala gimnastyczna. Związek gimnastyków ćwiczył w niej pilnie i chciał dostać osobowość prawną, czyli móc mieć własny majątek. Urząd w Kwidzynie odmówił. Zarząd napisał więc do samego cesarza. Też przyszła odmowa. [214](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4)
+Związek gimnastyków postawił w mieście halę do ćwiczeń, chociaż nie miał ani grosza. Hala kosztowała ponad trzy tysiące marek. Przewodniczący Sperber pożyczył od mieszkańców połowę, a resztę wzięto pod zastaw. 11 października 1896 roku przyjechali na otwarcie gimnastycy z Bobolic i Szczecinka. Był pochód przez miasto, występ i taniec. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_243_257806/page/n4) Potem związek chciał dostać osobowość prawną, czyli móc mieć własny majątek. Tym razem odmówił urząd w Kwidzynie. Zarząd napisał więc do samego cesarza. Też przyszła odmowa. [214](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4)
+
+### Stajnia listonosza
+
+Pod koniec marca 1897 roku po mocnych deszczach wezbrały jeziora pod Białym Borem. Część budynków stanęła w wodzie. Struga, która płynie przez miasto, zalała sąsiednie ulice. Podmyła też stajnię listonosza Mischkego i jedna ściana się zawaliła. Nikomu nic się nie stało. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4)
+
+Ta sama gazeta pisała, że parafia ewangelicka kupi do kościoła organy za 4200 marek. Najpierw chciała wyremontować kościół. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4)
 
 ### Szczury i zapałki
 
 Kupiec Hann z Białego Boru trzymał na strychu dużo zapałek. 5 sierpnia 1897 roku ktoś tam wszedł i zobaczył, że część się spaliła. Okazało się, że paczkę nadgryzły szczury. Tylko przypadkiem nie doszło do większego pożaru. [213](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_184_264669/page/n4)
+
+### Piętnaście dziur
+
+W nocy na 25 sierpnia 1897 roku złodziej wybił okno i wszedł na dworzec w Białym Borze. Chciał się dostać do pokoju z bagażami. Wywiercił w drzwiach wokół zamka piętnaście dziur. Hałas obudził zawiadowcę stacji. Złodziej usłyszał, że ktoś idzie, i uciekł. Zawiadowca go nie rozpoznał. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_201_264711/page/n4)
+
+### Kazanie przerwane
+
+W niedzielę 24 października 1897 roku wieczorem w kościele ewangelickim odprawiano nabożeństwo misyjne. Wszedł na nie po cichu podpity gospodarz Anton Blank z [Brzezia](https://adamzorib.github.io/brzezie/), katolik. Pastor Sakowsky opowiadał w kazaniu, jak pewien katolicki proboszcz został ewangelikiem. Blank wstał z ławki i zaczął krzyczeć. Kościelny go wyprowadził. Blank wrócił, bił laską na oślep i wyzywał ludzi. Kilka kobiet uciekło ze strachu. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
+
+### Rekrut wraca do matki
+
+Jesienią 1897 roku młody żołnierz z Białego Boru służył w huzarach w Langfuhr koło Gdańska. To dzisiejszy Wrzeszcz. Tęsknił za domem i pewnego dnia po kryjomu uciekł. Znaleziono go w Białym Borze u matki. Zatrzymano go i odesłano do pułku. Gazeta podała tylko pierwszą literę nazwiska: D. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
 
 ### „Skusił mnie diabeł”
 
@@ -930,7 +948,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 VIII 1895** — Pogrzeb kanoniera. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1)
 
+**11 X 1896** — Otwarcie hali gimnastycznej. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_243_257806/page/n4)
+
+**III 1897** — Jeziora wylewają. Wali się ściana stajni. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4)
+
 **V 1897** — Radni postanawiają pozwać urząd o siódmą klasę. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4)
+
+**25 VIII 1897** — Nocne włamanie na dworcu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_201_264711/page/n4)
+
+**24 X 1897** — Awantura na nabożeństwie. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
+
+**X 1897** — Rekrut ucieka z pułku do matki. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4)
 
 **VIII 1898** — Po długim sporze radni zgadzają się na rzeźnię. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
 
@@ -1884,6 +1912,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 217. [„Der Gesellige”, Grudziądz, nr 262, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) · DE  
    Wiadomość z Białego Boru z 5 listopada: kontrola na poczcie — Odczyt ze skanu · XII 2026
+
+218. [„Der Gesellige”, Grudziądz, nr 253, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) · DE  
+   Wiadomość z Białego Boru z 25 października: rekrut ucieka do matki — Odczyt ze skanu · XII 2026
+
+219. [„Der Gesellige”, Grudziądz, nr 243, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_243_257806/page/n4) · DE  
+   Wiadomość z Białego Boru z 12 października: otwarcie hali gimnastycznej — Odczyt ze skanu · XII 2026
+
+220. [„Der Gesellige”, Grudziądz, nr 78, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4) · DE  
+   Wiadomość z Białego Boru z 30 marca: powódź i nowe organy — Odczyt ze skanu · XII 2026
+
+221. [„Der Gesellige”, Grudziądz, nr 201, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_201_264711/page/n4) · DE  
+   Wiadomość z Białego Boru z 25 sierpnia: włamanie na dworcu — Odczyt ze skanu · XII 2026
+
+222. [„Der Gesellige”, Grudziądz, nr 239, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_239_264763/page/n2) · DE  
+   Wiadomość z Białego Boru z 9 października: ośmiu rzeźników przed sądem — Odczyt ze skanu · XII 2026
+
+223. [„Der Gesellige”, Grudziądz, nr 253, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) · DE  
+   Wiadomość z Białego Boru z 25 października: awantura w kościele — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
