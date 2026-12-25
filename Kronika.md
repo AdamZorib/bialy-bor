@@ -456,6 +456,10 @@ Struga płynęła przez Cieszęcino, Łobez i Bielsko. Za każdym jeziorem poru
 
 Pomorze z „Phönixa”, 29 września 1893 roku. Zdjęcie zrobiono w czasie lotu, który przeszedł nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
 
+### Zupa dla uczniów
+
+Niektóre dzieci miały do szkoły w Białym Borze sześć albo siedem kilometrów. Na obiad do domu nie zdążyłyby wrócić. Rektor, doktor Fenselau, urządził więc dla nich kuchnię. Jesienią 1896 roku otworzył ją na trzecią zimę. Pieniądze i jedzenie dawali ludzie z dobrej woli. Ciepły obiad dostawało kilkanaścioro biednych dzieci. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n4)
+
 ### „Skusił mnie diabeł”
 
 W sobotę 18 grudnia 1897 roku pewna kobieta z sąsiedniej wsi Stepień dała się zamknąć na noc w kościele. Zabrała srebrny świecznik, świece, czarne nakrycie i śpiewniki. Rano kościelny otworzył drzwi i ją złapał. Skusił mnie diabeł, tłumaczyła. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_300_264841)
@@ -1790,6 +1794,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 203. [Thorner Zeitung, 9 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1) · DE  
    Wiadomość z sądu w Chojnicach o szkolnej kasie oszczędności w Białym Borze. — Odczyt ze skanu · XII 2026
+
+204. [Der Gesellige (Grudziądz), nr 262, 6 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n4) · DE  
+   Kuchnia dla biednych uczniów w Białym Borze, wiadomość z 3 listopada. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
