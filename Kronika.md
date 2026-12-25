@@ -428,6 +428,16 @@ Około 1885 roku międzynarodowa książka adresowa wymieniła firmy z Białeg
 
 Szkoła miejska w 1887 roku miała 404 uczniów i sześciu nauczycieli. Najstarszy miał sześćdziesiąt cztery lata, najmłodszy dwadzieścia dwa. [77](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf) W tamtym roku założono też związek kobiet. Co środę czterdzieści pań szyło w hotelowej sali ubrania dla miejscowych biednych, na Boże Narodzenie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84455)
 
+### Dwaj rybacy i trzy jeziora
+
+W lutym 1891 roku towarzystwo rybackie wydrukowało wykaz jezior w dorzeczu Gwdy. Przy trzech jeziorach koło Białego Boru zapisano dwóch rybaków z miasta, najpewniej wciąż tych samych. Mieli prawie cały Łobez, prawie całe [Bielsko](https://adamzorib.github.io/bielsko/), głębokie do 26 metrów, i część Cieszęcina. Do miasta należały północna zatoka Bielska i południowy koniec Łobza. Pływały tu szczupaki, liny, miętusy i sielawy. Raków już nie było. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130) Zabiła je najpewniej zaraza. Do dorzecza Gwdy doszła w 1883 roku, a w 1889 roku panowała w górnym biegu Czernicy, do której płynie tutejsza struga. [188](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
+
+![„Raki wymarły”](assets/bielsko1890.webp)
+
+Jezioro Bielsko w wykazie towarzystwa rybackiego. Właściciele, głębokość i ryby. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
+
+Struga płynęła przez Cieszęcino, Łobez i Bielsko. Za każdym jeziorem poruszała młyn: najpierw folusz, potem młyn miejski, na końcu młyn za Bielskiem. Ten ostatni miał już turbinę. W mieście były wtedy dwie farbiarnie i jedna garbarnia. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
+
 ### Cztery tysiące metrów nad miastem
 
 29 września 1893 roku o 14.37 nad Białym Borem przeleciał balon „Phönix”. Rano wystartował z Berlina. W koszu było trzech ludzi. Mierzyli temperaturę i ciśnienie. Na sznurach zamarzała woda. Lotnicy włożyli futrzane buty i pili sherry. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
@@ -829,6 +839,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1878** — Pierwsze pociągi. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
 **VIII 1881** — Napad na Żydów. Czterdzieści dwie wybite szyby synagogi. [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+**II 1891** — Wykaz jezior. Raków już nie ma. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
 **29 IX 1893** — Balon „Phönix” nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
 
@@ -1669,6 +1681,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 186. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
    Tabela pomników przyrody: obwód, wysokość, podstawa prawna. — Sprawdzono ze źródłem · XII 2026
+
+187. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130) · DE  
+   S. 117: jeziora Cieszęcino, Łobez i Bielsko, właściciele, ryby i młyny. — Odczyt ze skanu · XII 2026
+
+188. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 2, sprawozdanie za rok 1888/89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) · DE  
+   S. 13: zaraza raków w Prusach Zachodnich od 1883 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
