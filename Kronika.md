@@ -480,6 +480,8 @@ We wrześniu 1904 roku w Białym Borze wybuchł wielki pożar. Spłonęły czt
 
 Niecałe dwa lata później paliło się znowu. W nocy, we wtorek 1 maja 1906 roku, spłonęły hotel Oesterreicha, dom stolarza Leopolda Bentlina i stajnia kowala Ernsta Ewerta. Nie było wiadomo, czy ogień wyszedł ze stajni, czy z hotelu. [199](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592164/page/n1) Miasto miało wtedy od niecałych trzech miesięcy nowego burmistrza, Waldemara Schultza. [200](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592092/page/n2) W sierpniu gazeta wyliczyła straże pożarne w prowincji. Czarne, Człuchów i Debrzno już je miały, a w Białym Borze straż dopiero powstawała. [201](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592309/page/n2)
 
+Siedem miesięcy później znów był duży pożar, w nocy z niedzieli na poniedziałek, 3 grudnia 1906 roku. Zaczęło się u Kreya, mieszczanina, który żył z roli. Wiał silny wiatr i ogień szybko szedł dalej. Spłonęło razem osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
+
 ### Lato w foluszu
 
 Fritz Römer, nauczyciel, już wcześniej przyjeżdżał nad tutejsze jeziora. Latem 1905 roku zamieszkał w foluszu, w lesie między Łobezem a Cieszęcinem. Pisał, że jest tu samotnie i cicho. Kto lubi piękną przyrodę, musi to miejsce pokochać. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
@@ -889,6 +891,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10–25 VII 1905** — Fritz Römer bada rośliny nad jeziorami. [197](https://archive.org/details/jahresbericht00veregoog/page/n45)
 
 **1 V 1906** — Płonie hotel Oesterreicha. [199](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592164/page/n1)
+
+**3 XII 1906** — W nocy płonie osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
 
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
@@ -1774,6 +1778,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 201. [Thorner Zeitung, 1 VIII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592309/page/n2) · DE  
    Wykaz straży pożarnych w Prusach Zachodnich. W Białym Borze straż dopiero powstaje. — Odczyt ze skanu · XII 2026
+
+202. [Thorner Zeitung, 7 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1) · DE  
+   Wiadomość z 5 grudnia o nocnym pożarze stodół i budynków gospodarczych. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
