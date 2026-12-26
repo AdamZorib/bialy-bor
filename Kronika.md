@@ -372,6 +372,10 @@ Szosa, telegraf i kolej połączyły Biały Bór ze światem. Na rynku stanął
 
 Od maja 1851 roku codziennie jeździł tędy dyliżans z Miastka do Człuchowa. [87](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Szosę do Miastka otwarto 1 maja 1862 roku. [99](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172) We wrześniu 1865 roku zaczął działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
 
+### Pięć osób ze 168
+
+Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). W Białym Borze było ich pięcioro. Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci), który miał 168 osób w wielu miejscowościach. [241](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
 ### Dwóch ludzi z jednego pułku
 
 W styczniu 1871 roku Prusacy bili się z Francuzami pod Dijon. Niemiecki kapelan spisywał tych, których pochował. Wśród nich jest dwóch ludzi z Białego Boru, obaj z 21 pułku piechoty. 31 stycznia pobłogosławił ciało sierżanta Carla Roggenbucka. 7 lutego pochował Alberta Reimanna i mówił o wierności „aż do śmierci”. [88](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
@@ -640,7 +644,7 @@ Po polsku: zmiana właściciela. Baldenburg to Biały Bór, Klein Wittfelde to B
 
 ### Wielka wojna
 
-W pruskich listach strat z lat 1914–1919 jest około czterystu wpisów, które indeks łączy z Białym Borem. To blisko trzysta różnych imion i nazwisk. Prawie przy dziewięćdziesięciu stoi słowo „tot”, czyli zabity. Najczęściej powtarza się nazwisko Gauerke. [172](https://doi.org/10.5281/zenodo.18330751) W 1910 roku miasto miało 2469 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
+W pruskich listach strat z lat 1914–1919 jest około czterystu wpisów, które indeks łączy z Białym Borem. To blisko trzysta różnych imion i nazwisk. Prawie przy dziewięćdziesięciu stoi słowo „tot”, czyli zabity. Najczęściej powtarza się nazwisko Gauerke. [172](https://doi.org/10.5281/zenodo.18330751) Nie każdy z nich musiał zginąć. Karl Dobrunz był w październiku 1915 roku wśród zabitych, a w marcu 1918 roku Karl Dobronz z Białego Boru był w niewoli. Albert Sorgatz był wśród zabitych w czerwcu 1918 roku, a w sierpniu wśród rannych. To pomyłki albo różni ludzie. [172](https://doi.org/10.5281/zenodo.18330751) W 1910 roku miasto miało 2469 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
 
 W lipcu 1917 roku Karl wysłał stąd pocztówkę do Emmy, która mieszkała na wsi w Prusach Wschodnich. „Napisz do mnie kiedyś kartkę stamtąd. Chciałbym zobaczyć, jak tam wygląda”. Emmy dopisała na niej później: „proszę zachować”. [70](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Bölzigsee_(Zeno_Ansichtskarten).jpg)
 
@@ -1009,6 +1013,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 X 1842** — Poświęcenie synagogi. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686)
 
 **30 I 1860** — Odezwa o pomoc dla głodujących. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
+
+**koniec 1861** — W mieście mieszka pięcioro baptystów ze zboru w Czarnem. [241](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
 **20 IX 1865** — Zaczyna działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
 
@@ -2079,6 +2085,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 240. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+241. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 5 w Baldenburg — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
