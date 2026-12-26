@@ -450,6 +450,8 @@ Jezioro Bielsko w wykazie towarzystwa rybackiego. Właściciele, głębokość 
 
 Struga płynęła przez Cieszęcino, Łobez i Bielsko. Za każdym jeziorem poruszała młyn: najpierw folusz, potem młyn miejski, na końcu młyn za Bielskiem. Ten ostatni miał już turbinę. W mieście były wtedy dwie farbiarnie i jedna garbarnia. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
+Jesienią 1892 roku gazeta podała, że Witt z Białego Boru, czeladnik bednarza, dostał medal za ratowanie życia. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n4) Kogo uratował i gdzie, nie wiemy.
+
 ### Cztery tysiące metrów nad miastem
 
 29 września 1893 roku o 14.37 nad Białym Borem przeleciał balon „Phönix”. Rano wystartował z Berlina. W koszu było trzech ludzi. Mierzyli temperaturę i ciśnienie. Na sznurach zamarzała woda. Lotnicy włożyli futrzane buty i pili sherry. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
@@ -2140,6 +2142,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 249. [„Die Presse”, Toruń, nr 303, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5) · DE  
    Wiadomość z Białego Boru z 22 grudnia: wybór czterech radnych uznany, Westphala unieważniony — Odczyt ze skanu · XII 2026
+
+250. [„Der Gesellige”, Grudziądz, nr 254, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n4) · DE  
+   Lista odznaczonych: medal za ratowanie życia dla Witta — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
