@@ -440,7 +440,7 @@ Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na
 
 ### Ręka na ramieniu
 
-Stary Schacht, dawny rolnik, miał 86 lat i był wdowcem. Dom prowadziła mu gospodyni, pięćdziesięcioletnia wdowa. W tym samym domu mieszkał nauczyciel. Raz, o zmierzchu, zobaczył, jak Schacht w rozmowie położył jej rękę na ramieniu. Doniósł o tym pastorowi Kiepkemu. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5)
+Stary Schacht, dawny rolnik, miał 86 lat i był wdowcem. Dom prowadziła mu gospodyni, pięćdziesięcioletnia wdowa. W tym samym domu mieszkał nauczyciel. Raz, o zmierzchu, zobaczył, jak Schacht w rozmowie położył jej rękę na ramieniu. Doniósł o tym pastorowi Kiepkemu. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) W urzędowym piśmie z następnego roku pastor z Białego Boru nazywa się Kypke, najpewniej to ten sam człowiek. [277](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
 
 Pastor uznał, że Schacht żyje z gospodynią bez ślubu, i odmówił mu komunii. Schacht zaprzeczył. Wyższe władze kościelne odpowiedziały, że sam nie ma do tego prawa. Potrzebna jest uchwała rady parafialnej. Kiepke przeprowadził więc uchwałę, choć sprzeciwili się burmistrz Sylvester i karczmarz Jahnke. Schacht miał się ożenić z gospodynią albo ją zwolnić. Dla świętego spokoju poprosił ją o rękę. Dostał kosza. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5)
 
@@ -2345,6 +2345,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 276. [Aachener Anzeiger, 21 I 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ETB7I6KSNZGWSGETBPA5O5QENPKDQYE?issuepage=14) · DE  
    S. 14: samochód dla pracowników Bülowa. Prasa kierowana przez nazistów. — Odczyt ze skanu · XII 2026
+
+277. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 5, 31 stycznia 1877](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5) · DE  
+   Pastor Kypke z Białego Boru zwolniony z nadzoru nad szkołą wędrowną w Pieniężnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
