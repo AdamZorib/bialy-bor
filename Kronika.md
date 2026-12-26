@@ -1042,7 +1042,7 @@ Miejskie nieruchomości, które mogą służyć rolnictwu. [127](https://archive
 
 ### Do Miastka
 
-29 listopada 1957 roku rząd przeniósł miasto z powiatu człuchowskiego do miasteckiego. [142](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf) To był koniec bardzo starej sprawy. Biały Bór leżał w ziemi człuchowskiej już za Krzyżaków. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+29 listopada 1957 roku rząd postanowił przenieść miasto z powiatu człuchowskiego do miasteckiego. [142](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf) Zmiana obowiązywała od 1 stycznia 1958 roku. [104](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) To był koniec bardzo starej sprawy. Biały Bór leżał w ziemi człuchowskiej już za Krzyżaków. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Do powiatu miasteckiego](assets/powiat1957.webp)
 
@@ -1050,7 +1050,7 @@ Miejskie nieruchomości, które mogą służyć rolnictwu. [127](https://archive
 
 ### „Nie jest realne”
 
-Ukraińcy chcieli mieć szkołę. 19 czerwca 1958 roku dyrektor z ministerstwa napisał do kuratora w Koszalinie, że utworzenie osobnej szkoły z internatem w Białym Borze „nie jest realne”, bo nie będzie miała „warunków rozwoju i trwałości”. We wrześniu szkoła ruszyła. W 1961 roku dostała imię Tarasa Szewczenki. [117](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) W 1990 roku doszło liceum. Działa do dziś. [130](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+Ukraińcy chcieli mieć szkołę. 19 czerwca 1958 roku dyrektor z ministerstwa napisał do kuratora w Koszalinie, że utworzenie osobnej szkoły z internatem w Białym Borze „nie jest realne”, bo nie będzie miała „warunków rozwoju i trwałości”. We wrześniu szkoła ruszyła. W 1961 roku dostała imię Tarasa Szewczenki. [117](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) W kwietniu 1968 roku radio nadało po południu audycję dla ukraińskich słuchaczy: „Z mikrofonem wśród białoborskich dzieci”. [343](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68758) W 1990 roku doszło liceum. Działa do dziś. [130](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
 
 Śpiewano też po ukraińsku. W lipcu 1983 roku chór „Werchowyna” z Białego Boru wystąpił na festiwalu ukraińskich zespołów w Sopocie. Było ich tam około trzydziestu. [172](https://archive.org/details/student1985febru1784unse)
 
@@ -1062,11 +1062,19 @@ Ukraińska szkoła i pomnik jej patrona. Zdjęcie: Krzysztof Masloch, CC BY-SA 
 
 Cerkwi nie było. Od 1958 roku grekokatolicy modlili się w cmentarnej kaplicy. Miejscowy proboszcz z początku się nie zgadzał. Przyjeżdżał do nich ksiądz Stefan Dziubyna. Urzędnicy pilnie to śledzili. W poufnym piśmie z 1973 roku policzyli, że kaplica mieści około pięciuset osób i jest „dobrze utrzymana”. [137](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/3998/3839) Modlili się tam blisko czterdzieści lat. [118](https://www.bialybor.com.pl/strona/cerkiew-greckokatolicka-pw-npb-w-bialym-borze)
 
+### Piłka trafia w kamień
+
+Latem 1966 roku dzieci grały w piłkę obok starego cmentarza. Jedno z nich kopnęło tak mocno, że piłka przesunęła kamień. Pod spodem była skrytka, a w niej rulony monet. Mieszkaniec miasta zebrał część od dzieci i przekazał je muzeum w Koszalinie. Dyrektor przyjechał jeszcze tego samego dnia. W skrytce leżało już tylko kilka monet. Znacznie więcej oddali potem znalazcy. [341](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66193)
+
+Razem były 373 srebrne monety z XVII i XVIII wieku. Ważyły około półtora kilograma. Najwięcej było gdańskich i takich z czasów króla Augusta III. [341](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66193) Dwa lata później skarb z Białego Boru można było zobaczyć w zamku w Słupsku. [342](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68626) Kto go schował, nie wiemy.
+
 ### Gęsi w różach
 
 W 1967 roku miasto miało tysiąc ośmiuset mieszkańców i ani jednego bloku. Wodę brano z pomp. Kawiarenkę „Niespodzianka” urządzono w dawnej stajni. Osiemdziesiąt rodzin wyprowadziło się na lato do przybudówek, żeby wynająć pokoje wczasowiczom. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66712)
 
 Dwa lata później ta sama reporterka zapisała, że gęsi chodzą po różach, a na całe miasteczko jest jedna taksówka. Dodała: „W Białym Borze robi się problemy z tego, kto się komu ukłoni”. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70072)
+
+Na restaurację czekano wtedy długo. W 1969 roku stały dopiero „zręby”. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70072) Otwarto ją najpóźniej w czerwcu 1971 roku. [344](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71025) Rok później wczasowicz z Łodzi chwalił w gazecie „Amazonkę” z Białego Boru, najpewniej tę samą. Było czysto, smacznie i uprzejmie. Nawet wodę do samochodu dostał za darmo. [345](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966)
 
 W 1985 roku gęsi miały się dobrze. Urząd szykował właśnie „decyzje administracyjne” dla mieszkańców za bałagan na podwórkach. Reporterka zajrzała na podwórko urzędu. „Pasą się tam gęsi, fruwają papiery i różne inne śmieci”, zapisała. [166](https://archive.org/details/glos-pomorza-iv-1985)
 
@@ -1114,7 +1122,7 @@ Nakręciła to Beata Postnikoff. Jej „Maraton” pokazano w 1984 roku w kon
 
 ### Dwudziestu siedmiu z czterdziestu czterech
 
-1 czerwca 1985 roku na mistrzostwach Polski jeźdźcy ruszyli w teren i lunęło. Trudną trasę ukończyło dwudziestu siedmiu z czterdziestu czterech. Wygrał Bogusław Jarecki. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3414) Trzy lata później jeździec miejscowego „Hubertusa”, Krzysztof Rogowski, był trzynasty na igrzyskach olimpijskich, na koniu Alkierz. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3963)
+1 czerwca 1985 roku na mistrzostwach Polski jeźdźcy ruszyli w teren i lunęło. Trudną trasę ukończyło dwudziestu siedmiu z czterdziestu czterech. Wygrał Bogusław Jarecki. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3414) Mistrzostwa Polski w tej konkurencji, razem z mistrzostwami juniorów, odbyły się tu już w październiku 1972 roku. [346](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72024) Trzy lata później jeździec miejscowego „Hubertusa”, Krzysztof Rogowski, był trzynasty na igrzyskach olimpijskich, na koniu Alkierz. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3963)
 
 ### Rzeczpospolita Końska
 
@@ -1156,17 +1164,19 @@ Styczeń 2019 roku. Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [133](ht
 
 Przy szkole stoi na kopcu wielkie popiersie. To Taras Szewczenko, ukraiński poeta. Pomnik odsłonięto 22 września 1991 roku. [117](https://www.bialybor.com.pl/strona/mniejszosc-ukrainska-w-gminie-bialy-bor) W roku szkolnym 2020/2021 w tutejszej podstawówce uczyło się sześćdziesięcioro troje dzieci. Trzydzieścioro ośmioro przyjechało z Ukrainy. [130](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
 
+Studniówka, czyli bal przed maturą, ma w tutejszym liceum co roku inną dekorację. W 2007 roku trzynaścioro maturzystów bawiło się w zagrodzie ukraińskiej. Była w niej studnia, a na łodzi grała kapela. [347](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Dwa lata później sala miała przypominać wybrzeże Morza Czarnego. [348](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341)
+
 ### Kamień nad Łobezem
 
 Chłopiec, który oswoił rybitwę, też ma swój pomnik. Nad jeziorem Łobez stoi kamień z tablicą po polsku i po niemiecku. Karl Ruß jest na niej „pisarzem ludowym”. [183](https://wal-pomorski.pl/dziedzictwo-regionu/pomnik-karola-russa/) Niecałe dwa kilometry na północ leży Paryż. [174](https://www.openstreetmap.org/#map=15/53.8986/16.8378) [32](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
 
-### Trudna rozmowa
-
-7 marca 2005 roku otwarto w mieście wystawę „Polacy–Ukraińcy 1939–1947”. Zrobił ją Instytut Pamięci Narodowej. [131](https://ipn.gov.pl/pl/aktualnosci/496,Otwarcie-wystawy-PolacyUkraincy-19391947-Bialy-Bor-7-marca-2005-r.html) Wiele tutejszych rodzin znało tę historię z własnego życia.
-
 ### Wóz z Salzhausen
 
 We wrześniu 1997 roku Biały Bór podpisał umowę z niemiecką gminą Salzhausen. Z tej przyjaźni jest wóz strażacki. Miasto ma też partnerów w Niemczech, w Pasewalku i Bosau, oraz na Ukrainie. [119](https://www.bialybor.com.pl/strona/kontakty-zagraniczne)
+
+### Trudna rozmowa
+
+7 marca 2005 roku otwarto w mieście wystawę „Polacy–Ukraińcy 1939–1947”. Zrobił ją Instytut Pamięci Narodowej. [131](https://ipn.gov.pl/pl/aktualnosci/496,Otwarcie-wystawy-PolacyUkraincy-19391947-Bialy-Bor-7-marca-2005-r.html) Wiele tutejszych rodzin znało tę historię z własnego życia.
 
 ### Koniec stada
 
@@ -1413,6 +1423,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 XI 1957** — Rząd przenosi miasto do powiatu miasteckiego. [142](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
 
 **IX 1958** — Szkoła z ukraińskim językiem. [130](https://journals.akademicka.pl/politeja/article/download/4037/3745/5000)
+
+**lato 1966** — Dzieci znajdują 373 srebrne monety. [341](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66193)
 
 **lato 1968** — Czterdzieści pięć dni „Pana Wołodyjowskiego”. [122](https://archive.org/details/film-1968-10-20-nr-42)
 
@@ -2721,6 +2733,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 340. [„Königsberger Hartungsche Zeitung”, 30 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZP2O4HEYLGXRP3PEDTRMNAT73O4ZXB3?issuepage=1) · DE  
    S. 1: poczta w Królewcu o podejrzanym o włamanie w Hohenstein, dziś Olsztynek. Nazwisko: Stillger, inaczej Akrutat — Odczyt ze skanu · XII 2026
+
+341. [„Głos Słupski”, nr 173, 21 VII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66193) · PL  
+   Dzieci znalazły w Białym Borze 373 srebrne monety z XVII i XVIII wieku. — Tekst rozpoznany maszynowo · XII 2026
+
+342. [„Głos Słupski”, nr 172, VII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68626) · PL  
+   O wystawie w zamku w Słupsku. Wśród zabytków skarb monet polskich z Białego Boru. — Tekst rozpoznany maszynowo · XII 2026
+
+343. [„Głos Słupski”, nr 88, 11 IV 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68758) · PL  
+   Program radia: o 18.05 audycja dla ludności ukraińskiej „Z mikrofonem wśród białoborskich dzieci”. — Tekst rozpoznany maszynowo · XII 2026
+
+344. [„Głos Słupski”, nr 173, 22 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71025) · PL  
+   Spis nowych lokali dla turystów. Jest wśród nich restauracja w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+345. [„Głos Koszaliński”, nr 227, VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) · PL  
+   Wczasowicz z Łodzi chwali restaurację „Amazonka” w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+346. [„Głos Słupski”, 8 X 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72024) · PL  
+   Mistrzostwa Polski we wszechstronnym konkursie konia wierzchowego w Białym Borze, dwudzieste pierwsze, i mistrzostwa juniorów. — Tekst rozpoznany maszynowo · XII 2026
+
+347. [„Dziennik Bałtycki”, dodatek człuchowski, 9 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
+   Studniówka w liceum z ukraińskim językiem nauczania w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+348. [„Dziennik Bałtycki”, dodatek człuchowski, 13 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
+   Studniówka w Białym Borze w scenerii znad Morza Czarnego. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
