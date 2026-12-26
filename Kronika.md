@@ -180,7 +180,7 @@ Ten ksiądz nazywał się najpewniej Szymon Marcin. W listopadzie 1645 roku pi
 
 ### Na pogorzelisku
 
-Najpewniej w 1645 roku spłonął kościół z plebanią. [287](https://polona.pl/preview/f72f674a-f252-4d2c-bc95-830d3123d7cb) 5 marca 1646 roku na pogorzelisko przyjechali komisarze króla. Proboszcz Arnold Eymann oskarżał mieszczan, że po śmierci księdza sami podłożyli ogień i sprowadzili luterańskiego pastora. Komisarze uwolnili ich od winy za śmierć księdza. Kazali jednak w cztery lata odbudować kościół i co roku płacić proboszczowi. Pastor mógł zostać. W 1653 roku nowy katolicki kościół już stał. Luteranie dalej modlili się w ratuszu. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
+Najpewniej w 1645 roku spłonął kościół z plebanią. [287](https://polona.pl/preview/f72f674a-f252-4d2c-bc95-830d3123d7cb) 5 marca 1646 roku na pogorzelisko przyjechali komisarze króla. Proboszcz Arnold Eymann oskarżał mieszczan, że po śmierci księdza sami podłożyli ogień i sprowadzili luterańskiego pastora. Komisarze uwolnili ich od winy za śmierć księdza. Kazali im jednak odbudować kościół w cztery lata, na wzór tego w [Brzeziu](https://adamzorib.github.io/brzezie/#wzor1646), a plebanię w trzy, na wzór tej w [Czarnem](https://adamzorib.github.io/czarne/miasto/#betner). Proboszcz miał dostawać co roku 120 grzywien, a katolicki nauczyciel 30. Pastor mógł zostać, bo świadkowie zeznali, że luteranie modlili się tu od dawna. W 1653 roku nowy katolicki kościół już stał. Luteranie dalej modlili się w ratuszu. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
 
 ### Kobiety oskarżone o czary
 
@@ -420,7 +420,7 @@ W kościele została po nich empora, czyli balkon, ze złotym napisem: „Prze�
 
 ## 1860–1918 · Miasteczko z dworcem w polu
 
-Szosa, telegraf i kolej połączyły Biały Bór ze światem. Na rynku stanął nowy kościół. Dwa razy w ciągu dwudziestu lat wybijano w mieście żydowskie okna. [89](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951) [88](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [37](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [39](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
+Szosa, telegraf i kolej połączyły Biały Bór ze światem. Kościół na rynku przebudowano. Dwa razy w ciągu dwudziestu lat wybijano w mieście żydowskie okna. [89](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951) [88](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [37](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [39](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
 
 ### Poczta, szosa, telegraf
 
@@ -454,9 +454,9 @@ W tej samej wojnie całe Niemcy śpiewały żołnierską piosenkę o Kutschkem
 
 ### Kościół bez fundamentów
 
-Kościół postawiony po pożarze z 1765 roku miał drewniany szkielet i nie miał fundamentów. Po stu latach nie nadawał się już do użytku. W 1868 roku go zamknięto. Przez trzy lata modlono się w szkole. W 1871 roku na rynku stanął nowy, murowany, na planie krzyża. Miał dwa dzwony, małe organy i obraz Chrystusa według Rubensa. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+Kościół postawiony po pożarze z 1765 roku miał drewniany szkielet i nie miał fundamentów. W 1868 roku nie nadawał się już do użytku. Przez trzy lata modlono się w szkole. W 1871 roku skończono budowę. Druk z 1890 roku opisuje kościół murowany, na planie krzyża, z dwoma dzwonami, małymi organami i obrazem Chrystusa według Rubensa. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) Czy postawiono go od nowa? Raczej nie. Opracowanie gminy pisze o przebudowie: dodano wtedy skrzydła i wieżę. [188](https://bip.bialybor.com.pl/dokumenty/15201) A spis zabytków z 1887 roku wciąż opisuje budynek z cegły i drewna, postawiony po pożarze. [9](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
-Siedem lat później nowy kościół mieli też katolicy. [24](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Jakiś katolicki kościół stał tu już wcześniej, bo wymienia go podręcznik z lat pięćdziesiątych XIX wieku. [101](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956)
+Siedem lat później nowy kościół postawili katolicy. [24](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Ich dawny kościół, drewniany, rozebrano w 1796 roku. [188](https://bip.bialybor.com.pl/dokumenty/15201) Katolicki kościół wymienia też podręcznik z lat pięćdziesiątych XIX wieku. [101](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) Jaki to był budynek, nie wiemy.
 
 ### Żmija
 
@@ -470,11 +470,11 @@ Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na
 
 ### Ręka na ramieniu
 
-Stary Schacht, dawny rolnik, miał 86 lat i był wdowcem. Dom prowadziła mu gospodyni, pięćdziesięcioletnia wdowa. W tym samym domu mieszkał nauczyciel. Raz, o zmierzchu, zobaczył, jak Schacht w rozmowie położył jej rękę na ramieniu. Doniósł o tym pastorowi Kiepkemu. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) W urzędowym piśmie z następnego roku pastor z Białego Boru nazywa się Kypke, najpewniej to ten sam człowiek. [280](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5)
+Stary Schacht, dawny rolnik, miał 86 lat i był wdowcem. Dom prowadziła mu gospodyni, pięćdziesięcioletnia wdowa. W tym samym domu mieszkał nauczyciel. Raz, o zmierzchu, zobaczył, jak Schacht w rozmowie położył jej rękę na ramieniu. Doniósł o tym pastorowi Kiepkemu. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) Naprawdę nazywał się Albert Kypke i tak pisze go urzędowe pismo z następnego roku. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) [280](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5) W kwietniu 1877 roku dostał inną parafię. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
 
 Pastor uznał, że Schacht żyje z gospodynią bez ślubu, i odmówił mu komunii. Schacht zaprzeczył. Wyższe władze kościelne odpowiedziały, że sam nie ma do tego prawa. Potrzebna jest uchwała rady parafialnej. Kiepke przeprowadził więc uchwałę, choć sprzeciwili się burmistrz Sylvester i karczmarz Jahnke. Schacht miał się ożenić z gospodynią albo ją zwolnić. Dla świętego spokoju poprosił ją o rękę. Dostał kosza. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5)
 
-Zwolnić jej nie chciał, bo potrzebował opieki. Poskarżył się najwyższej władzy kościelnej. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3) Gazeta pisała, że w mieście wrzało, najbardziej wśród wdowców i kawalerów. Siedemdziesięciodwuletni Kapitzke, emerytowany poborca podatków, zapytał ministra, jak ma się teraz zachować. Minister przekazał list władzom kościelnym. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) Jesienią 1876 roku pisały o tym gazety od Królewca po Saksonię. Te, które czytaliśmy, stały po stronie Schachta. Jak się sprawa skończyła, nie wiemy.
+Zwolnić jej nie chciał, bo potrzebował opieki. Poskarżył się najwyższej władzy kościelnej. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3) Gazeta pisała, że w mieście wrzało, najbardziej wśród wdowców i kawalerów. Siedemdziesięciodwuletni Kapitzke, emerytowany poborca podatków, zapytał ministra, jak ma się teraz zachować. Minister przekazał list władzom kościelnym. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) Jesienią 1876 roku pisały o tym gazety od Królewca po Saksonię. Te, które czytaliśmy, stały po stronie Schachta. Na początku listopada gazeta z Gdańska podała zakończenie. Synod okręgowy w Chojnicach, czyli zebranie pastorów i świeckich z okolicznych parafii, dużą większością głosów uchylił karę. [292](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660611/page/n2)
 
 ### Dworzec w polu
 
@@ -505,6 +505,14 @@ Zarząd prowincji sprawdził drogę i poradził sejmikowi odmówić. Szosa prow
 ### Kto miał sklep
 
 Około 1885 roku międzynarodowa książka adresowa wymieniła firmy z Białego Boru. Aptekarz Scheffler był zarazem karczmarzem. Hermann Kohls handlował szkłem, porcelaną, skórami i wysyłał miód. Albert Lefevre sprzedawał zboże i drewno. Friedländer i wdowa Blumenthal mieli sklepy z materiałami. Byli powroźnik, garbarz, sześciu bednarzy i browar. [84](https://www.digitale-sammlungen.de/de/view/bsb11654085?page=184) Sukiennika nie ma na liście ani jednego.
+
+### Nowy właściciel, stara nazwa
+
+Sąd prowadził [rejestr handlowy](https://adamzorib.github.io/czarne/slownik.html#rejestr104). Zmiany drukowała urzędowa gazeta z Berlina. W październiku 1887 roku podała, że firma Carla Haupta przeszła w spadku na wdowę i troje dzieci. [302](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KMNQ3KB2QMN5WYJPFTWGT46EBVTIC46V?issuepage=17) Wdowa miała na imię Charlotte i pochodziła z rodziny Mühlenbachów. [303](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TK2PVSELYSWJJIOCE2CH3KEKBVP46TUW?issuepage=12) Firma nazywała się teraz „C. F. Haupt Erben”, czyli „spadkobiercy C. F. Haupta”. Umowy mógł podpisywać tylko Franz Haupt. [303](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TK2PVSELYSWJJIOCE2CH3KEKBVP46TUW?issuepage=12) W grudniu 1895 roku sąd zapisał, że spółkę rozwiązano. Handel prowadził dalej Otto Mühlenbach, już pod własnym nazwiskiem. [304](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TRJSORHN4MQ6BUZTPGMZQDAWL66DHZQT?issuepage=23) Był najpewniej krewnym wdowy, ale rejestr tego nie mówi. Jego firmę wykreślono w październiku 1910 roku. [305](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MPADIAWH5JHBDDF7563LQW7M4ZOEQR5?issuepage=34)
+
+W lipcu 1895 roku wpisano, że Gustav Rothenberg przekazał umową firmę Adolfowi Rothenbergowi. [306](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74266N3HA3QZCSKVREHZKAZRZDT7KEH?issuepage=14) Nazwa „Gustav Rothenberg” została. Trzydzieści cztery lata później, w listopadzie 1929 roku, sąd wpisał pod nią następnego właściciela, kupca Kurta Rothenberga. [307](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UBKKH4LXMCDJVRXZDXPPMNZJCQ6GG7CP?issuepage=15) Jak ci trzej byli spokrewnieni, nie wiemy.
+
+Firma „H. Kohls” należała do kupca Hermanna Kohlsa, najpewniej tego z książki adresowej. Pod koniec 1895 roku przejęła ją umową Rosalie Kohls z domu Kaminer. [308](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DD2IS23FCMQFG3V4MVLWJBDHT23J5IE3?issuepage=17) W lipcu 1903 roku jako właścicielkę wpisano pannę Dorę Kaminer. [309](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NEMLMLTNGW3JBVRK5M3GKM4VM7BH5D4X?issuepage=15) Ernestine i Hedwig, obie z domu Kohls i obie urodzone w Białym Borze, naziści wywieźli w 1942 roku do getta i do obozu. [97](https://www.stolpersteine-berlin.de/de/otto-braun-str/87/adolf-jacks) [58](https://www.bundesarchiv.de/gedenkbuch/en924757) Czy należały do tej samej rodziny, nie wiemy.
 
 ### Sześćdziesiąt siedem dzieci na nauczyciela
 
@@ -564,6 +572,18 @@ Pod koniec marca 1897 roku po mocnych deszczach wezbrały jeziora pod Białym B
 
 Ta sama gazeta pisała, że parafia ewangelicka kupi do kościoła organy za 4200 marek. Najpierw chciała wyremontować kościół. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4)
 
+### Spirytus z kartofli
+
+30 marca 1897 roku uchwalono statut wspólnej gorzelni w Neufeld. Pod koniec kwietnia sąd w Białym Borze wpisał ją do rejestru spółdzielni. Członkowie mieli razem robić spirytus ze swoich kartofli i zboża, a resztkami po pędzeniu karmić zwierzęta. W zarządzie byli trzej właściciele majątków: Carl Mecke z Neufeld, Andreas Bethge z Marienhütte i Carl Schultz z Briesnitz, czyli Brzeźnicy. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZPZE7ZT2T2WUZSWZYAXPMEHADACHYUV?issuepage=28) Neufeld leżało koło Brzeźnicy. Założono je pięćset lat wcześniej, w 1397 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Udział kosztował 40 marek. Za długi gorzelni członek odpowiadał do 1600 marek od każdego udziału. [311](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOT6NGHSULORL3AYMLLOAD375DS5KIDI?issuepage=29) W październiku 1906 roku wpisano do zarządu barona von Massenbacha z Hohenstein. [312](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDX2YUTVFAHGZP7TUWZTLHAQFUGEHHIL?issuepage=31) W sierpniu 1911 roku gazeta podała, że Mecke sprzedał Neufeld rolnikowi Weisemu z [Prusinowa](https://adamzorib.github.io/prusinowo/#weise). Majątek miał 312 hektarów i kosztował 285 000 marek. [314](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Dwa lata później udział w gorzelni podniesiono do 80 marek, a do zarządu wszedł Hans Weise z Neufeld. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21)
+
+W październiku 1915 roku gorzelnia dała ogłoszenie do berlińskiej gazety. Jej kierownika powołano do wojska. Od 25 października potrzebny był zastępca, solidny, doświadczony i nieżonaty. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYJ2BBIMG4YDXMVQDB3T3A3LQ62WAYRH?issuepage=4) Czy ktoś się zgłosił, nie wiemy.
+
+![Zastępca na czas wojny](assets/u_gorzelnianeufeld1915.webp)
+
+Kierownika gorzelni w Neufeld powołano do wojska. Spółdzielnia szuka kogoś na jego miejsce od 25 października 1915 roku. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYJ2BBIMG4YDXMVQDB3T3A3LQ62WAYRH?issuepage=4)
+
 ### Szczury i zapałki
 
 Kupiec Hann z Białego Boru trzymał na strychu dużo zapałek. 5 sierpnia 1897 roku ktoś tam wszedł i zobaczył, że część się spaliła. Okazało się, że paczkę nadgryzły szczury. Tylko przypadkiem nie doszło do większego pożaru. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_184_264669/page/n4)
@@ -602,11 +622,15 @@ Gazeta spodziewała się, że ludzie, zwłaszcza na wsi, będą się na początk
 
 Jesienią 1898 roku w Białym Borze od dawna mówiono, że listy przychodzą naruszone. Ktoś doniósł o tym dyrekcji poczty w Bydgoszczy. Przyjechał inspektor i przesłuchał pracowników poczty i mieszkańców. Zebrał tyle dowodów przeciw kierownikowi poczty Wegnerowi, że ten sam zrezygnował. Zwolniono też listonosza Kanthacka młodszego, za różne przewinienia w służbie. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) Co dokładnie zrobili, gazeta nie napisała.
 
+### Choinki, które się obracały
+
+Około 1898 roku pastor Hevelke z Gdańska wypytał duchownych Prus Zachodnich o zwyczaje w ich kościołach. Z Białego Boru zanotował taki: w Boże Narodzenie rano chłopcy w koronach wnosili na nabożeństwo sztuczne choinki, które się obracały. Czytania były po łacinie. Tej broszury nie widzieliśmy, znamy ją z omówienia. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
+
 ### Zostały same mury
 
 W nocy na 18 lipca 1899 roku zapalił się dom wdowy Großkreuz. Mieszkały w nim trzy rodziny. Zostały tylko mury. Straż złożona z mieszkańców nie pozwoliła, żeby ogień poszedł dalej. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_169_259414/page/n4)
 
-W tym samym roku ruszyła w mieście kasa, w której można było odkładać pieniądze i brać pożyczki. Przez pierwsze trzy kwartały ludzie wpłacili ponad czterdzieści tysięcy marek. Pożyczek przyznano na trzydzieści jeden tysięcy. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_257_259501/page/n4)
+W tym samym roku ruszyła w mieście kasa, w której można było odkładać pieniądze i brać pożyczki. Przez pierwsze trzy kwartały ludzie wpłacili ponad czterdzieści tysięcy marek. Pożyczek przyznano na trzydzieści jeden tysięcy. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_257_259501/page/n4) W lutym 1935 roku członkowie białoborskiej kasy, najpewniej tej samej, połączyli ją ze spółdzielnią, która kupowała i sprzedawała towary dla rolników. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AZOP6G6UAV6JFE4OODFMQB5QUWWLBPSV?issuepage=17) Kasa nazywała się odtąd „Bäuerliche Geld- und Warengenossenschaft”, czyli chłopska spółdzielnia pieniężna i towarowa. [333](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPIJZVYJKPJMGR42MZU2CZIHLKDKN56R?issuepage=19)
 
 ### Sto książek dla rzemieślników
 
@@ -628,11 +652,15 @@ W marcu 1901 roku przez dwadzieścia pięć minut padały na miasto krople kol
 
 ### Trzysta kluczy
 
-Wiosną 1902 roku ktoś włamał się na pocztę w Białym Borze. Zniknęło podobno trzy tysiące marek. Jako podejrzanych aresztowano grupę wędrownych Romów. [211](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528850/page/n1)
+Wiosną 1902 roku ktoś włamał się na pocztę w Białym Borze. Zniknęło podobno trzy tysiące marek. Jako podejrzanych aresztowano grupę wędrownych Romów. [211](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528850/page/n1) 16 kwietnia toruńska gazeta „Die Presse” napisała, że podejrzenie wobec nich się nie potwierdziło. [335](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_088_163912/page/n1) Kiedy ich wypuszczono, nie wiemy.
 
 Wkrótce potem w Bydgoszczy zatrzymano mężczyznę nazwiskiem Akrutat. Cztery tygodnie mieszkał tam w hotelu, dużo wydawał i dużo przegrywał w karty. Dwa dni przed Wielkanocą wyjechał, jak mówił, do Torunia. Wrócił z pieniędzmi. W niedzielę próbował sprzedać gościom restauracji zapas znaczków pocztowych. Wydało im się to dziwne i restaurator Hinz zawiadomił policję. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1)
 
-W jego rzeczach znaleziono „arsenał” nowoczesnych narzędzi i co najmniej trzysta kluczy. Część narzędzi zabrał ślusarzowi z Białego Boru, do którego też się włamał. Na przesłuchaniu powiedział, że na poczcie pomagali mu dwaj Romowie. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) Czy mówił prawdę i czy kogoś z aresztowanych skazano, nie wiemy. Półtora roku wcześniej Akrutat uciekł z zakładu dla chorych psychicznie. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) 25 kwietnia gazeta napisała, że jest nieuleczalnie chory i sprawa zostanie pewnie umorzona. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n1)
+W jego rzeczach znaleziono „arsenał” nowoczesnych narzędzi i co najmniej trzysta kluczy. Część narzędzi zabrał ślusarzowi z Białego Boru, do którego też się włamał. Na przesłuchaniu powiedział, że na poczcie pomagali mu dwaj Romowie. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) Potwierdzenia nie znamy. Podejrzenie wobec aresztowanych Romów upadło. [335](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_088_163912/page/n1) Półtora roku wcześniej Akrutat uciekł z zakładu dla chorych psychicznie. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) 25 kwietnia gazeta napisała, że jest nieuleczalnie chory i sprawa zostanie pewnie umorzona. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n1)
+
+„Die Presse” opisała włamanie dokładniej. Było w nocy z 9 na 10 kwietnia. [338](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PRBINDE5RMIB3JTLLPYBBY4SFX2NAWEJ?issuepage=6) Drzwi otwarto wytrychami. Noc wcześniej ktoś ukradł ślusarzowi Schawranskiemu dwa pęki takich narzędzi. Z poczty zniknęły pieniądze i żelazna skrzynka ze znaczkami. Pustą skrzynkę znaleziono przed południem koło cmentarza. Poczta wyznaczyła sto marek nagrody. [335](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_088_163912/page/n1) 19 kwietnia Akrutata przywieziono w kajdanach do Chojnic. [336](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_095_163920/page/n1) Według gazety to on włamał się też do chojnickiej synagogi. Kawałek drewna znaleziony przy jej drzwiach pasował do jego dłuta. [337](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_096_163921/page/n1)
+
+W sierpniu 1903 roku gazeta z Królewca pisała o włamaniu na pocztę w Olsztynku. Podejrzany nazywał się Stillger, ale używał też nazwiska Akrutat. Po włamaniu miał płacić kelnerom skradzionymi znaczkami. [340](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZP2O4HEYLGXRP3PEDTRMNAT73O4ZXB3?issuepage=1) Mówił, że był wcześniej w zakładzie w Kortowie, dziś części Olsztyna. [339](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EEE2DFNK4URVXCVHJ674VHTJVBYLFR6O?issuepage=5) Z tego zakładu uciekł też Akrutat z Białego Boru. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528858/page/n1) Podawano jednak inne miejsca urodzenia. Czy to był ten sam człowiek, nie wiemy.
 
 ### Trzynaście rodzin
 
@@ -659,6 +687,16 @@ Rybak opowiedział mu, że trzy lata wcześniej brzeżyca rosła jeszcze w sąs
 Römerowi opowiadano, że w lesie „Keil” aptekarze zbierali kiedyś zioła. Na stromym brzegu Cieszęcina kwitła żółta naparstnica. Römer sądził, że nikt jej prędko nie zniszczy. Z alejki nie było jej widać, a od wody trudno było do niej dojść. [200](https://archive.org/details/jahresbericht00veregoog/page/n45)
 
 Był też na górze Burgwall, 239 metrów, na skraju lasu Schönberg. Zobaczył stamtąd gołym okiem wieżę kościoła w [Człuchowie](https://adamzorib.github.io/czluchow/#widok1905). To około 46 kilometrów. [200](https://archive.org/details/jahresbericht00veregoog/page/n45)
+
+### Cegła z piasku i wapna
+
+W czerwcu 1906 roku sąd wpisał do rejestru fabrykę [cegły wapienno-piaskowej](https://adamzorib.github.io/czarne/slownik.html#kalksand104) w Białym Borze. Należała do mistrza budowlanego Ludwiga Bülowa i do Alberta Groenkego. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DBAP3XNAPYZAFBV6YYFLC6Q5MA4BMQY?issuepage=22) 11 maja 1909 roku, kwadrans przed pierwszą, ogłoszono upadłość Bülowa. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6X4QB5CVAK5KB5WQHJFIZWUH5TEOSOSF?issuepage=26) Pod koniec maja sąd zapisał, że spółkę z fabryką cegły rozwiązano. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PKBHPHZGU6NYSIYZG4H5ZMNYA373JTGU?issuepage=18) W czerwcu gazeta z Berlina napisała, że przestała płacić białoborska firma tartaczna. Weszła w budowy, które były dla niej za duże, i była winna ponad dwieście tysięcy marek. [318](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUJX22HVIUUTG4CASUEE7Z5AYNYHMYJD?issuepage=9) [71](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171) Nazwisko wydrukowano jako „Bütow i Grönke”. To najpewniej pomyłka zamiast Bülow i Groenke. Tartak miał Grönke, ojciec lekarza Karla. [198](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n62)
+
+![Fabryka cegły z piasku i wapna](assets/u_ceglabb1906.webp)
+
+Wpis do rejestru firm z 16 czerwca 1906 roku. Właściciele to Ludwig Bülow i Albert Groenke. Baldenburg to Biały Bór. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DBAP3XNAPYZAFBV6YYFLC6Q5MA4BMQY?issuepage=22)
+
+W styczniu 1910 roku fabrykę cegły wykreślono z rejestru. [319](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S2R3KGI4VCAFV334EUODC2FYPH4OWRF?issuepage=21) Sprawa upadłości skończyła się w lutym 1911 roku. [321](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD5RPJBWLICYFW3X3IXET5OPZPWISMVJ?issuepage=35) Osiem lat później wpisano firmę mistrza budowlanego Ottona Bülowa. [322](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMWVBZ6FCNSFKEYRJMSDIOLTZTWVLH2U?issuepage=17) Czy był synem Ludwiga, nie wiemy. W 1941 roku odziedziczyli ją handlarze drewna Fritz i Hans Bülowowie. [323](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OFQ2CCS2RIYXCSLGHZ7ZRE56WKHNW2SK?issuepage=21) Możliwe, że to zakład Bülowa, który w 1939 roku kupił samochód na wycieczki pracowników.
 
 ### Co robili w 1907 roku
 
@@ -696,7 +734,7 @@ Imion radnych gazeta nie podała. Podobne nazwisko, Lefèvre, nosił kupiec, kt�
 
 ### Listy z pogróżkami
 
-Jesienią 1911 roku duchowny Schlewe z Białego Boru wciąż dostawał listy z pogróżkami. Gazeta napisała, że były wyjątkowo podłe. Kto je pisał, na razie nie udało się ustalić. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) Gazeta nie podała też, czego chciał ich autor.
+Ernst Schlewe był od 1904 roku ewangelickim pastorem w Białym Borze. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) Jesienią 1911 roku wciąż dostawał listy z pogróżkami. Gazeta napisała, że były wyjątkowo podłe. Kto je pisał, na razie nie udało się ustalić. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) Gazeta nie podała też, czego chciał ich autor.
 
 ![„Drohbrief”](assets/u_schlewe1911.webp)
 
@@ -766,9 +804,25 @@ Po polsku: zatrucie smardzami. Wiadomość z Białego Boru z 23 maja. [241](ht
 
 Gazeta podała dwie przyczyny. Po gotowaniu nie odlano wody, a między dobrymi grzybami były pewnie zepsute. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2) Jest jeszcze jedna możliwość. Smardza łatwo pomylić z trującą piestrzenicą. Są podobne i rosną w tych samych miesiącach. Trucizna z piestrzenicy przechodzi przy gotowaniu do wody. [242](https://journals.ur.edu.pl/ep/article/view/8119) Co naprawdę było w garnku, nie wiemy.
 
+### Krawcy w spółce
+
+W czasie pierwszej wojny światowej białoborscy krawcy założyli spółdzielnię. Statut uchwalono 7 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli krawiec Hermann Reetz i mistrz krawiecki August Raddatz. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Trzy tygodnie później taką samą spółkę założyli krawcy w [Debrznie](https://adamzorib.github.io/debrzno/#krawcy1916). [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Dlaczego akurat wtedy, rejestr nie mówi.
+
+### Dzwon, złoto i mięso
+
+W 1917 roku parafia ewangelicka oddała mały dzwon. Odlano go w Gdańsku w roku wielkiego pożaru, w 1765. Nowy zawisł dopiero w 1924 roku. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
+
+W czasie wojny ludzie oddawali też złoto za pieniądze, a miasto samo sprzedawało mięso. Część tych pieniędzy przechodziła przez ręce policjanta z Białego Boru. W 1917 roku zabrał dla siebie ponad cztery tysiące marek i fałszował dokumenty. 5 marca 1918 roku gazeta podała, że sąd w Chojnicach skazał go na trzy lata ciężkiego więzienia i 600 marek grzywny. [293](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
+
 ## 1918–1945 · Miasto, które stawiało na letników
 
 Po pierwszej wojnie Biały Bór został w Niemczech. Miał ładne jeziora i mało pieniędzy, więc zapraszał letników. W 1932 roku świętował 550 lat. Trzynaście lat później większość miasta spłonęła. [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [76](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
+
+### Nowa prowincja
+
+Do wojny Biały Bór należał do prowincji Prusy Zachodnie. Po wojnie dużą jej część dostała Polska. Z ziem, które zostały w Niemczech, utworzono w 1922 roku małą prowincję przy granicy. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nazywała się Marchia Graniczna Poznań–Prusy Zachodnie. Zlikwidowano ją w 1938 roku, [188](https://bip.bialybor.com.pl/dokumenty/15201) a Biały Bór trafił do prowincji Pomorze. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zmieniła się też droga do sądu. Miejski sąd podlegał dotąd większemu sądowi w Chojnicach, a Chojnice miały przypaść Polsce. 4 września 1919 roku pruski minister sprawiedliwości zarządził, że od wejścia w życie traktatu pokojowego będzie podlegał sądowi w Pile. [294](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LIXRX72E77RDODYJUJLHD5TXIGKJSDNK?issuepage=2)
 
 ### Generał z Białego Boru
 
@@ -782,7 +836,7 @@ Na początku 1926 roku piłkarze towarzystwa gimnastycznego z Białego Boru zo
 
 ### Jedna uczennica
 
-W 1927 roku miejska szkoła miała 308 uczniów. Ewangelików było 290, katolików siedemnaścioro. Była też jedna dziewczynka wyznania żydowskiego. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77) Cztery lata później otwarto nowy budynek szkoły. [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) W 1895 roku mieszkało w mieście 93 Żydów, w 1910 roku już tylko 57. [49](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) [51](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
+W 1927 roku miejska szkoła miała 308 uczniów. Ewangelików było 290, katolików siedemnaścioro. Była też jedna dziewczynka wyznania żydowskiego. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77) Cztery lata później otwarto nowy budynek szkoły. [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) W 1895 roku mieszkało w mieście 93 Żydów, w 1910 roku już tylko 57, a w 1925 roku czterdzieścioro. [49](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) [51](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
 
 ### Zbiegły krokodyl
 
@@ -834,6 +888,14 @@ Schmitz był z Piły, ale miasto chwalił. Pisał, że mieszczanie „po męsku
 
 Herb miasta w kalendarzu wydanym na jubileusz 550 lat. [76](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
 
+### Dom towarowy Michaelis
+
+Od 1 stycznia 1931 roku Georg i Meta Michaelisowie prowadzili razem „Kaufhaus Michaelis”, czyli dom towarowy. [326](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QRCPGBQQBLJ4HGJQKBP5PKI7GL5APLD7?issuepage=13) W listopadzie 1933 roku sąd wpisał, że spółka jest rozwiązana. Sklep razem z długami przejęła sama Meta. [327](https://www.deutsche-digitale-bibliothek.de/newspaper/item/474CYIXTMK4DLYIHYY3REVMGP3DAUD3Z?issuepage=29) W styczniu 1939 roku firmę wykreślono. [328](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AU5OFIVOP6BNIU6XWBXWZWJ7HZDTHIOV?issuepage=13)
+
+W listopadzie 1933 roku zniknęła z rejestru także firma kupca Caspara Kranzdorfa. [330](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCX2DRZY5ULVA5EZCUIW75UF5BTR5OYL?issuepage=13) Była w nim od 1910 roku. [329](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6XLDSJ4WPUSDYGVFII4MNNRBCDPYYIII?issuepage=18) Osiem miesięcy później gazeta wydrukowała wezwanie do sądu. Hurtownia żelaza z Piły pozwała Kranzdorfa o 114 marek i 65 fenigów. Mieszkał dawniej w Białym Borze, ostatnio w Berlinie, a teraz jego adres był nieznany. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHKAXY4RLCJHBKP7QB4PKVCVPNINGJKH?issuepage=8)
+
+Od 1933 roku w całych Niemczech odbierano Żydom firmy albo zmuszano ich do sprzedaży. [334](https://www.dhm.de/lemo/kapitel/ns-regime/wirtschaft/arisierung) Czy spotkało to Michaelisów i Kranzdorfa, nie wiemy. Rejestr nie podaje, dlaczego ich firmy wykreślono i czy byli Żydami. O Żydach z Białego Boru piszemy w osobnym rozdziale.
+
 ### Armata pod szopą
 
 W 1934 roku przy głównej drodze, najpewniej pod miastem, zbudowano betonowy schron na przeciwpancerne działko. Żeby nikt go nie zauważył, przykryto go szopą. W drugiej izbie stało sześć prycz dla żołnierzy. [184](https://bialybor.com.pl/pliki/bialybor/pliki/Ulotka%20FORTYFIKACJE_poprawne.pdf) Schron należał do Wału Pomorskiego, długiej linii umocnień wzdłuż ówczesnej granicy. Na dzisiejszej mapie wokół Białego Boru zaznaczono kilkanaście schronów. [174](https://www.openstreetmap.org/#map=15/53.8986/16.8378)
@@ -848,9 +910,17 @@ W styczniu 1939 roku gazeta podała, że Bülow, szef zakładu w Białym Borz
 
 ### Żydzi z Białego Boru
 
-Co stało się z synagogą w listopadzie 1938 roku? Nie znaleźliśmy żadnego źródła z tamtych dni. Nie wiemy też, kiedy wyjechali ostatni Żydzi. Cmentarz był przy ulicy Bobolickiej. Dziś rosną tam drzewa i stoi pomnik. [81](https://www.esjf-cemeteries.org/survey/bialy-bor-jewish-cemetery/) Ankieta z 1991 roku podaje, że niszczono go jeszcze przed drugą wojną. Zostało najwyżej dwadzieścia nagrobków, żaden nie stał na swoim miejscu. [82](https://cdp.jewishgen.org/kuqw)
+W maju 1935 roku w synagodze w Bobolicach zebrali się ludzie, którzy chcieli żydowskiego państwa w Palestynie. Byli tam goście z Białego Boru. [298](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U3OLFTJJ2RL4KOPITES3RJUUGWIRSYC?issuepage=8) W 1937 roku żydowski związek pomocy wciąż wymieniał tutejszą gminę. [299](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) Synagoga stała w starej części miasta, przy ulicy Nadrzecznej, i miała drewniany szkielet. Opracowanie gminy z 2025 roku podaje, że zniszczono ją „najprawdopodobniej” po nocy z 9 na 10 listopada 1938 roku. [188](https://bip.bialybor.com.pl/dokumenty/15201) Naziści niszczyli wtedy synagogi w całych Niemczech. Źródła z tamtych dni nie znaleźliśmy. Nie wiemy, kto to zrobił w Białym Borze ani kiedy wyjechali ostatni Żydzi.
+
+Cmentarz był przy ulicy Bobolickiej. Według tego samego opracowania zdewastowano go w latach 1938–1939. [188](https://bip.bialybor.com.pl/dokumenty/15201) Ankieta z 1991 roku też podaje, że niszczono go jeszcze przed drugą wojną. Zostało najwyżej dwadzieścia nagrobków, żaden nie stał na swoim miejscu. [82](https://cdp.jewishgen.org/kuqw) Dziś rosną tam drzewa i stoi pomnik. [81](https://www.esjf-cemeteries.org/survey/bialy-bor-jewish-cemetery/)
 
 Znamy za to losy kilku osób, które się w Białym Borze urodziły i wyjechały wcześniej.
+
+### Sześć osób na liście
+
+W sierpniu 1915 roku Erna Josel z Grudziądza i Siegmund Lewinsky z Białego Boru ogłosili w berlińskiej gazecie zaręczyny. [295](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6TDNR6SUXNZICG2EVDYSFYACR5X6DKK?issuepage=7) Zawiadomienie o ślubie ma datę 8 lutego 1920 roku. [296](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MD7ZGOT4SIAVXSTMVBEHLNXM4D7LRPVO?issuepage=7) W latach 1921–1925 w Białym Borze urodziło się im czworo dzieci, w tym bliźniaczki. [297](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ2N7O7EGQG72GTHR4VMDKAOGSFYQA2G?issuepage=1)
+
+23 września 1938 roku urzędowa gazeta wydrukowała listę ludzi, którym naziści odebrali niemieckie obywatelstwo. Jest na niej cała rodzina, także najmłodszy, trzynastoletni syn. [297](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ2N7O7EGQG72GTHR4VMDKAOGSFYQA2G?issuepage=1) Takie [listy](https://adamzorib.github.io/czluchow/#obywatelstwo) obejmowały ludzi, którzy byli już za granicą. Kiedy Lewinscy wyjechali i dokąd, nie wiemy. To samo nazwisko nosił szklarz, który zginął w 1913 roku. Czy był krewnym Siegmunda, nie wiemy.
 
 ### Ernestine z domu Kohls
 
@@ -868,6 +938,12 @@ Paula Jacob z domu Wolff urodziła się w Białym Borze 24 grudnia 1872 roku.
 
 Rosa Mossler z domu Salinger urodziła się tu w 1881 roku. 6 marca 1943 roku wywieziono ją z Berlina do Auschwitz i tam zamordowano. [283](https://www.stolpersteine-berlin.de/de/christburger-str/40/rosa-mossler)
 
+### Dzieci z Bochum
+
+8 lipca 1943 roku do Białego Boru przyjechały dzieci i matki z Bochum, przemysłowego miasta na zachodzie Niemiec. Miały tu być bezpieczne od nalotów. Rok później urządziły święto w lesie nad Łobezem. Śpiewały piosenki z domu, tańczyły i bawiły się. Gazeta z Bochum pisała, że nocy nie przerwał tu jeszcze żaden alarm. [300](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2Y7CAQENEIY433L2GP62QIOAV3ED2AS?issuepage=3)
+
+Prasą kierowali wtedy naziści, a na święto przyszli ludzie z ich partii. Artykuł chwali zdrowe, opalone dzieci i dziękuje władzy. [300](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2Y7CAQENEIY433L2GP62QIOAV3ED2AS?issuepage=3) Jak naprawdę żyło się tu tym rodzinom, z niego się nie dowiemy.
+
 ### Jeńcy i autostrada
 
 W 1940 roku wycięto w lesie koło folusza pas pod autostradę ze Szczecina do Gdańska. Nigdy jej nie zbudowano. [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) We wrześniu 1944 roku w Białym Borze i okolicy pracowało 125 francuskich jeńców. [177](https://adamzorib.github.io/czarne/jency.html)
@@ -879,6 +955,8 @@ Niemcy urządzili w mieście punkt oporu, z bunkrami, barykadami i rowem prze
 ### Pociąg z paliwem
 
 17 lutego 1945 roku nadleciały polskie samoloty. Były to Jaki pułku myśliwskiego „Warszawa”, który stał w Bydgoszczy. Między Białym Borem a Barnowcem wysadziły pociąg z cysternami. Ostrzelały też pociągi na stacji Biały Bór. Osłaniały również polskie szturmowce, które leciały na „stację i miasto Biały Dwór”. To najpewniej pomyłka w nazwie i chodzi o Biały Bór. [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008) Do upadku miasta zostało dziewięć dni.
+
+Trzy dni po nalocie, 20 lutego, do miasta dojechała wozem uciekinierka, która prowadziła dziennik. Przez półtorej godziny szukała noclegu i nic nie znalazła. Za miastem droga szła tak stromo w górę, że wóz pomagali pchać obcy mężczyźni. Dopiero około dziewięciu kilometrów dalej przyjęto ją w leśniczówce. Spała na podłodze. [301](https://archive.org/details/courage_202505) Jej drogę opisuje strona [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
 ### Dwa czołgi
 
@@ -1104,7 +1182,7 @@ W 2019 roku biskup Edward Dajczak poświęcił ziemię między Białym Borem a
 
 ### Ilu nas jest
 
-Na koniec 2025 roku miasto miało 2053 mieszkańców. W 1998 roku podawano 2454, a rok później 2156, bo najpewniej zmieniono sposób liczenia. [155](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) Najwięcej, 2611, zapisano w 1925 roku. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Na koniec 2025 roku miasto miało 2053 mieszkańców. W 1998 roku podawano 2454, a rok później 2156, bo najpewniej zmieniono sposób liczenia. [155](https://bdl.stat.gov.pl/api/v1/data/by-unit/023216415034?var-id=72305&format=json&page-size=100) Najwięcej, 2603, zapisano w 1925 roku. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
 
 ### Ulice pamiętają
 
@@ -1198,13 +1276,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1867** — Trwa sprawa o prawo łowienia w trzech jeziorach. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
-**1871** — Nowy kościół na rynku. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+**1871** — Kościół na rynku po wielkiej przebudowie. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) [188](https://bip.bialybor.com.pl/dokumenty/15201)
 
 **X 1876** — Gazety piszą o starym Schachcie, któremu odmówiono komunii. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3)
+
+**XI 1876** — Synod w Chojnicach uchyla karę nałożoną na Schachta. [292](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660611/page/n2)
 
 **1 X 1878** — Pierwsze pociągi. [88](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
 **VIII 1881** — Napad na Żydów. Czterdzieści dwie wybite szyby synagogi. [37](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
+
+**X 1887** — Firma kupca Haupta przechodzi na wdowę i dzieci. [302](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KMNQ3KB2QMN5WYJPFTWGT46EBVTIC46V?issuepage=17)
 
 **II 1891** — Wykaz jezior. Raków już nie ma. [190](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
@@ -1217,6 +1299,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 X 1896** — Otwarcie hali gimnastycznej. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_243_257806/page/n4)
 
 **III 1897** — Jeziora wylewają. Wali się ściana stajni. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_078_264439/page/n4)
+
+**30 III 1897** — Statut wspólnej gorzelni w Neufeld. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZPZE7ZT2T2WUZSWZYAXPMEHADACHYUV?issuepage=28)
 
 **V 1897** — Radni postanawiają pozwać urząd o siódmą klasę. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4)
 
@@ -1234,6 +1318,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **jesień 1898** — Kierownik poczty rezygnuje po kontroli. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8)
 
+**około 1898** — Pastor z Gdańska opisuje choinki, które się obracały. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
+
 **18 VII 1899** — W nocy płonie dom wdowy Großkreuz. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_169_259414/page/n4)
 
 **VIII 1899** — Rzemieślnicy dostają sto książek. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4)
@@ -1250,9 +1336,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1906** — Płonie hotel Oesterreicha. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592164/page/n1)
 
+**16 VI 1906** — Sąd wpisuje do rejestru fabrykę cegły z piasku i wapna. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DBAP3XNAPYZAFBV6YYFLC6Q5MA4BMQY?issuepage=22)
+
 **3 XII 1906** — W nocy płonie osiem stodół i budynków dla zwierząt. [205](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
 
 **VI 1907** — Rektor szkoły skazany za pieniądze ze szkolnej kasy oszczędności. [206](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
+
+**11 V 1909** — Upadłość mistrza budowlanego Bülowa. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6X4QB5CVAK5KB5WQHJFIZWUH5TEOSOSF?issuepage=26)
 
 **IV 1910** — Rada jednogłośnie wybiera burmistrza Pagela. [247](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1)
 
@@ -1260,7 +1350,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1910** — Rada unieważnia wybór radnego Westphala. [252](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5)
 
-**XI 1911** — Listy z pogróżkami do duchownego Schlewego. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1)
+**XI 1911** — Listy z pogróżkami do pastora Schlewego. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1)
 
 **XII 1911** — Elektrotechnik znajduje 700 marek w ścianie apteki. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1)
 
@@ -1275,6 +1365,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1913** — Majątek Klein Wittfelde zmienia właściciela. [240](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
 
 **V 1915** — Rodzina rektora Brauna zatruwa się grzybami. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
+
+**7 VII 1916** — Krawcy zakładają spółdzielnię. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17)
+
+**III 1918** — Policjant skazany za kradzież miejskich pieniędzy. [293](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
+
+**1922** — Miasto w nowej prowincji, Marchii Granicznej. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 **2 IV 1922** — Magistrat ogłasza w Berlinie, że daje ziemię pod wille. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIIAPI7SRVWKF2WBQRMV7OBJADAQP4K?issuepage=14)
 
@@ -1292,9 +1388,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1932** — Pięćset pięćdziesiąt lat miasta. [76](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
 
+**XI 1933** — Dom towarowy przejmuje sama Meta Michaelis. [327](https://www.deutsche-digitale-bibliothek.de/newspaper/item/474CYIXTMK4DLYIHYY3REVMGP3DAUD3Z?issuepage=29)
+
+**23 IX 1938** — Naziści odbierają obywatelstwo rodzinie Lewinsky. [297](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ2N7O7EGQG72GTHR4VMDKAOGSFYQA2G?issuepage=1)
+
+**XI 1938** — Najpewniej wtedy naziści niszczą synagogę. [188](https://bip.bialybor.com.pl/dokumenty/15201)
+
 **13 II 1940** — Ze Szczecina pod Lublin wywieziono Paulę Jacob, urodzoną w Białym Borze. [282](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
+**8 VII 1943** — Przyjeżdżają dzieci i matki z Bochum. [300](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2Y7CAQENEIY433L2GP62QIOAV3ED2AS?issuepage=3)
+
 **17 II 1945** — Polskie samoloty wysadzają pociąg z paliwem. [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008)
+
+**20 II 1945** — Uciekinierka nie znajduje w mieście noclegu. [301](https://archive.org/details/courage_202505)
 
 **25/26 II 1945** — Nocny szturm. Rano miasto jest zajęte. [55](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
@@ -1348,7 +1454,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 2468 | 2308 ewangelików, 63 katolików, 93 Żydów. [49](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
 | 1905 | 2511 | 2361 ewangelików, 74 katolików, 76 Żydów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67) |
 | 1910 | 2469 | 2334 ewangelików, 70 katolików, 57 Żydów wśród mówiących po niemiecku. [51](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) |
-| 1925 | 2611 | Spis powszechny. Najwyższa liczba, jaką znamy. Druk z 1930 roku podaje 2603. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) |
+| 1925 | 2603 | 2457 ewangelików, 88 katolików, 40 Żydów. Najwyższa liczba, jaką znamy. Późniejsze zestawienie podaje 2611. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1933 | 2396 | Spis powszechny. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2294 | Spis powszechny. [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1950 | 800 | W zaokrągleniu. [158](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
@@ -1444,6 +1550,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Putz** — lekarz
 
+**Albert Kypke** — pastor w latach 1872–1877
+
 **Lefèvre** — kupiec i jego żona
 
 **Wilhelm Winde** — krawiec, skazany za rozruchy
@@ -1458,9 +1566,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Pagel** — burmistrz wybrany w kwietniu 1910 roku
 
+**Ernst Schlewe** — pastor w latach 1904–1915
+
 **Georg Maercker** — generał, urodzony w mieście
 
 **Hans Jakob Schmitz** — historyk miasta
+
+**Siegmund i Erna Lewinsky** — rodzice czworga dzieci, stracili obywatelstwo
 
 **Ernestine Jacks** — z domu Kohls, ofiara Zagłady
 
@@ -1552,7 +1664,7 @@ Zaczynamy na rynku, kończymy tam, gdzie mógł stać krzyżacki dom.
 
 ### Rynek (Markt)
 
-Stał tu kościół ewangelicki z 1871 roku. Spłonął w 1945 roku. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+Stał tu kościół ewangelicki, przebudowany w 1871 roku. Spłonął w 1945 roku. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
 ### Kąpielisko (Badeanstalt)
 
@@ -1564,7 +1676,7 @@ Dawny wiatrak na wzgórzu, od końca lat dwudziestych nocleg dla młodzieży. [5
 
 ### Tartak (Sägewerk)
 
-Na mapie ma skrót „S.W.”. [173](http://igrek.amzp.pl/TK25_2167) W 1909 roku zbankrutowała tutejsza firma tartaczna Bütow i Grönke. Była winna ponad dwieście tysięcy marek. Czy to ten tartak, nie wiemy. [71](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171)
+Na mapie ma skrót „S.W.”. [173](http://igrek.amzp.pl/TK25_2167) W 1909 roku zbankrutowała tutejsza firma tartaczna Bütow i Grönke. „Bütow” to najpewniej pomyłka gazety. W rejestrze firm byli wtedy Ludwig Bülow i Albert Groenke. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DBAP3XNAPYZAFBV6YYFLC6Q5MA4BMQY?issuepage=22) Była winna ponad dwieście tysięcy marek. Czy to ten tartak, nie wiemy. [71](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171)
 
 ### Zatoka (Flake)
 
@@ -1582,7 +1694,7 @@ Am 19. April 1765 brannte die Stadt ab. [72](https://archive.org/details/dlibra.
 
 Am 6. Oktober 1842 wurde die neue Synagoge geweiht. [60](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686) 1881 und 1900 wurde sie angegriffen. [37](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) [39](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) 1878 kam die Eisenbahn. [88](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) In der Nacht zum 26. Februar 1945 nahm die Rote Armee die Stadt ein. Danach brannte sie zum größten Teil nieder. [55](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [59](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
-Einwohner: 634 im Jahr 1777, 2469 im Jahr 1910, 2611 im Jahr 1925. [35](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) [51](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) [52](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Seit Dezember 1946 heißt die Stadt amtlich Biały Bór. [128](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf) 1947 kamen viele Ukrainer, die aus Südostpolen vertrieben worden waren. [105](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+Einwohner: 634 im Jahr 1777, 2469 im Jahr 1910, 2603 im Jahr 1925. [35](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=386) [51](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61) [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Seit Dezember 1946 heißt die Stadt amtlich Biały Bór. [128](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf) 1947 kamen viele Ukrainer, die aus Südostpolen vertrieben worden waren. [105](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 Wir suchen das Buch von Hans Jakob Schmitz über die Stadt (Schneidemühl 1932), Fotos und Berichte über den Februar 1945 und über die jüdischen Familien.
 
@@ -2152,7 +2264,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Budynki, cmentarze i układ ulic, z adresami. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 188. [Studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy Biały Bór, 2025](https://bip.bialybor.com.pl/dokumenty/15201) · PL  
-   Rozdział o szlakach turystycznych, w tym szlak schronów. — Sprawdzono ze źródłem · XII 2026
+   Rozdział o szlakach turystycznych, w tym szlak schronów. S. 14: dawne prowincje. S. 72–74: kościoły, synagoga, szkoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
 
 189. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
    Tabela pomników przyrody: obwód, wysokość, podstawa prawna. — Sprawdzono ze źródłem · XII 2026
@@ -2446,7 +2558,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 51–54 (obrazy 77–80), hasło „Białobork”: starostowie od 1454 do 1772 roku, z odsyłaczami do Metryki Koronnej i archiwów. — Odczyt ze skanu · XII 2026
 
 286. [Łukasz Sikorra, Biały Bór, kościół ewangelicki, atlas poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) · PL  
-   Orzeczenie komisarzy z 5 marca 1646 roku i wizytacja z lat 1652–1653, omówione za wydaniem łacińskim: Fontes Towarzystwa Naukowego w Toruniu 11, 1907, s. 102–113. Samego wydania nie widzieliśmy. — Strona internetowa · XII 2026
+   Orzeczenie komisarzy z 5 marca 1646 roku i wizytacja z lat 1652–1653, omówione za wydaniem łacińskim: Fontes Towarzystwa Naukowego w Toruniu 11, 1907, s. 102–113. Także życiorysy pastorów, dzwony, zwyczaje bożonarodzeniowe i spis ludności z 1925 roku, z odsyłaczami do druków. Samych druków nie widzieliśmy. — Strona internetowa · XII 2026
 
 287. [Słownik geograficzny Królestwa Polskiego, t. 1, 1880, hasło „Baldenburg”](https://polona.pl/preview/f72f674a-f252-4d2c-bc95-830d3123d7cb) · PL  
    S. 86 (obraz 94): w 1645 roku, po śmierci proboszcza, „innowiercy” mieli spalić kościół i plebanię. — Odczyt ze skanu · XII 2026
@@ -2462,6 +2574,153 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 291. [E. Kizik, Pomoc finansowa protestanckiego Gdańska dla współwyznawców, „Odrodzenie i Reformacja w Polsce” 63, 2019](https://doi.org/10.12775/OiRwP.2019.05) · PL  
    S. 155–174, za rachunkami w gdańskim archiwum: w 1765 roku tysiąc florenów dla gminy w spalonym Białym Borze. — Opracowanie wtórne · odczyt XII 2026
+
+292. [Danziger Zeitung, nr 10032, 7 XI 1876, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660611/page/n2) · DE  
+   S. 3: synod okręgowy w Chojnicach dużą większością głosów uchyla karę nałożoną na Schachta. — Odczyt ze skanu · XII 2026
+
+293. [Harburger Anzeigen und Nachrichten, 5 III 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5) · DE  
+   S. 5: wiadomość z Chojnic z 4 marca o wyroku na policjanta z Białego Boru. — Odczyt ze skanu · XII 2026
+
+294. [Deutscher Reichsanzeiger, 10 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LIXRX72E77RDODYJUJLHD5TXIGKJSDNK?issuepage=2) · DE  
+   S. 2: rozporządzenie pruskiego ministra sprawiedliwości z 4 września 1919 roku. Okręg sądu w Białym Borze przechodzi spod sądu w Chojnicach pod sąd w Pile. — Tekst rozpoznany maszynowo, fragment sprawdzony na skanie · XII 2026
+
+295. [Berliner Tageblatt, 12 VIII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6TDNR6SUXNZICG2EVDYSFYACR5X6DKK?issuepage=7) · DE  
+   S. 7: zaręczyny Erny Josel i Siegmunda Lewinsky’ego, Grudziądz i Biały Bór. — Odczyt ze skanu · XII 2026
+
+296. [Berliner Tageblatt, 12 II 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MD7ZGOT4SIAVXSTMVBEHLNXM4D7LRPVO?issuepage=7) · DE  
+   S. 7: zawiadomienie o ślubie Siegmunda i Erny Lewinskych, Biały Bór, 8 lutego 1920 roku. — Odczyt ze skanu · XII 2026
+
+297. [Deutscher Reichsanzeiger, 23 IX 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZ2N7O7EGQG72GTHR4VMDKAOGSFYQA2G?issuepage=1) · DE  
+   S. 1: lista osób, którym odebrano niemieckie obywatelstwo. Siegmund Lewinsky ma na niej numer 31, dalej są jego żona i czworo dzieci, z datami i miejscami urodzenia. — Odczyt ze skanu · XII 2026
+
+298. [Der Staatszionist, 2 VI 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U3OLFTJJ2RL4KOPITES3RJUUGWIRSYC?issuepage=8) · DE  
+   S. 8: zebranie w synagodze w Bobolicach 12 maja 1935 roku. Wśród gości byli ludzie z Białego Boru. — Odczyt ze skanu · XII 2026
+
+299. [Informationsblätter, pismo niemieckich organizacji żydowskich, VIII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+   S. 22: podział żydowskiego związku pomocy z siedzibą w Pile. Baldenburg jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
+
+300. [Bochumer Anzeiger, 13 VII 1944](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2Y7CAQENEIY433L2GP62QIOAV3ED2AS?issuepage=3) · DE  
+   S. 3, „Ein Jahr in Baldenburg”: święto dzieci i matek wywiezionych z Bochum. — Odczyt ze skanu · XII 2026
+
+301. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
+   S. 38–39 (plik courage_sh03): dziennik uciekinierki podpisanej Anita M., wpis z 20 lutego 1945 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+302. [Deutscher Reichsanzeiger, 27 X 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KMNQ3KB2QMN5WYJPFTWGT46EBVTIC46V?issuepage=17) · DE  
+   S. 17, rejestr firm sądu w Człuchowie, wpis z 15 X 1887: firma Carla Haupta przeszła na wdowę i troje dzieci. — Odczyt ze skanu · XII 2026
+
+303. [Deutscher Reichsanzeiger, 28 X 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TK2PVSELYSWJJIOCE2CH3KEKBVP46TUW?issuepage=12) · DE  
+   S. 12, rejestr spółek: wspólnicy „C. F. Haupt Erben” to wdowa Charlotte z domu Mühlenbach, Ottilie, Helene i kupiec Franz. Podpisywać może tylko Franz. — Odczyt ze skanu · XII 2026
+
+304. [Deutscher Reichsanzeiger, 17 XII 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TRJSORHN4MQ6BUZTPGMZQDAWL66DHZQT?issuepage=23) · DE  
+   S. 23, sąd w Białym Borze, 10 XII 1895: spółka spadkobierców Haupta rozwiązana, dalej handluje Otto Mühlenbach. — Odczyt ze skanu · XII 2026
+
+305. [Deutscher Reichsanzeiger, 17 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MPADIAWH5JHBDDF7563LQW7M4ZOEQR5?issuepage=34) · DE  
+   S. 34, sąd w Białym Borze, 10 X 1910: firma Otto Mühlenbach wykreślona. — Odczyt ze skanu · XII 2026
+
+306. [Deutscher Reichsanzeiger, 29 VII 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74266N3HA3QZCSKVREHZKAZRZDT7KEH?issuepage=14) · DE  
+   S. 14, sąd w Białym Borze, 18 VII 1895: firma Gustava Rothenberga przeszła umową na Adolfa. — Odczyt ze skanu · XII 2026
+
+307. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 2 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UBKKH4LXMCDJVRXZDXPPMNZJCQ6GG7CP?issuepage=15) · DE  
+   S. 15, sąd w Białym Borze, 26 XI 1929: firma „Gustav Rothenberg” przeszła na Kurta Rothenberga. — Odczyt ze skanu · XII 2026
+
+308. [Deutscher Reichsanzeiger, 20 I 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DD2IS23FCMQFG3V4MVLWJBDHT23J5IE3?issuepage=17) · DE  
+   S. 17, sąd w Białym Borze, 31 XII 1895: firma „H. Kohls” przeszła z Hermanna na Rosalie Kohls z domu Kaminer. — Odczyt ze skanu · XII 2026
+
+309. [Deutscher Reichsanzeiger, 1 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NEMLMLTNGW3JBVRK5M3GKM4VM7BH5D4X?issuepage=15) · DE  
+   S. 15, sąd w Białym Borze, 27 VII 1903: właścicielką firmy „H. Kohls” jest panna Dora Kaminer. — Odczyt ze skanu · XII 2026
+
+310. [Deutscher Reichsanzeiger, 1 V 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZPZE7ZT2T2WUZSWZYAXPMEHADACHYUV?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni sądu w Białym Borze, 27 IV 1897: „Brennereigenossenschaft Neufeld”, statut z 30 III 1897. — Odczyt ze skanu · XII 2026
+
+311. [Deutscher Reichsanzeiger, 25 V 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOT6NGHSULORL3AYMLLOAD375DS5KIDI?issuepage=29) · DE  
+   S. 29, uzupełnienie: udział 40 marek, odpowiedzialność do 1600 marek. — Odczyt ze skanu · XII 2026
+
+312. [Deutscher Reichsanzeiger, 29 X 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDX2YUTVFAHGZP7TUWZTLHAQFUGEHHIL?issuepage=31) · DE  
+   S. 31, sąd w Białym Borze, 22 X 1906: Carla Schultza zastąpił w zarządzie baron von Massenbach z Hohenstein. — Odczyt ze skanu · XII 2026
+
+313. [Deutscher Reichsanzeiger, 15 X 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) · DE  
+   S. 21, sąd w Białym Borze, 10 X 1913: udział podniesiono do 80 marek, do zarządu wszedł Hans Weise z Neufeld. — Odczyt ze skanu · XII 2026
+
+314. [Berliner Tageblatt, 15 VIII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) · DE  
+   S. 21: Mecke sprzedaje Neufeld, 312 hektarów, rolnikowi Weisemu z Prützenwalde za 285 000 marek. — Odczyt ze skanu · XII 2026
+
+315. [Deutsche Tageszeitung, 10 X 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYJ2BBIMG4YDXMVQDB3T3A3LQ62WAYRH?issuepage=4) · DE  
+   S. 4, ogłoszenie „Kriegsvertretung”: gorzelnia w Neufeld koło Białego Boru szuka zastępcy za powołanego kierownika. — Odczyt ze skanu · XII 2026
+
+316. [Deutscher Reichsanzeiger, 28 VI 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DBAP3XNAPYZAFBV6YYFLC6Q5MA4BMQY?issuepage=22) · DE  
+   S. 22, sąd w Białym Borze, 16 VI 1906: „Baldenburger Kalksandsteinfabrik”, właściciele Ludwig Bülow i Albert Groenke. — Odczyt ze skanu · XII 2026
+
+317. [Deutscher Reichsanzeiger, 14 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6X4QB5CVAK5KB5WQHJFIZWUH5TEOSOSF?issuepage=26) · DE  
+   S. 26, sąd w Białym Borze: 11 V 1909 upadłość mistrza budowlanego Ludwiga Bülowa. — Odczyt ze skanu · XII 2026
+
+318. [National-Zeitung, 11 VI 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUJX22HVIUUTG4CASUEE7Z5AYNYHMYJD?issuepage=9) · DE  
+   S. 9: firma tartaczna z Białego Boru przestała płacić. Nazwisko Bülow wydrukowano jako „Bütow”. — Odczyt ze skanu · XII 2026
+
+319. [Deutscher Reichsanzeiger, 15 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S2R3KGI4VCAFV334EUODC2FYPH4OWRF?issuepage=21) · DE  
+   S. 21, sąd w Białym Borze, 7 I 1910: fabryka cegły wapienno-piaskowej wykreślona. — Odczyt ze skanu · XII 2026
+
+320. [Deutscher Reichsanzeiger, 3 VI 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PKBHPHZGU6NYSIYZG4H5ZMNYA373JTGU?issuepage=18) · DE  
+   S. 18, sąd w Białym Borze, 27 V 1909: spółka z fabryką cegły rozwiązana, jej sprawy zamyka Bohn. — Odczyt ze skanu · XII 2026
+
+321. [Deutscher Reichsanzeiger, 14 II 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD5RPJBWLICYFW3X3IXET5OPZPWISMVJ?issuepage=35) · DE  
+   S. 35, sąd w Białym Borze, 10 II 1911: koniec postępowania upadłościowego Ludwiga Bülowa. — Odczyt ze skanu · XII 2026
+
+322. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMWVBZ6FCNSFKEYRJMSDIOLTZTWVLH2U?issuepage=17) · DE  
+   S. 17, sąd w Białym Borze, 10 II 1919: firma Otto Bülow, właściciel jest mistrzem budowlanym. — Odczyt ze skanu · XII 2026
+
+323. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 XII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OFQ2CCS2RIYXCSLGHZ7ZRE56WKHNW2SK?issuepage=21) · DE  
+   S. 21, sąd w Białym Borze, 3 XII 1941: firmę Otto Bülow odziedziczyli handlarze drewna Fritz i Hans Bülow. — Odczyt ze skanu · XII 2026
+
+324. [Deutscher Reichsanzeiger, 4 IX 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni sądu w Białym Borze: „Baldenburger Schneidergenossenschaft”, statut z 7 VII 1916. — Odczyt ze skanu · XII 2026
+
+325. [Deutscher Reichsanzeiger, 10 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) · DE  
+   S. 13, rejestr spółdzielni sądu w Debrznie: taka sama spółka krawców, statut z 28 VII 1916. — Odczyt ze skanu · XII 2026
+
+326. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QRCPGBQQBLJ4HGJQKBP5PKI7GL5APLD7?issuepage=13) · DE  
+   S. 13, sąd w Białym Borze, 2 IV 1931: „Kaufhaus Michaelis”, spółka Georga i Mety Michaelisów od 1 I 1931. — Odczyt ze skanu · XII 2026
+
+327. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 27 XI 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/474CYIXTMK4DLYIHYY3REVMGP3DAUD3Z?issuepage=29) · DE  
+   S. 29, sąd w Białym Borze, 16 XI 1933: spółka rozwiązana, dom towarowy przejęła Meta Michaelis. — Odczyt ze skanu · XII 2026
+
+328. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AU5OFIVOP6BNIU6XWBXWZWJ7HZDTHIOV?issuepage=13) · DE  
+   S. 13, sąd w Białym Borze, 26 I 1939: „Kaufhaus Michaelis” wykreślony. — Odczyt ze skanu · XII 2026
+
+329. [Deutscher Reichsanzeiger, 6 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6XLDSJ4WPUSDYGVFII4MNNRBCDPYYIII?issuepage=18) · DE  
+   S. 18, sąd w Białym Borze, 24 IX 1910: firma kupca Caspara Kranzdorfa. — Odczyt ze skanu · XII 2026
+
+330. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 XI 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCX2DRZY5ULVA5EZCUIW75UF5BTR5OYL?issuepage=13) · DE  
+   S. 13, sąd w Białym Borze, 9 XI 1933: firma Caspar Kranzdorf wykreślona. — Odczyt ze skanu · XII 2026
+
+331. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 VII 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHKAXY4RLCJHBKP7QB4PKVCVPNINGJKH?issuepage=8) · DE  
+   S. 8, wezwanie sądowe: hurtownia żelaza z Piły pozywa Caspara Kranzdorfa, którego adres jest nieznany. — Odczyt ze skanu · XII 2026
+
+332. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AZOP6G6UAV6JFE4OODFMQB5QUWWLBPSV?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni sądu w Białym Borze, 18 III 1935: 2 II 1935 kasa połączyła się ze spółdzielnią rolniczą. — Odczyt ze skanu · XII 2026
+
+333. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 26 III 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPIJZVYJKPJMGR42MZU2CZIHLKDKN56R?issuepage=19) · DE  
+   S. 19, rejestr spółdzielni sądu w Białym Borze: kasa zmieniła nazwę na „Bäuerliche Geld- und Warengenossenschaft”. — Odczyt ze skanu · XII 2026
+
+334. [Deutsches Historisches Museum, LeMO, Johannes Leicht, „Die Arisierung im NS-Regime”](https://www.dhm.de/lemo/kapitel/ns-regime/wirtschaft/arisierung) · DE  
+   Jak od 1933 roku odbierano Żydom firmy. Do 1938 roku objęło to około 60 procent małych i średnich. — Strona internetowa · XII 2026
+
+335. [„Die Presse”, Toruń, nr 88, 16 IV 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_088_163912/page/n1) · DE  
+   Wiadomość z Białego Boru z 12 kwietnia: przebieg włamania i nagroda. Koniec na następnej stronie skanu: podejrzenie wobec Romów się nie potwierdziło, aresztowanie w Bydgoszczy — Odczyt ze skanu · XII 2026
+
+336. [„Die Presse”, Toruń, nr 95, 24 IV 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_095_163920/page/n1) · DE  
+   Wiadomość z Chojnic z 20 kwietnia: Akrutata przywieziono w kajdanach — Odczyt ze skanu · XII 2026
+
+337. [„Die Presse”, Toruń, nr 96, 25 IV 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_096_163921/page/n1) · DE  
+   Wiadomość z Chojnic z 23 kwietnia: ten sam człowiek włamał się do synagogi. Nazwisko zapisano tu „Albrecht” — Odczyt ze skanu · XII 2026
+
+338. [„Königsberger Hartungsche Zeitung”, 12 IV 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PRBINDE5RMIB3JTLLPYBBY4SFX2NAWEJ?issuepage=6) · DE  
+   S. 6: wiadomość z Białego Boru z 11 kwietnia. Włamanie było w nocy na czwartek, czyli z 9 na 10 kwietnia — Odczyt ze skanu · XII 2026
+
+339. [„Königsberger Hartungsche Zeitung”, 15 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EEE2DFNK4URVXCVHJ674VHTJVBYLFR6O?issuepage=5) · DE  
+   S. 5: zatrzymany w Emmerich podawał się za Wilhelma Stillgera i Wilhelma Akutata, mówił o pobycie w zakładzie w Kortowie — Odczyt ze skanu · XII 2026
+
+340. [„Königsberger Hartungsche Zeitung”, 30 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZP2O4HEYLGXRP3PEDTRMNAT73O4ZXB3?issuepage=1) · DE  
+   S. 1: poczta w Królewcu o podejrzanym o włamanie w Hohenstein, dziś Olsztynek. Nazwisko: Stillger, inaczej Akrutat — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
