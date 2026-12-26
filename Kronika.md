@@ -562,7 +562,7 @@ We wrześniu 1904 roku w Białym Borze wybuchł wielki pożar. Spłonęły czt
 
 Niecałe dwa lata później paliło się znowu. W nocy, we wtorek 1 maja 1906 roku, spłonęły hotel Oesterreicha, dom stolarza Leopolda Bentlina i stajnia kowala Ernsta Ewerta. Nie było wiadomo, czy ogień wyszedł ze stajni, czy z hotelu. [199](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592164/page/n1) Miasto miało wtedy od niecałych trzech miesięcy nowego burmistrza, Waldemara Schultza. [200](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592092/page/n2) W sierpniu gazeta wyliczyła straże pożarne w prowincji. Czarne, Człuchów i Debrzno już je miały, a w Białym Borze straż dopiero powstawała. [201](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592309/page/n2)
 
-Siedem miesięcy później znów był duży pożar, w nocy z niedzieli na poniedziałek, 3 grudnia 1906 roku. Zaczęło się u Kreya, mieszczanina, który żył z roli. Wiał silny wiatr i ogień szybko szedł dalej. Spłonęło razem osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
+W nocy z niedzieli na poniedziałek, 3 grudnia 1906 roku, znów był duży pożar. Zaczęło się u Kreya, mieszczanina, który żył z roli. Wiał silny wiatr i ogień szybko szedł dalej. Spłonęło razem osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
 
 ### Lato w foluszu
 
