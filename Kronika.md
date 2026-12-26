@@ -302,6 +302,14 @@ Ruß nazwał ten ostrzał „bardzo miłym”. [29](https://www.digitale-sammlun
 
 Dzieci też śpiewały o wojnie. W Białym Borze zapisano wyliczankę: „Raz, dwa, trzy, z Francuzami koniec. Prusacy go utuczyli, Rosjanie go zarżnęli”. [62](https://www.digitale-sammlungen.de/de/view/bsb11809647?page=102)
 
+### Wiśnie po drodze
+
+W sierpniu 1821 roku pastora Ulricha nie było w mieście. Był też inspektorem szkół i władze z Kwidzyna wysłały go do Człopy, żeby poprowadził tam kurs. Wrócił 31 sierpnia. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
+
+Około południa wyszły mu na spotkanie wszystkie dzieci ze szkoły, odświętnie ubrane, z dwoma nauczycielami. Szły przez miasto i śpiewały na cztery głosy. Doszły aż do [Drzonowa](https://adamzorib.github.io/drzonowo/), milę drogi, czyli ponad siedem kilometrów. Właściciel dóbr, pan von Deminski, pozwolił im jeść wiśnie ze swoich drzew. Niektórych poczęstował skromnym obiadem. Żeby nie przegapić powozu, wystawiono czujki i co jakiś czas je zmieniano. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
+
+Pastora przywitano śpiewem i wiankami z kwiatów. Wieczorem dzieci odprowadziły go przez miasto na plebanię. Ludzie sami z siebie oświetlili domy. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9) Opisał to w berlińskiej gazecie magistrat, więc to opis bardzo pochlebny.
+
 ### Pastor, który uczył nauczycieli
 
 Wiejscy nauczyciele często sami niewiele umieli. Pastor Ulrich zaczął ich uczyć. W 1818 roku miał na kursie dwudziestu ośmiu. Potem otworzył w mieście małe seminarium. W 1834 roku wyszło z niego dwudziestu siedmiu nauczycieli. Seminaria w całych Prusach Zachodnich wykształciły ich wtedy razem dwudziestu dziewięciu. [61](https://www.digitale-sammlungen.de/de/view/bsb10692391?page=911)
@@ -340,6 +348,14 @@ Rabin Klein pisze, że 6 października poświęcił w mieście nową synagogę.
 
 Johann August Wahrendorff był synem żandarma z Białego Boru. Jeszcze jako uczeń gimnazjum w Szczecinku napisał wiersz na hołd dla króla Fryderyka Wilhelma IV i dostał za niego od króla trzydzieści talarów. Szkoła wydrukowała tę wiadomość w 1842 roku. Kiedy dwa lata później Johann zdawał maturę, jego ojciec już nie żył. Został pastorem w Anklam. Umarł 15 stycznia 1893 roku, w swoje siedemdziesiąte urodziny. [190](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n26) Samego wiersza nie znamy.
 
+### List do krzyżowców
+
+Wiosną 1848 roku w Berlinie była rewolucja. Król obiecał konstytucję. W maju część szlachty z Pomorza Tylnego wezwała w Koszalinie do marszu na Berlin. Miasto nazwała „drugim Paryżem” i chciała je zniszczyć. Tak w każdym razie cytował jej odezwę jeden z przeciwników. [252](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=2)
+
+Był nim klub konstytucyjny z Białego Boru. Odpowiedział szlachcie listem otwartym. Wydrukowała go w czerwcu gazeta aż z Wesel nad Renem. Klub zaczął od drwiny: „Do wysoko urodzonych i szlachetnych krzyżowców”. A potem: „Prowokujecie wojnę domową!” [252](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=2) Przypomniał czasy, gdy mieszczanom ze strachu biło serce, kiedy do miasta przyjeżdżał pan radca. Szlachta mówi teraz ładnie o ludzie, ale to tylko przynęta na haczyku. „Tym razem jeszcze nie bierzemy”, odpisał klub. [253](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=3) Dokończenie wyszło trzy dni później. Klub był za królem, ale z konstytucją. Bez ludzi z berlińskich barykad, pisał, nie byłoby obiecanych wolności. [254](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2)
+
+W lipcu klub napisał do parlamentu. Rząd zaczął już pod Drezdenkiem budować wielką kolej na wschód. O jej trasie, pisał klub, powinni zdecydować posłowie, a nie sam rząd. Podpisali się też magistrat, radni oraz czterdziestu obywateli i właścicieli dóbr z okolicy. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5HQRVVXALW2UOA4WLKWUVCGTPXR2CX2P?issuepage=7) Pierwszy pociąg przyjechał tu dopiero trzydzieści lat później, inną linią. Nazwisk członków klubu nie znamy.
+
 ### Święci bez ubrań
 
 W połowie XIX wieku na Pomorzu szerzyły się nowe ruchy religijne. W Bobolicach i Białym Borze niektórzy wierni uznali, że są już tak święci, iż nie potrzebują ubrania. Kilku mężczyzn wyszło nago na ulicę. Policja zabroniła. Spróbowali jeszcze raz. [33](https://www.digitale-sammlungen.de/de/view/bsb10449560?page=175) W którym z dwóch miast, autor nie napisał. Pisał o nich niechętnie, więc lepiej mu do końca nie wierzyć.
@@ -347,6 +363,12 @@ W połowie XIX wieku na Pomorzu szerzyły się nowe ruchy religijne. W Bobolic
 ### Szewc Lange
 
 W 1851 roku szewc Johann Lange dostał od władz nagrodę pieniężną. Narażając życie, uratował pięcioletniego syna kupca Ehrenwertha. [40](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=89) Przed czym, w dzienniku nie zapisano.
+
+### Trzydzieści cztery stodoły
+
+W nocy z 25 na 26 kwietnia 1853 roku w pół godziny spłonęły trzydzieści cztery stodoły, trzy domy i stajnie. Przepadły pasza, zboże i bydło. Miasto żyło z uprawy ziemi i było bardzo biedne. Ubezpieczonych było tylko kilka budynków, a zapasów nie ubezpieczył nikt. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ETBWOQHBIUTKIDJGHV72X5YZ7INAW4M7?issuepage=4)
+
+W maju o pomoc poprosili w berlińskiej gazecie sędzia Bähr, pastor Butzke i burmistrz Korwin. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ETBWOQHBIUTKIDJGHV72X5YZ7INAW4M7?issuepage=4) Od czego zaczął się ogień, nie napisali.
 
 ### Głód stoi u drzwi
 
@@ -375,6 +397,14 @@ Od maja 1851 roku codziennie jeździł tędy dyliżans z Miastka do Człuchowa
 ### Pięć osób ze 168
 
 Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). W Białym Borze było ich pięcioro. Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci), który miał 168 osób w wielu miejscowościach. [241](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
+### Fartuch w gwiazdy
+
+Na początku 1862 roku gazety opisały małą wspólnotę religijną w Białym Borze. Autor był jej wyraźnie niechętny, więc trzeba go czytać ostrożnie. Pisał, że jej członkowie uważają rozmyślanie o wierze za grzech śmiertelny i nienawidzą duchownych. Słuchają tylko tych urzędów, które wskaże ich arcykapłanka, żona krawca. Miała mówić, że co noc zmaga się z Bogiem. Jej znakami były „czepiec z mgły” i fartuch ozdobiony gwiazdami. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
+
+Wspólnota nie płaciła podatków na kościół i pisała do urzędów obraźliwe listy. Sprawa trafiła do prokuratora, ale odmówił oskarżenia. Uznał, że tych ludzi opanował religijny fanatyzm i nie odpowiadają za swoje czyny. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
+
+Dwa lata później inna gazeta wspomniała o „Obywatelach Syjonu” z Białego Boru. Była to bardzo mała grupa, która niedawno odeszła od baptystów. Nazywali się też „budowniczymi nowego Jeruzalem”. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPWNDYIMFLRZGG7B6BU5PPFHLWUMWCRZ?issuepage=6) To najpewniej ci sami ludzie. Pierwsza gazeta też pisała o znakach z Apokalipsy, a nowe Jeruzalem pochodzi z tej samej księgi Biblii. Nazwisk nie znamy.
 
 ### Dwóch ludzi z jednego pułku
 
@@ -405,6 +435,14 @@ Doktor Putz przypomniał sobie artykuł z gazety lekarskiej. Wstrzyknął dziew
 ### Oddać miasto Pomorzu
 
 Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na Pomorze, do powiatu miasteckiego. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896) Nic z tego nie wyszło. Osiemdziesiąt dwa lata później inny rząd zrobił to naprawdę. [139](https://api.sejm.gov.pl/eli/acts/DU/1957/308/text.pdf)
+
+### Ręka na ramieniu
+
+Stary Schacht, dawny rolnik, miał 86 lat i był wdowcem. Dom prowadziła mu gospodyni, pięćdziesięcioletnia wdowa. W tym samym domu mieszkał nauczyciel. Raz, o zmierzchu, zobaczył, jak Schacht w rozmowie położył jej rękę na ramieniu. Doniósł o tym pastorowi Kiepkemu. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5)
+
+Pastor uznał, że Schacht żyje z gospodynią bez ślubu, i odmówił mu komunii. Schacht zaprzeczył. Wyższe władze kościelne odpowiedziały, że sam nie ma do tego prawa. Potrzebna jest uchwała rady parafialnej. Kiepke przeprowadził więc uchwałę, choć sprzeciwili się burmistrz Sylvester i karczmarz Jahnke. Schacht miał się ożenić z gospodynią albo ją zwolnić. Dla świętego spokoju poprosił ją o rękę. Dostał kosza. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5)
+
+Zwolnić jej nie chciał, bo potrzebował opieki. Poskarżył się najwyższej władzy kościelnej. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3) Gazeta pisała, że w mieście wrzało, najbardziej wśród wdowców i kawalerów. Siedemdziesięciodwuletni Kapitzke, emerytowany poborca podatków, zapytał ministra, jak ma się teraz zachować. Minister przekazał list władzom kościelnym. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) Jesienią 1876 roku pisały o tym gazety od Królewca po Saksonię. Te, które czytaliśmy, stały po stronie Schachta. Jak się sprawa skończyła, nie wiemy.
 
 ### Dworzec w polu
 
@@ -694,13 +732,53 @@ Georg Maercker urodził się tu 21 września 1865 roku, bo jego ojciec był w 
 
 W grudniu 1918 roku utworzył jeden z pierwszych ochotniczych oddziałów do walki z rewolucją. W lutym 1919 roku jego ludzie pilnowali w Weimarze parlamentu, który pisał nową konstytucję. Tłumili też powstania robotników. Zwolniono go w kwietniu 1920 roku. W czasie nieudanego zamachu stanu pośredniczył i nie stanął jasno po stronie rządu. Umarł w 1924 roku. [42](https://www.digitale-sammlungen.de/de/view/bsb00016333?page=652)
 
+### Mistrzowie okręgu
+
+Na początku 1926 roku piłkarze towarzystwa gimnastycznego z Białego Boru zostali mistrzami okręgu Pomorze Tylne. Grali w rozgrywkach związku gimnastyków. Na całym Pomorzu było trzech takich mistrzów. Dwaj pozostali byli ze Szczecina i z Koszalina. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2JT32AAQTRSKRINWS2JJI77NDKWVJBL?issuepage=3) Potem Biały Bór trafił na drużynę z Koszalina, czyli klub policjantów. Przegrał 0:6. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U77WDTCU5XHSSW7P6JWIRWWE5NYQZPS7?issuepage=9)
+
 ### Jedna uczennica
 
 W 1927 roku miejska szkoła miała 308 uczniów. Ewangelików było 290, katolików siedemnaścioro. Była też jedna dziewczynka wyznania żydowskiego. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77) Cztery lata później otwarto nowy budynek szkoły. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) W 1895 roku mieszkało w mieście 93 Żydów, w 1910 roku już tylko 57. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
 
+### Zbiegły krokodyl
+
+W czerwcu 1927 roku gazety z Drezna i Bielefeldu podały tę samą krótką wiadomość. Rok wcześniej w Białym Borze występował cyrk i uciekł mu krokodyl. Nie dało się go złapać. Teraz złapał go w jeziorze dzierżawca połowów. Rok na wolności miał zwierzęciu dobrze zrobić. [265](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJIGEBE2QP4U7BZKDKPN3LABIIL6B7TQ?issuepage=10) [266](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO53ETJVE3ZTMEBWLCF27KEMU65EVDQF?issuepage=10)
+
+Jezioro nazywa się w jednej gazecie Ladessee, a w drugiej Ladesee. Może chodzić o Łobez pod miastem, ale to tylko domysł. Ile jest w tej historii prawdy, nie wiemy. Krokodyl raczej nie przeżyłby tu zimy.
+
 ### Nocleg w wiatraku
 
-Na wzgórzu za miastem stał wiatrak. W 1925 roku spalił się w środku. Dwa lata później urządzono w nim schronisko młodzieżowe. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Na mapie z 1936 roku jest podpisane. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Nad wodą powstała Nowa Promenada i nowe kąpielisko, a na Starej Promenadzie park ochrony ptaków imienia Karla Rußa. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+Na wzgórzu za miastem stał wiatrak. W 1925 roku spalił się w środku. Potem urządzono w nim schronisko młodzieżowe. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Na mapie z 1936 roku jest podpisane. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg) Nad wodą powstała Nowa Promenada i nowe kąpielisko, a na Starej Promenadzie park ochrony ptaków imienia Karla Rußa. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+
+Gazety pisały w maju 1925 roku, że wiatrak spłonął „do fundamentów”, a z nim czterdzieści do pięćdziesięciu cetnarów żyta. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V7AL723UXVJ43LGA5VMYHQUEMC45C2KV?issuepage=2) Mury musiały jednak ocaleć. Pod koniec lipca 1928 roku gazeta pokazała zdjęcie schroniska, które właśnie otwarto. Nad drzwiami widać napis „Hindenburg-Jugendherberge”. [267](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4) Schronisko nazwano więc na cześć ówczesnego prezydenta Niemiec. Strona dawnych mieszkańców podaje rok 1927, [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) ale gazeta jest bliższa wydarzeń.
+
+![Schronisko w wiatraku](assets/u_schronisko1928.webp)
+
+Nad drzwiami widać napis z nazwiskiem Hindenburga. Zdjęcie z gazety, 30 lipca 1928 roku, autora nie podano. [267](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4)
+
+Letników miasto szukało już wcześniej. W kwietniu 1922 roku magistrat ogłosił się w Berlinie. Chwalił długie jeziora, wysokie zalesione brzegi i zadbane promenady. „Na bardzo korzystnych warunkach” dawał ziemię pod domy uzdrowiskowe i wille. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIIAPI7SRVWKF2WBQRMV7OBJADAQP4K?issuepage=14)
+
+![Ziemia pod wille](assets/u_dzialki1922.webp)
+
+Ogłoszenie magistratu Białego Boru w berlińskiej gazecie. Baldenburg to Biały Bór. 2 kwietnia 1922 roku. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIIAPI7SRVWKF2WBQRMV7OBJADAQP4K?issuepage=14)
+
+### Miasto, które chciało być wsią
+
+Wiosną 1929 roku magistrat i rada Białego Boru chcieli zrezygnować z praw miejskich. Podatki i pensje urzędników były za wysokie jak na tak małe miasto, a długi rosły. Wcześniej chcieli tego przedsiębiorcy z Karlina. Ktoś zaproponował, żeby przedtem świętować jeszcze 550 lat miasta. [268](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK3223IJVW5UW4O6WLX4HR25X7B7BCOQ?issuepage=12)
+
+![„Wieder eine Stadt, die Dorf werden will”](assets/u_wies1929.webp)
+
+Po polsku: znowu miasto, które chce być wsią. Wiadomość o Białym Borze w gazecie z Zagłębia Ruhry, 24 maja 1929 roku. [268](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK3223IJVW5UW4O6WLX4HR25X7B7BCOQ?issuepage=12)
+
+Jubileusz się odbył, a Biały Bór pozostał miastem. Uchwały o zmianie nie znaleźliśmy. Dlaczego do niej nie doszło, nie wiemy.
+
+### Po koncercie
+
+W grudniu 1929 roku miejscowy oddział Stahlhelmu, prawicowego związku dawnych żołnierzy, dał ogłoszenie w „Baldenburger Anzeiger”. Kto nie zagłosuje „tak” w referendum prawicy, „należy do naszych wrogów i nie jest Niemcem”. Zacytowała to z drwiną gazeta socjaldemokratów. [269](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLENHUB3HCBEMOOPFCKGN5C4FGF5Q3G5?issuepage=6)
+
+Jesienią 1931 roku w Białym Borze grała orkiestra SA, bojówki partii Hitlera. Po koncercie naziści z Miastka pobili się z miejscowymi komunistami. Bili się sztachetami, kamieniami i nożami. Kilku ludzi z SA dostało nożem, jeden miał od kamienia wstrząs mózgu. Poważnie ranni byli też niektórzy komuniści. Uszkodzili oni samochód, którym SA przyjechało na koncert. [270](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOUS3TAZT57JLOGJ5LBPUTTJGXNUWATE?issuepage=3)
+
+Policja zabrała ludziom z SA broń palną i pompkę rowerową wypełnioną ołowiem. Dwóch z nich zatrzymano. [270](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOUS3TAZT57JLOGJ5LBPUTTJGXNUWATE?issuepage=3) Kto zaczął, gazeta nie napisała.
 
 ### Pięćset pięćdziesiąt lat
 
@@ -1030,17 +1108,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1815** — Miasto odgrywa zdobycie Paryża. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
 
+**31 VIII 1821** — Cała szkoła wychodzi do Drzonowa po pastora Ulricha. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
+
 **1834** — Dwudziestu siedmiu nowych nauczycieli i koniec seminarium. [61](https://www.digitale-sammlungen.de/de/view/bsb10692391?page=911) [60](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=25)
 
 **6 X 1842** — Poświęcenie synagogi. [57](https://www.digitale-sammlungen.de/de/view/bsb10521426?page=686)
+
+**VI–VII 1848** — Klub konstytucyjny pisze do szlachty i do parlamentu. [252](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=2) [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5HQRVVXALW2UOA4WLKWUVCGTPXR2CX2P?issuepage=7)
+
+**25/26 IV 1853** — W pół godziny płoną 34 stodoły i trzy domy. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ETBWOQHBIUTKIDJGHV72X5YZ7INAW4M7?issuepage=4)
 
 **30 I 1860** — Odezwa o pomoc dla głodujących. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
 
 **koniec 1861** — W mieście mieszka pięcioro baptystów ze zboru w Czarnem. [241](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
+**II 1862** — Gazeta pisze niechętnie o małej wspólnocie religijnej. Przewodzi jej żona krawca. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
+
 **20 IX 1865** — Zaczyna działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
 
 **1871** — Nowy kościół na rynku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+**X 1876** — Gazety piszą o starym Schachcie, któremu odmówiono komunii. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3)
 
 **1 X 1878** — Pierwsze pociągi. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
@@ -1112,7 +1200,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1915** — Rodzina rektora Brauna zatruwa się grzybami. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
 
-**1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
+**2 IV 1922** — Magistrat ogłasza w Berlinie, że daje ziemię pod wille. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIIAPI7SRVWKF2WBQRMV7OBJADAQP4K?issuepage=14)
+
+**V 1925** — Pali się wiatrak. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V7AL723UXVJ43LGA5VMYHQUEMC45C2KV?issuepage=2)
+
+**II 1926** — Piłkarze z miasta są mistrzami okręgu Pomorze Tylne. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2JT32AAQTRSKRINWS2JJI77NDKWVJBL?issuepage=3)
+
+**1927** — Według strony dawnych mieszkańców powstaje schronisko w wiatraku. Gazeta pisze o otwarciu rok później. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [267](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4)
+
+**VII 1928** — Gazeta pokazuje zdjęcie właśnie otwartego schroniska w wiatraku. [267](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4)
+
+**V 1929** — Miasto chce zostać wsią z powodu długów. [268](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK3223IJVW5UW4O6WLX4HR25X7B7BCOQ?issuepage=12)
+
+**jesień 1931** — Bójka nazistów z komunistami po koncercie orkiestry SA. [270](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOUS3TAZT57JLOGJ5LBPUTTJGXNUWATE?issuepage=3)
 
 **1932** — Pięćset pięćdziesiąt lat miasta. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
 
@@ -1366,7 +1466,7 @@ Jezioro Ławiczka. Około 1930 roku miasto urządziło tu nowe kąpielisko. [56
 
 ### Schronisko (Jugendherberge)
 
-Dawny wiatrak na wzgórzu, od 1927 roku nocleg dla młodzieży. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](http://igrek.amzp.pl/TK25_2167)
+Dawny wiatrak na wzgórzu, od końca lat dwudziestych nocleg dla młodzieży. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [170](http://igrek.amzp.pl/TK25_2167)
 
 ### Tartak (Sägewerk)
 
@@ -2145,6 +2245,66 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 250. [„Der Gesellige”, Grudziądz, nr 254, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n4) · DE  
    Lista odznaczonych: medal za ratowanie życia dla Witta — Odczyt ze skanu · XII 2026
+
+251. [Berlinische Nachrichten, 18 IX 1821](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9) · DE  
+   S. 9: list magistratu z 1 września o powitaniu pastora Ulricha — Odczyt ze skanu · XII 2026
+
+252. [Der Volksfreund, 21 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=2) · DE  
+   S. 2: początek listu otwartego klubu konstytucyjnego do szlachty z Pomorza Tylnego — Odczyt ze skanu · XII 2026
+
+253. [Der Volksfreund, 21 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=3) · DE  
+   S. 3: dalszy ciąg listu klubu; zakończenie wyszło w następnym numerze — Tekst rozpoznany maszynowo · XII 2026
+
+254. [Der Volksfreund, 24 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2) · DE  
+   S. 2: zakończenie listu klubu, bez nazwisk — Tekst rozpoznany maszynowo · XII 2026
+
+255. [Berlinische Nachrichten, 16 VII 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5HQRVVXALW2UOA4WLKWUVCGTPXR2CX2P?issuepage=7) · DE  
+   S. 7: pismo z 9 lipca do parlamentu w sprawie trasy kolei na wschód — Odczyt ze skanu · XII 2026
+
+256. [Berlinische Nachrichten, 13 V 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ETBWOQHBIUTKIDJGHV72X5YZ7INAW4M7?issuepage=4) · DE  
+   S. 4: prośba o pomoc po pożarze z nocy z 25 na 26 kwietnia — Odczyt ze skanu · XII 2026
+
+257. [Bonner Zeitung, 2 II 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6) · DE  
+   S. 6: wspólnota religijna w Białym Borze, przedruk z innej gazety — Odczyt ze skanu · XII 2026
+
+258. [Altonaer Mercur, 22 VI 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPWNDYIMFLRZGG7B6BU5PPFHLWUMWCRZ?issuepage=6) · DE  
+   S. 6: przegląd małych wyznań, punkt 5: „Obywatele Syjonu” — Odczyt ze skanu · XII 2026
+
+259. [Königsberger Hartungsche Zeitung, 6 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3) · DE  
+   S. 3: wiadomość z Białego Boru z 5 października o odmowie komunii — Odczyt ze skanu · XII 2026
+
+260. [Freiberger Anzeiger und Tageblatt, 10 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2KIPBE6Q7N2XF3UZFV6B54HBIDUL2JI?issuepage=5) · DE  
+   S. 5: cała historia Schachta i list Kapitzkego, za „Norddeutsche Presse” — Odczyt ze skanu · XII 2026
+
+261. [Berliner Tageblatt, 2 IV 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIIAPI7SRVWKF2WBQRMV7OBJADAQP4K?issuepage=14) · DE  
+   S. 14: ogłoszenie magistratu o ziemi pod domy uzdrowiskowe i wille — Odczyt ze skanu · XII 2026
+
+262. [Münsterischer Anzeiger, 9 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V7AL723UXVJ43LGA5VMYHQUEMC45C2KV?issuepage=2) · DE  
+   S. 2: wiadomość z Piły z 8 maja o pożarze wiatraka — Odczyt ze skanu · XII 2026
+
+263. [Morgen-Zeitung, 10 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2JT32AAQTRSKRINWS2JJI77NDKWVJBL?issuepage=3) · DE  
+   S. 3: trzej mistrzowie okręgów na Pomorzu w rozgrywkach związku gimnastyków — Odczyt ze skanu · XII 2026
+
+264. [General-Anzeiger, 29 III 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U77WDTCU5XHSSW7P6JWIRWWE5NYQZPS7?issuepage=9) · DE  
+   S. 9: porażka z Koszalinem 0:6 — Odczyt ze skanu · XII 2026
+
+265. [Dresdner Nachrichten, 25 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJIGEBE2QP4U7BZKDKPN3LABIIL6B7TQ?issuepage=10) · DE  
+   S. 10: „Zbiegły krokodyl” — Odczyt ze skanu · XII 2026
+
+266. [Westfälische neueste Nachrichten, 24 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO53ETJVE3ZTMEBWLCF27KEMU65EVDQF?issuepage=10) · DE  
+   S. 10: ta sama wiadomość, jezioro nazwane Ladesee — Tekst rozpoznany maszynowo · XII 2026
+
+267. [Bünder Tageblatt, 30 VII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4) · DE  
+   S. 4: zdjęcie i podpis: schronisko w wiatraku właśnie otwarto — Odczyt ze skanu · XII 2026
+
+268. [Rhein- und Ruhrzeitung, 24 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK3223IJVW5UW4O6WLX4HR25X7B7BCOQ?issuepage=12) · DE  
+   S. 12: „Znowu miasto, które chce być wsią” — Odczyt ze skanu · XII 2026
+
+269. [Harzer Volksstimme, 3 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLENHUB3HCBEMOOPFCKGN5C4FGF5Q3G5?issuepage=6) · DE  
+   S. 6: gazeta socjaldemokratów cytuje ogłoszenie Stahlhelmu z „Baldenburger Anzeiger” — Tekst rozpoznany maszynowo · XII 2026
+
+270. [Hildener Rundschau, 4 XI 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOUS3TAZT57JLOGJ5LBPUTTJGXNUWATE?issuepage=3) · DE  
+   S. 3: bójka po koncercie orkiestry SA — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
