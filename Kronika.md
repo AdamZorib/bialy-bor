@@ -828,7 +828,7 @@ To najpewniej Paul Strömer, syn sekretarza sądowego. Urodził się w Białym 
 
 W 1917 roku parafia ewangelicka oddała mały dzwon. Odlano go w Gdańsku w roku wielkiego pożaru, w 1765. Nowy zawisł dopiero w 1924 roku. [285](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html)
 
-W czasie wojny ludzie oddawali też złoto za pieniądze, a miasto samo sprzedawało mięso. Część tych pieniędzy przechodziła przez ręce policjanta z Białego Boru. W 1917 roku zabrał dla siebie ponad cztery tysiące marek i fałszował dokumenty. 5 marca 1918 roku gazeta podała, że sąd w Chojnicach skazał go na trzy lata ciężkiego więzienia i 600 marek grzywny. [292](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
+W czasie wojny ludzie oddawali też złoto za pieniądze, a miasto samo sprzedawało mięso. Część tych pieniędzy przechodziła przez ręce policjanta z Białego Boru. W 1917 roku zabrał dla siebie ponad cztery tysiące marek i fałszował dokumenty. 5 marca 1918 roku gazeta podała, że sąd w Chojnicach skazał go na trzy lata ciężkiego więzienia i 600 marek grzywny. [292](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5) Policjant się odwołał. Tłumaczył, że nikt nie mianował go kasjerem i nie kazał mu prowadzić ksiąg. W kwietniu Sąd Rzeszy odrzucił to odwołanie. Napisała o tym gazeta z Torunia. Liczby podała inne: razem ponad 2500 zabranych marek i 500 marek grzywny. [364](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) Miasto nazwała „Rastenburg”, ale to pomyłka. Nazwisko policjanta, sąd i długość kary są w obu gazetach takie same. [292](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5) [364](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1)
 
 ## 1918–1945 · Miasto, które stawiało na letników
 
@@ -1415,6 +1415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 V 1917** — Sędzia Strömer umiera w niewoli w Chabarowsku. [363](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6)
 
 **III 1918** — Policjant skazany za kradzież miejskich pieniędzy. [292](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
+
+**IV 1918** — Sąd Rzeszy odrzuca odwołanie policjanta. [364](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1)
 
 **1922** — Miasto w nowej prowincji, Marchii Granicznej. [51](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -2844,6 +2846,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 363. [„Die Presse”, Toruń, nr 159, VII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6) · DE  
    Wiadomość z Białego Boru z 7 lipca: śmierć sędziego Strömera w niewoli. — Odczyt ze skanu · XII 2026
+
+364. [„Die Presse”, Toruń, nr 103, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) · DE  
+   Wiadomość z Chojnic z 29 kwietnia: wyrok z 1 marca i decyzja Sądu Rzeszy. Miasto nazwano tu „Rastenburg”, ale nazwisko skazanego jest to samo co w gazecie z 5 III 1918. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
