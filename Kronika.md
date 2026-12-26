@@ -834,6 +834,10 @@ Erna Freimann, z domu Lefevre, urodziła się w Białym Borze w 1889 roku. M
 
 Hedwig Margoniner, z domu Kohls, urodziła się tu w 1898 roku. We wrześniu 1942 roku trafiła do obozu w Ravensbrück, a stamtąd najpewniej do Auschwitz. [55](https://www.bundesarchiv.de/gedenkbuch/en924757) [96](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe)) Jej córka Ruth przyszła na świat w Białym Borze w 1926 roku. W lutym 1943 roku wywieziono ją do Auschwitz razem z ojcem i siostrą. Miała szesnaście albo siedemnaście lat. [96](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe))
 
+Paula Jacob z domu Wolff urodziła się w Białym Borze 24 grudnia 1872 roku. Mieszkała w Szczecinie i zajmowała się handlem. W lutym 1940 roku wywieziono ją stamtąd pod Lublin. Rok później była w miejscowości Dubeczno. Co stało się z nią potem, lista nie mówi. [279](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+Rosa Mossler z domu Salinger urodziła się tu w 1881 roku. 6 marca 1943 roku wywieziono ją z Berlina do Auschwitz i tam zamordowano. [280](https://www.stolpersteine-berlin.de/de/christburger-str/40/rosa-mossler)
+
 ### Jeńcy i autostrada
 
 W 1940 roku wycięto w lesie koło folusza pas pod autostradę ze Szczecina do Gdańska. Nigdy jej nie zbudowano. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) We wrześniu 1944 roku w Białym Borze i okolicy pracowało 125 francuskich jeńców. [174](https://adamzorib.github.io/czarne/jency.html)
@@ -1242,6 +1246,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1932** — Pięćset pięćdziesiąt lat miasta. [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
 
+**13 II 1940** — Ze Szczecina pod Lublin wywieziono Paulę Jacob, urodzoną w Białym Borze. [279](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
 **17 II 1945** — Polskie samoloty wysadzają pociąg z paliwem. [162](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008)
 
 **25/26 II 1945** — Nocny szturm. Rano miasto jest zajęte. [52](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
@@ -1401,6 +1407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Erna Freimann** — z domu Lefevre, ofiara Zagłady
 
 **Hedwig i Ruth Margoniner** — ofiary Zagłady
+
+**Paula Jacob i Rosa Mossler** — urodzone w Białym Borze, wywiezione w czasie wojny
 
 **Sorokin, Łoszak, Makarienkow** — radzieccy pancerniacy
 
@@ -2355,6 +2363,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 278. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw urzędnika z Jastrowia: prawo połowu w jeziorach Bölzig, Labes i Tessentin — Odczyt ze skanu · XII 2026
+
+279. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 434: Paula Jacob, handlarka, ur. 1872 w Białym Borze — Odczyt ze skanu · XII 2026
+
+280. [Kamienie pamięci w Berlinie, Rosa Mossler](https://www.stolpersteine-berlin.de/de/christburger-str/40/rosa-mossler) · DE  
+   z domu Salinger, ur. 27 VIII 1881 w Białym Borze, wywieziona do Auschwitz — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
