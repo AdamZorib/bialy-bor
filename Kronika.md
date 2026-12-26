@@ -614,7 +614,7 @@ W lutym tego samego roku związek weteranów chciał założyć oddział dla m�
 
 ### Brama na cmentarz
 
-W kwietniu 1912 roku skarbnik miejski Sperber podarował ewangelikom ozdobną bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) Szesnaście lat wcześniej przewodniczący gimnastyków, też Sperber, pożyczał od mieszkańców pieniądze na halę do ćwiczeń. Czy to ten sam człowiek, nie wiemy.
+W kwietniu 1912 roku gazeta napisała, że skarbnik miejski Sperber podarował ewangelikom ozdobną bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) Szesnaście lat wcześniej przewodniczący gimnastyków, też Sperber, pożyczał od mieszkańców pieniądze na halę do ćwiczeń. Czy to ten sam człowiek, nie wiemy.
 
 ![„Ein prächtiges Kirchhofsportal”](assets/u_sperber1912.webp)
 
