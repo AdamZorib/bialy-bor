@@ -484,6 +484,8 @@ Szkoła miejska w 1887 roku miała 404 uczniów i sześciu nauczycieli. Najst
 
 W lutym 1891 roku towarzystwo rybackie wydrukowało wykaz jezior w dorzeczu Gwdy. Przy trzech jeziorach koło Białego Boru zapisano dwóch rybaków z miasta, najpewniej wciąż tych samych. Mieli prawie cały Łobez, prawie całe [Bielsko](https://adamzorib.github.io/bielsko/), głębokie do 26 metrów, i część Cieszęcina. Do miasta należały północna zatoka Bielska i południowy koniec Łobza. Pływały tu szczupaki, liny, miętusy i sielawy. Raków już nie było. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130) Zabiła je najpewniej zaraza. Do dorzecza Gwdy doszła w 1883 roku, a w 1889 roku panowała w górnym biegu Czernicy, do której płynie tutejsza struga. [188](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
+O te same trzy jeziora toczyła się sprawa już w 1867 roku. Urzędnik z Jastrowia miał ustalić, kto może w nich łowić, i doprowadzić do spłaty tego prawa. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) Jak się skończyła, nie wiemy.
+
 ![„Raki wymarły”](assets/bielsko1890.webp)
 
 Jezioro Bielsko w wykazie towarzystwa rybackiego. Właściciele, głębokość i ryby. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
@@ -1143,6 +1145,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1862** — Gazeta pisze niechętnie o małej wspólnocie religijnej. Przewodzi jej żona krawca. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
 
 **20 IX 1865** — Zaczyna działać telegraf. [86](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
+
+**VII 1867** — Trwa sprawa o prawo łowienia w trzech jeziorach. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 **1871** — Nowy kościół na rynku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
 
@@ -2348,6 +2352,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 277. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 5, 31 stycznia 1877](https://archive.org/details/pbc.gda.pl.Nr_05_75166/page/n5) · DE  
    Pastor Kypke z Białego Boru zwolniony z nadzoru nad szkołą wędrowną w Pieniężnicy — Odczyt ze skanu · XII 2026
+
+278. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw urzędnika z Jastrowia: prawo połowu w jeziorach Bölzig, Labes i Tessentin — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
