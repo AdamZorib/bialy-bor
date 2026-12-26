@@ -586,6 +586,24 @@ W szkole miejskiej działała kasa oszczędności, do której dzieci wpłacały
 
 Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. Łóżko kosztowało markę i dwadzieścia fenigów. „Las z dwóch stron dochodzi do miasta”, zachęcał. Można też było wynająć letnie mieszkanie w lesie. Gdzie? W dawnym foluszu. [75](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) Najpewniej w tym samym, który w 1815 roku udawał Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Miasto miało już wtedy własną gazetę, „Baldenburger Anzeiger”. Wychodziła od 1902 roku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
+### Listy z pogróżkami
+
+Jesienią 1911 roku duchowny Schlewe z Białego Boru wciąż dostawał listy z pogróżkami. Gazeta napisała, że były wyjątkowo podłe. Kto je pisał, na razie nie udało się ustalić. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) Gazeta nie podała też, czego chciał ich autor.
+
+### Siedemset marek w ścianie
+
+W grudniu 1911 roku elektrotechnik zakładał przewody w aptece w Białym Borze. Musiał odsunąć szafę. Za nią, w niszy w murze, leżało 700 marek. Oddał je. Dostał za to podobno pięć marek nagrody. Gazeta postawiła przy tej liczbie wykrzyknik. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) Kto i kiedy schował pieniądze, nie napisała.
+
+### Kartka od narzeczonej
+
+Na początku 1912 roku ktoś w nocy włamał się do hotelarza Schulza. Zabrał cenne rzeczy i pieniądze. Szukano go na próżno. Potem na podwórzu hotelarza znaleziono widokówkę. Narzeczona wysłała ją do mechanika, który pracował w mieście. Aresztowano go i przyznał się do kradzieży. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
+
+W lutym tego samego roku związek weteranów chciał założyć oddział dla młodych, w którym ćwiczyliby jak żołnierze. Władze obiecały pomoc. [230](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_042_166527/page/n5) Czy powstał, nie wiemy.
+
+### Brama na cmentarz
+
+W kwietniu 1912 roku skarbnik miejski Sperber podarował ewangelikom ozdobną bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) Szesnaście lat wcześniej przewodniczący gimnastyków, też Sperber, pożyczał od mieszkańców pieniądze na halę do ćwiczeń. Czy to ten sam człowiek, nie wiemy.
+
 ### Wielka wojna
 
 W pruskich listach strat z lat 1914–1919 jest około czterystu wpisów, które indeks łączy z Białym Borem. To blisko trzysta różnych imion i nazwisk. Prawie przy dziewięćdziesięciu stoi słowo „tot”, czyli zabity. Najczęściej powtarza się nazwisko Gauerke. [172](https://doi.org/10.5281/zenodo.18330751) W 1910 roku miasto miało 2469 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
@@ -999,6 +1017,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XII 1906** — W nocy płonie osiem stodół i budynków dla zwierząt. [202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592519/page/n1)
 
 **VI 1907** — Rektor szkoły skazany za pieniądze ze szkolnej kasy oszczędności. [203](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
+
+**XI 1911** — Listy z pogróżkami do duchownego Schlewego. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1)
+
+**XII 1911** — Elektrotechnik znajduje 700 marek w ścianie apteki. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1)
+
+**III 1912** — Widokówka od narzeczonej zdradza złodzieja. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
+
+**IV 1912** — Skarbnik Sperber daje bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5)
 
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
@@ -1968,6 +1994,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 229. [„Der Gesellige”, Grudziądz, nr 257, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_257_259501/page/n4) · DE  
    Wiadomość z Białego Boru z 30 października: kasa oszczędnościowo-pożyczkowa — Odczyt ze skanu · XII 2026
+
+230. [„Die Presse”, Toruń, nr 42, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_042_166527/page/n5) · DE  
+   Wiadomość z Białego Boru: plan oddziału dla młodzieży — Odczyt ze skanu · XII 2026
+
+231. [„Die Presse”, Toruń, nr 62, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5) · DE  
+   Wiadomość z Białego Boru z 12 marca: pocztówka, która zdradziła złodzieja — Odczyt ze skanu · XII 2026
+
+232. [„Die Presse”, Toruń, nr 262, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) · DE  
+   Wiadomość z powiatu z 3 listopada: listy z pogróżkami do duchownego Schlewego — Odczyt ze skanu · XII 2026
+
+233. [„Die Presse”, Toruń, nr 82, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) · DE  
+   Wiadomość z Białego Boru z 3 kwietnia: brama na cmentarz — Odczyt ze skanu · XII 2026
+
+234. [„Die Presse”, Toruń, nr 2, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) · DE  
+   Wiadomość z Białego Boru z 29 grudnia: 700 marek w ścianie apteki — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
