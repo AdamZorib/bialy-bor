@@ -2287,7 +2287,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: początek listu otwartego klubu konstytucyjnego do szlachty z Pomorza Tylnego — Odczyt ze skanu · XII 2026
 
 253. [Der Volksfreund, 21 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=3) · DE  
-   S. 3: dalszy ciąg listu klubu; zakończenie wyszło w następnym numerze — Tekst rozpoznany maszynowo · XII 2026
+   S. 3: dalszy ciąg listu klubu; zakończenie wyszło w następnym numerze — Odczyt ze skanu · XII 2026
 
 254. [Der Volksfreund, 24 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2) · DE  
    S. 2: zakończenie listu klubu, bez nazwisk — Tekst rozpoznany maszynowo · XII 2026
@@ -2326,7 +2326,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 10: „Zbiegły krokodyl” — Odczyt ze skanu · XII 2026
 
 266. [Westfälische neueste Nachrichten, 24 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO53ETJVE3ZTMEBWLCF27KEMU65EVDQF?issuepage=10) · DE  
-   S. 10: ta sama wiadomość, jezioro nazwane Ladesee — Tekst rozpoznany maszynowo · XII 2026
+   S. 10: ta sama wiadomość, jezioro nazwane Ladesee — Odczyt ze skanu · XII 2026
 
 267. [Bünder Tageblatt, 30 VII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4) · DE  
    S. 4: zdjęcie i podpis: schronisko w wiatraku właśnie otwarto — Odczyt ze skanu · XII 2026
