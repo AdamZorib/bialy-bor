@@ -514,6 +514,12 @@ W sierpniu 1898 roku w Białym Borze zachorowało na odrę ponad 260 uczniów
 
 Jesienią 1898 roku w Białym Borze od dawna mówiono, że listy przychodzą naruszone. Ktoś doniósł o tym dyrekcji poczty w Bydgoszczy. Przyjechał inspektor i przesłuchał pracowników poczty i mieszkańców. Zebrał tyle dowodów przeciw kierownikowi poczty Wegnerowi, że ten sam zrezygnował. Zwolniono też listonosza Kanthacka młodszego, za różne przewinienia w służbie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) Co dokładnie zrobili, gazeta nie napisała.
 
+### Zostały same mury
+
+W nocy na 18 lipca 1899 roku zapalił się dom wdowy Großkreuz. Mieszkały w nim trzy rodziny. Zostały tylko mury. Straż złożona z mieszkańców nie pozwoliła, żeby ogień poszedł dalej. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_169_259414/page/n4)
+
+W tym samym roku ruszyła w mieście kasa, w której można było odkładać pieniądze i brać pożyczki. Przez pierwsze trzy kwartały ludzie wpłacili ponad czterdzieści tysięcy marek. Pożyczek przyznano na trzydzieści jeden tysięcy. [229](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_257_259501/page/n4)
+
 ### Sto książek dla rzemieślników
 
 Latem 1899 roku towarzystwo rzemieślników z Białego Boru zapisało się do towarzystwa, które szerzyło oświatę wśród zwykłych ludzi. Dostało od niego sto książek. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) Podobne towarzystwo w [Człuchowie](https://adamzorib.github.io/czluchow/) miało kilka miesięcy później sto sześćdziesiąt tytułów. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_007_260106/page/n1)
@@ -973,6 +979,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1898** — Odra. Szkoła zamknięta. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
 
 **jesień 1898** — Kierownik poczty rezygnuje po kontroli. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8)
+
+**18 VII 1899** — W nocy płonie dom wdowy Großkreuz. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_169_259414/page/n4)
 
 **VIII 1899** — Rzemieślnicy dostają sto książek. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4)
 
@@ -1954,6 +1962,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 227. [„Der Gesellige”, Grudziądz, nr 203, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) · DE  
    Wiadomość z Białego Boru z 27 sierpnia: sto książek dla rzemieślników — Odczyt ze skanu · XII 2026
+
+228. [„Der Gesellige”, Grudziądz, nr 169, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_169_259414/page/n4) · DE  
+   Wiadomość z Białego Boru z 18 lipca: pożar domu wdowy Großkreuz — Odczyt ze skanu · XII 2026
+
+229. [„Der Gesellige”, Grudziądz, nr 257, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_257_259501/page/n4) · DE  
+   Wiadomość z Białego Boru z 30 października: kasa oszczędnościowo-pożyczkowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
