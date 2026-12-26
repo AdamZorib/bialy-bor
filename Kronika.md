@@ -382,6 +382,8 @@ Rząd dał ludziom pracę. Budowano szosę w stronę *Rummelsburga*, dziś Mias
 
 Odezwa z Człuchowa w gazecie z Magdeburga. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
 
+Rok później przyszła choroba. W maju 1861 roku w mieście panował tyfus. Gazeta napisała, że w tych stronach go dotąd nie znano. Umarł na niego jedyny lekarz w Białym Borze. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BECJ4UQ7LCSDEYDHLMLOARD4CCLITOOF?issuepage=5) Jego nazwiska nie podano.
+
 ### Koniec sukna
 
 Cech sukienników dostał nowy statut jeszcze w 1854 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=446) Był to raczej ostatni gest. Rosja zamknęła granicę, więc sukno z Białego Boru nie miało dokąd jechać. „Starzy, kiedyś tak zamożni mistrzowie umarli z goryczą w sercu”, pisał Ruß w 1871 roku. Ich synowie orali lichą ziemię wołami albo krowami. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80)
@@ -1143,6 +1145,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25/26 IV 1853** — W pół godziny płoną 34 stodoły i trzy domy. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ETBWOQHBIUTKIDJGHV72X5YZ7INAW4M7?issuepage=4)
 
 **30 I 1860** — Odezwa o pomoc dla głodujących. [58](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=390)
+
+**V 1861** — Tyfus w mieście. Umiera jedyny lekarz. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BECJ4UQ7LCSDEYDHLMLOARD4CCLITOOF?issuepage=5)
 
 **koniec 1861** — W mieście mieszka pięcioro baptystów ze zboru w Czarnem. [241](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
@@ -2369,6 +2373,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 280. [Kamienie pamięci w Berlinie, Rosa Mossler](https://www.stolpersteine-berlin.de/de/christburger-str/40/rosa-mossler) · DE  
    z domu Salinger, ur. 27 VIII 1881 w Białym Borze, wywieziona do Auschwitz — Strona internetowa · XII 2026
+
+281. [Berlinische Nachrichten, 22 V 1861](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BECJ4UQ7LCSDEYDHLMLOARD4CCLITOOF?issuepage=5) · DE  
+   S. 5: tyfus w powiecie i śmierć jedynego lekarza w Białym Borze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
