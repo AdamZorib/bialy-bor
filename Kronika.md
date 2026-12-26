@@ -590,6 +590,10 @@ Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. 
 
 Jesienią 1911 roku duchowny Schlewe z Białego Boru wciąż dostawał listy z pogróżkami. Gazeta napisała, że były wyjątkowo podłe. Kto je pisał, na razie nie udało się ustalić. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) Gazeta nie podała też, czego chciał ich autor.
 
+![„Drohbrief”](assets/u_schlewe1911.webp)
+
+Po polsku: list z pogróżkami. Wiadomość z powiatu człuchowskiego z 3 listopada 1911 roku. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1)
+
 ### Siedemset marek w ścianie
 
 W grudniu 1911 roku elektrotechnik zakładał przewody w aptece w Białym Borze. Musiał odsunąć szafę. Za nią, w niszy w murze, leżało 700 marek. Oddał je. Dostał za to podobno pięć marek nagrody. Gazeta postawiła przy tej liczbie wykrzyknik. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) Kto i kiedy schował pieniądze, nie napisała.
@@ -601,6 +605,10 @@ Po polsku: zaskakujące znalezisko. Przy nagrodzie, pięciu markach, gazeta post
 ### Kartka od narzeczonej
 
 Na początku 1912 roku ktoś w nocy włamał się do hotelarza Schulza. Zabrał cenne rzeczy i pieniądze. Szukano go na próżno. Potem na podwórzu hotelarza znaleziono widokówkę. Narzeczona wysłała ją do mechanika, który pracował w mieście. Aresztowano go i przyznał się do kradzieży. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
+
+![„Die verräterische Ansichtskarte”](assets/u_pocztowka1912.webp)
+
+Po polsku: zdradziecka widokówka. Wiadomość z Białego Boru z 12 marca 1912 roku. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
 
 W lutym tego samego roku związek weteranów chciał założyć oddział dla młodych, w którym ćwiczyliby jak żołnierze. Władze obiecały pomoc. [230](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_042_166527/page/n5) Czy powstał, nie wiemy.
 
