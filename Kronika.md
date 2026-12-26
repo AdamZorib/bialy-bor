@@ -642,6 +642,16 @@ W lipcu 1917 roku Karl wysłał stąd pocztówkę do Emmy, która mieszkała n
 
 Pocztówka wysłana w lipcu 1917 roku. W głębi miasto i wiatrak. [70](https://commons.wikimedia.org/wiki/File:Baldenburg,_Westpreußen_-_Bölzigsee_(Zeno_Ansichtskarten).jpg)
 
+### Grzyby u rektora
+
+W maju 1915 roku rodzina rektora Brauna, czyli kierownika szkoły, zatruła się grzybami. Gazeta nazwała je „Morcheln”, czyli smardze, i napisała, że rodzinie groziła śmierć. Po pięciu, sześciu godzinach pani Braun dostała zawrotów głowy, drżenia i silnych wymiotów. Lekarz pomógł na czas. Reszta rodziny miała tylko lekkie dolegliwości. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
+
+![„Vergiftung durch Morcheln”](assets/u_grzyby1915.webp)
+
+Po polsku: zatrucie smardzami. Wiadomość z Białego Boru z 23 maja. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
+
+Gazeta podała dwie przyczyny. Po gotowaniu nie odlano wody, a między dobrymi grzybami były pewnie zepsute. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2) Jest jeszcze jedna możliwość. Smardza łatwo pomylić z trującą piestrzenicą. Są podobne i rosną w tych samych miesiącach. Trucizna z piestrzenicy przechodzi przy gotowaniu do wody. [239](https://journals.ur.edu.pl/ep/article/view/8119) Co naprawdę było w garnku, nie wiemy.
+
 ## 1918–1945 · Miasto, które stawiało na letników
 
 Po pierwszej wojnie Biały Bór został w Niemczech. Miał ładne jeziora i mało pieniędzy, więc zapraszał letników. W 1932 roku świętował 550 lat. Trzynaście lat później większość miasta spłonęła. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) [73](https://dlibra.bibliotekaelblaska.pl//Content/68258/PDF/1933_300.pdf)
@@ -1057,6 +1067,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 IV 1913** — Szklarz Lewinsky ginie, naprawiając rynnę. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
 
 **XI 1913** — Majątek Klein Wittfelde zmienia właściciela. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+
+**V 1915** — Rodzina rektora Brauna zatruwa się grzybami. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
 
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
@@ -2050,6 +2062,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 237. [„Die Presse”, Toruń, nr 283, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1) · DE  
    Wiadomość z Białego Boru z 30 listopada: sprzedaż majątku Klein Wittfelde — Odczyt ze skanu · XII 2026
+
+238. [„Die Presse”, Toruń, nr 121, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2) · DE  
+   Wiadomość z Białego Boru z 23 maja: zatrucie grzybami — Odczyt ze skanu · XII 2026
+
+239. [Paweł Chwaluk, Agnieszka Chwaluk, „Zatrucie piestrzenicą kasztanowatą – zapomniany problem”, „Etnobiologia Polska”, tom 7, 2017](https://journals.ur.edu.pl/ep/article/view/8119) · PL  
+   Artykuł lekarski: piestrzenica jest podobna do smardza i rośnie w tych samych miesiącach — Odczyt · XII 2026
 
 ## O opracowaniu
 
