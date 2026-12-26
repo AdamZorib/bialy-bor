@@ -224,6 +224,8 @@ Zubożały szlachcic Anton von dem Borne dzierżawił w Białym Borze pole ksi�
 
 Starosta Franciszek Teodor Weyher sprzeciwiał się odbudowie luterańskiego kościoła. We wrześniu rada napisała o tym do Gdańska, Elbląga i mniejszych miast. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=67) Może to pomogło. Nowy kościół stanął w 1766 albo 1768 roku, źródła się różnią. [23](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Jeszcze w 1765 roku odlano w Gdańsku mały dzwon z napisem „Niech imię Pańskie będzie błogosławione”. Większy odlano w Szczecinku. Według jednego opisu w 1766 roku, według drugiego dopiero w 1797. [9](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [23](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2)
 
+26 maja 1767 roku dwadzieścia mniejszych miast podpisało w Gniewie wspólny akt. Obiecały poprzeć związek szlachty, która chciała przywrócić dawne prawa wyznań innych niż katolickie. W spisie pieczęci Biały Bór jest dziesiąty. Więcej o tym opowiada kronika [Człuchowa](https://adamzorib.github.io/czluchow/#pieczec1767). [271](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
+
 ### Ostatni starosta
 
 29 marca 1768 roku król Stanisław August pozwolił Weyherowi oddać starostwo generałowi Henrykowi Goltzowi i jego żonie Zofii. [21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm) Zofia była wcześniej żoną ojca Weyhera. [14](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783) Zostało więc w rodzinie. Na krótko. Cztery lata później Prusy zabrały całą okolicę w pierwszym rozbiorze. Goltz dostał czternaście tysięcy talarów odszkodowania. [14](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783)
@@ -1101,6 +1103,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 V 1747** — Pogrzeb pastora Proeleusa, po pięćdziesięciu trzech latach służby. [10](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=711)
 
 **19 IV 1765** — Wielki pożar. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269)
+
+**26 V 1767** — Biały Bór przystępuje w Gniewie do wspólnego aktu dwudziestu mniejszych miast. [271](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
 
 **29 III 1768** — Ostatni starosta, Henryk Goltz. [21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0013.htm)
 
@@ -2305,6 +2309,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 270. [Hildener Rundschau, 4 XI 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOUS3TAZT57JLOGJ5LBPUTTJGXNUWATE?issuepage=3) · DE  
    S. 3: bójka po koncercie orkiestry SA — Odczyt ze skanu · XII 2026
+
+271. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
+   akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
