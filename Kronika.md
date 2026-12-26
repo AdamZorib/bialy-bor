@@ -594,6 +594,10 @@ Jesienią 1911 roku duchowny Schlewe z Białego Boru wciąż dostawał listy z
 
 W grudniu 1911 roku elektrotechnik zakładał przewody w aptece w Białym Borze. Musiał odsunąć szafę. Za nią, w niszy w murze, leżało 700 marek. Oddał je. Dostał za to podobno pięć marek nagrody. Gazeta postawiła przy tej liczbie wykrzyknik. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) Kto i kiedy schował pieniądze, nie napisała.
 
+![„Einen überraschenden Fund”](assets/u_apteka1911.webp)
+
+Po polsku: zaskakujące znalezisko. Przy nagrodzie, pięciu markach, gazeta postawiła wykrzyknik. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1)
+
 ### Kartka od narzeczonej
 
 Na początku 1912 roku ktoś w nocy włamał się do hotelarza Schulza. Zabrał cenne rzeczy i pieniądze. Szukano go na próżno. Potem na podwórzu hotelarza znaleziono widokówkę. Narzeczona wysłała ją do mechanika, który pracował w mieście. Aresztowano go i przyznał się do kradzieży. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
@@ -604,13 +608,21 @@ W lutym tego samego roku związek weteranów chciał założyć oddział dla m�
 
 W kwietniu 1912 roku skarbnik miejski Sperber podarował ewangelikom ozdobną bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) Szesnaście lat wcześniej przewodniczący gimnastyków, też Sperber, pożyczał od mieszkańców pieniądze na halę do ćwiczeń. Czy to ten sam człowiek, nie wiemy.
 
+![„Ein prächtiges Kirchhofsportal”](assets/u_sperber1912.webp)
+
+Po polsku: wspaniała brama na cmentarz. Baldenburg to Biały Bór. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5)
+
 ### Szklarz na dachu
 
 W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszedł na dach swojego domu, żeby naprawić rynnę. Spadł i wkrótce umarł. Nie był to jego pierwszy wypadek. Kilka lat wcześniej wypadł z otworu w stodole prosto na żelazne widły do siana. Zęby wbiły mu się w pierś. Wtedy przeżył. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
 
 ### Rok w innych rękach
 
-Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [170](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeira z Poznania albo z prowincji poznańskiej. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. Von Gezierskiego uważała więc najpewniej za Polaka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [170](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeira z Poznania albo z prowincji poznańskiej. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. Von Gezierskiego uważała więc najpewniej za Polaka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+
+![„Besitzwechsel”](assets/u_wittfelde1913.webp)
+
+Po polsku: zmiana właściciela. Baldenburg to Biały Bór, Klein Wittfelde to Białka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
 
 ### Wielka wojna
 
@@ -1360,7 +1372,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 112: konie i zbroja prokuratora z Białego Boru; s. 118: „Baldenburg hoth dyß jor getzinset 3 1/2 mr … sundir ist wuste”. — Sprawdzono ze źródłem · XII 2026
 
 14. [Nachrichten über die Familie der Grafen und Freiherrn von der Goltz, 1885](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=783) · DE  
-   Heinrich von der Goltz, starosta od 29 III 1768, i 14 000 talarów odszkodowania po 1772 roku. — Odczyt ze skanu · XII 2026
+   Heinrich von der Goltz, starosta od 29 III 1768, i 14 000 talarów odszkodowania po 1772 roku. — Odczyt ze skanu · XII 2026
 
 15. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=67) · DE  
    S. 53, przyp. 34: po pożarze kościoła starosta Weiher sprzeciwia się odbudowie, list z 18 IX 1765 w archiwum toruńskim. — Opracowanie wtórne · odczyt XII 2026
@@ -1522,7 +1534,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 176–178: lot balonu „Phönix” 29 IX 1893, szczyt lotu 4000 m nad Białym Borem — Odczyt ze skanu · XII 2026
 
 68. [„Münchner neueste Nachrichten”, 12 VI 1909](https://www.digitale-sammlungen.de/de/view/bsb00130993?page=171) · DE  
-   upadłość tartaku Bütow & Grönke, długi ponad 200 000 marek — Odczyt ze skanu · XII 2026
+   upadłość tartaku Bütow & Grönke, długi ponad 200 000 marek — Odczyt ze skanu · XII 2026
 
 69. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) · DE  
    s. 494–495: pożar 19 IV 1765, kościół z 1871 r., ołtarz, organy, wsie parafii — Odczyt ze skanu · XII 2026
@@ -1669,7 +1681,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Pasewalk od 1978, Bosau 31 XII 1996, Salzhausen 27 IX 1997 (wóz strażacki), Łuck, Lwów, Biała Krynica 23 VI 2023. — Opracowanie wtórne · odczyt XII 2026
 
 117. [Urząd Miejski w Białym Borze, „Zagospodarowanie zabytkowej przestrzeni publicznej w centrum Białego Boru”](https://www.bialybor.com.pl/strona/zagospodarowanie-zabytkowej-przestrzeni-publicznej-w-centrum-bialego-boru) · PL  
-   Przebudowa rynku z fontanną: 5 546 313,39 zł, z tego 2 710 000 zł z Unii, 1 VI 2026 – 31 XII 2027, badania archeologiczne. — Sprawdzono ze źródłem · XII 2026
+   Przebudowa rynku z fontanną: 5 546 313,39 zł, z tego 2 710 000 zł z Unii, 1 VI 2026 – 31 XII 2027, badania archeologiczne. — Sprawdzono ze źródłem · XII 2026
 
 118. [ks. W. Parfianowicz, „Panachyda za ofiary wojny”, „Gość Koszalińsko-Kołobrzeski”, IX 2014](https://koszalin.gosc.pl/doc/2169410.Panachyda-za-ofiary-wojny) · PL  
    Odpust 20–21 IX 2014, ikona Matki Bożej Wygnańców, bp Włodzimierz Juszczak. — Opracowanie wtórne · odczyt XII 2026
@@ -1801,7 +1813,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 97: „Baldenburg – Białybór, Białembork, człuchowski”. — Odczyt ze skanu · XII 2026
 
 161. [„Szczeciński Dziennik Wojewódzki” 1949, nr 14 (1 IX 1949), ogłoszenie Okręgowego Urzędu Miar](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406159) · PL  
-   „9) Białybór dnia 5. 11. br. dla miasta Białybór i gminy Brzezie”; kara do 50 000 zł i areszt do 6 tygodni. — Odczyt ze skanu · XII 2026
+   „9) Białybór dnia 5. 11. br. dla miasta Białybór i gminy Brzezie”; kara do 50 000 zł i areszt do 6 tygodni. — Odczyt ze skanu · XII 2026
 
 162. [„Skrzydła i Motor”, 1949, nr 8: „Meldunki bojowe pułku «Warszawa»”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017189_1949_008) · PL  
    Wpis z 17 II 1945: polskie Jaki wysadzają pociąg z cysternami za Białym Borem i ostrzeliwują pociągi na stacji. — Odczyt ze skanu · XII 2026
