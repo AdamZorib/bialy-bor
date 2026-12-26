@@ -812,13 +812,19 @@ Gazeta podała dwie przyczyny. Po gotowaniu nie odlano wody, a między dobrymi 
 
 Ernst Schlewe był ewangelickim pastorem do 1915 roku. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) Mniej więcej od grudnia parafię prowadził zastępca, Becker. W lutym 1916 roku gazeta podała, że wybrano go na stałe. [353](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_046_169612/page/n6)
 
-Miasto wybrało też nowego burmistrza. Został nim Emil Penski, sekretarz miejski i policyjny z Solca Kujawskiego. Miał rządzić dwanaście lat. W październiku gazeta podała, że władze w Kwidzynie zatwierdziły wybór. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6) Pagel, wybrany w 1910 roku, był burmistrzem jeszcze w maju 1916 roku. Wybrano go wtedy na burmistrza Frankenhausen w Turyngii, ale odmówił. [354](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBRUDMJQYEI5Y64GBY6ACBCOVHWRY3BA?issuepage=7) Dlaczego potem odszedł z Białego Boru, nie wiemy.
+Miasto wybrało też nowego burmistrza. Został nim Emil Penski, sekretarz miejski i policyjny z Solca Kujawskiego. Miał rządzić dwanaście lat. W październiku gazeta podała, że władze w Kwidzynie zatwierdziły wybór. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6) W styczniu 1917 roku dostał drugie zajęcie. Został oskarżycielem przy miejscowym sądzie, w drobniejszych sprawach. [362](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_006_169965/page/n2) Pagel, wybrany w 1910 roku, był burmistrzem jeszcze w maju 1916 roku. Wybrano go wtedy na burmistrza Frankenhausen w Turyngii, ale odmówił. [354](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBRUDMJQYEI5Y64GBY6ACBCOVHWRY3BA?issuepage=7) Dlaczego potem odszedł z Białego Boru, nie wiemy.
 
 Latem 1916 roku zmienił właściciela majątek Ebersfelde. Leżał około siedmiu kilometrów na południe od miasta, niedaleko [Drzonowa](https://adamzorib.github.io/drzonowo/). [173](http://igrek.amzp.pl/TK25_2167) Należał do pani Siebenbürger. Karl Dahle z Charlottenburga, dziś dzielnicy Berlina, dał za niego 515 000 marek. Kupił około 2500 mórg, czyli ponad 600 hektarów, i gorzelnię. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_173_169809/page/n5)
 
 ### Krawcy w spółce
 
 W czasie pierwszej wojny światowej białoborscy krawcy założyli spółdzielnię. Statut uchwalono 7 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli krawiec Hermann Reetz i mistrz krawiecki August Raddatz. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Trzy tygodnie później taką samą spółkę założyli krawcy w [Debrznie](https://adamzorib.github.io/debrzno/#krawcy1916). [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Dlaczego akurat wtedy, rejestr nie mówi.
+
+### Sędzia w Chabarowsku
+
+W lipcu 1917 roku do gazety w Toruniu przyszła wiadomość z Białego Boru. Sędzia Strömer, porucznik rezerwy, zmarł w rosyjskiej niewoli. Było to w Chabarowsku, na wschodzie Syberii. 6 maja nie przeżył skutków operacji wyrostka. Miał 38 lat. [364](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6)
+
+To najpewniej Paul Strömer, syn sekretarza sądowego. Urodził się w Białym Borze 6 października 1878 roku, więc wiek się zgadza. W 1907 roku pracował w sądzie w rodzinnym mieście. [199](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63) Dwa tygodnie po pierwszej wiadomości ta sama gazeta wymieniła wśród poległych sędziego Paula Strömera z Brodnicy. [363](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_171_170158/page/n2) Możliwe, że przed wojną był tam sędzią.
 
 ### Dzwon, złoto i mięso
 
@@ -1415,6 +1421,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 VII 1916** — Krawcy zakładają spółdzielnię. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17)
 
 **X 1916** — Gazeta: Emil Penski zatwierdzony na burmistrza. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6)
+
+**6 V 1917** — Sędzia Strömer umiera w niewoli w Chabarowsku. [364](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6)
 
 **III 1918** — Policjant skazany za kradzież miejskich pieniędzy. [293](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
 
@@ -2842,6 +2850,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 361. [Głos Pomorza, 4 XI 1981, nr 220](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3623) · PL  
    S. 5: reportaż Mirosława Kroma z zakładu wikliniarskiego w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+362. [„Die Presse”, Toruń, nr 6, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_006_169965/page/n2) · DE  
+   Penski zostaje oskarżycielem przy sądzie w Białym Borze. — Odczyt ze skanu · XII 2026
+
+363. [„Die Presse”, Toruń, nr 171, VII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_171_170158/page/n2) · DE  
+   Wiadomości z 24 lipca: Paul Strömer z Brodnicy na liście poległych. — Odczyt ze skanu · XII 2026
+
+364. [„Die Presse”, Toruń, nr 159, VII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6) · DE  
+   Wiadomość z Białego Boru z 7 lipca: śmierć sędziego Strömera w niewoli. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
