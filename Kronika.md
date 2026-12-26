@@ -804,6 +804,14 @@ Po polsku: zatrucie smardzami. Wiadomość z Białego Boru z 23 maja. [241](ht
 
 Gazeta podała dwie przyczyny. Po gotowaniu nie odlano wody, a między dobrymi grzybami były pewnie zepsute. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2) Jest jeszcze jedna możliwość. Smardza łatwo pomylić z trującą piestrzenicą. Są podobne i rosną w tych samych miesiącach. Trucizna z piestrzenicy przechodzi przy gotowaniu do wody. [242](https://journals.ur.edu.pl/ep/article/view/8119) Co naprawdę było w garnku, nie wiemy.
 
+### Nowy pastor i nowy burmistrz
+
+Ernst Schlewe był ewangelickim pastorem do 1915 roku. [286](https://poewangelicku.pl/przewodnik/dziedzictwo/bialy-bor.html) Mniej więcej od grudnia parafię prowadził zastępca, Becker. W lutym 1916 roku gazeta podała, że wybrano go na stałe. [353](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_046_169612/page/n6)
+
+Miasto wybrało też nowego burmistrza. Został nim Emil Penski, sekretarz miejski i policyjny z Solca Kujawskiego. Miał rządzić dwanaście lat. W październiku gazeta podała, że władze w Kwidzynie zatwierdziły wybór. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6) Pagel, wybrany w 1910 roku, był burmistrzem jeszcze w maju 1916 roku. Wybrano go wtedy na burmistrza Frankenhausen w Turyngii, ale odmówił. [354](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBRUDMJQYEI5Y64GBY6ACBCOVHWRY3BA?issuepage=7) Dlaczego potem odszedł z Białego Boru, nie wiemy.
+
+Latem 1916 roku zmienił właściciela majątek Ebersfelde. Leżał około siedmiu kilometrów na południe od miasta, niedaleko [Drzonowa](https://adamzorib.github.io/drzonowo/). [173](http://igrek.amzp.pl/TK25_2167) Należał do pani Siebenbürger. Karl Dahle z Charlottenburga, dziś dzielnicy Berlina, dał za niego 515 000 marek. Kupił około 2500 mórg, czyli ponad 600 hektarów, i gorzelnię. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_173_169809/page/n5)
+
 ### Krawcy w spółce
 
 W czasie pierwszej wojny światowej białoborscy krawcy założyli spółdzielnię. Statut uchwalono 7 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli krawiec Hermann Reetz i mistrz krawiecki August Raddatz. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Trzy tygodnie później taką samą spółkę założyli krawcy w [Debrznie](https://adamzorib.github.io/debrzno/#krawcy1916). [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Dlaczego akurat wtedy, rejestr nie mówi.
@@ -1001,6 +1009,14 @@ W 1947 roku państwo spisywało niemieckie zakłady do przejęcia. W Białym 
 ![Fabryka beczek](assets/beczki1947.webp)
 
 Zakłady do przejęcia. Przy numerze 4588 jeszcze dwie nazwy: „Baldenburg / Białybór”. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086)
+
+### Dams, czyli Dahms
+
+Fabryka beczek należała według wykazu do „Damsa”. [351](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) To najpewniej Hermann Dahms, który w książce telefonicznej z 1942 roku ma fabrykę beczek przy Bahnhofstraße. Osobny warsztat miał bednarz Wilhelm Dahms. [352](https://archive.org/details/rtb-1-aach-berlichingen/page/n416/mode/1up) Mistrz bednarski Hermann Dahms był w mieście już w 1891 roku. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to ten sam człowiek, nie wiemy.
+
+Młyn należał do Heleny i Paula „Lichtfusów”. [350](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku Paul Lichtfuß miał młyn miejski przy Märkerstraße. [352](https://archive.org/details/rtb-1-aach-berlichingen/page/n416/mode/1up) Sześćdziesiąt lat wcześniej młynarz Lichtfuß prosił o pieniądze na most przy młynie. [69](https://www.digitale-sammlungen.de/de/view/bsb11480785?page=519) To najpewniej ta sama rodzina.
+
+Dwie fabryki cegły z piasku i wapna zapisano bez właścicieli. [350](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Jedną miał najpewniej Paul Moßner, bo w 1942 roku taka firma w książce jest tylko jego. Bez nazwisk są też dwa tartaki. [349](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) W książce z 1942 roku tartak ma jeszcze Otto Bülow, choć jego firmę odziedziczyli już w 1941 roku Fritz i Hans Bülowowie. [352](https://archive.org/details/rtb-1-aach-berlichingen/page/n416/mode/1up) [323](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OFQ2CCS2RIYXCSLGHZ7ZRE56WKHNW2SK?issuepage=21) Stacje benzynowe należały do Ottona Zisemera, Emila Eismanna i Kurta Ziegelskiego. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [351](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 ### Osiemdziesiąt osiem rodzin
 
@@ -1376,7 +1392,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1915** — Rodzina rektora Brauna zatruwa się grzybami. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
 
+**II 1916** — Gazeta: Becker wybrany na pastora. [353](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_046_169612/page/n6)
+
 **7 VII 1916** — Krawcy zakładają spółdzielnię. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17)
+
+**X 1916** — Gazeta: Emil Penski zatwierdzony na burmistrza. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6)
 
 **III 1918** — Policjant skazany za kradzież miejskich pieniędzy. [293](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
 
@@ -1417,6 +1437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VII 1946** — Rada powiatowa uważa, że miasto jest za małe na miasto. [104](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 **16 XII 1946** — Urzędowa nazwa: Biały Bór. [128](https://eli.gov.pl/api/acts/MP/1946/262/text/O/M19460262.pdf)
+
+**III 1947** — Młyn Lichtfußów i fabryka beczek Dahmsa na wykazach przedsiębiorstw, które przejmuje państwo. [350](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [351](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 **14 IX 1947** — Osiemdziesiąt osiem rodzin ukraińskich, osiemdziesiąt jeden polskich. [105](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -2757,6 +2779,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 348. [„Dziennik Bałtycki”, dodatek człuchowski, 13 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
    Studniówka w Białym Borze w scenerii znad Morza Czarnego. — Tekst rozpoznany maszynowo · XII 2026
+
+349. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1100 i 1101: dwa tartaki, Baldenburg, w zarządzie Lasów Państwowych. — Odczyt ze skanu · XII 2026
+
+350. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4146: młyn, Helena i Paul Lichtfus; s. 123, nr 3014 i 3015: „Kalkziegelei Białybór”, bez właścicieli. — Odczyt ze skanu · XII 2026
+
+351. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: termin 30 dni; s. 176, nr 4588: fabryka beczek, Dams; s. 185, nr 4797–4799: stacje benzynowe Zisemera, Eismanna i Ziegelskiego. — Odczyt ze skanu · XII 2026
+
+352. [Reichs-Telefonbuch 1942, t. 1 (Aach–Berlichingen)](https://archive.org/details/rtb-1-aach-berlichingen/page/n416/mode/1up) · DE  
+   S. 209, centrala Baldenburg: Bülow, Dahms, Lichtfuß, Moßner. — Odczyt ze skanu · XII 2026
+
+353. [„Die Presse”, Toruń, nr 46, II 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_046_169612/page/n6) · DE  
+   Wiadomość z Białego Boru z 20 lutego: wybór pastora Beckera, który od około dwóch miesięcy zastępował tu pastora. „Lic. D.” przed nazwiskiem to tytuły naukowe. — Odczyt ze skanu · XII 2026
+
+354. [General-Anzeiger für Halle und die Provinz Sachsen, 23 V 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBRUDMJQYEI5Y64GBY6ACBCOVHWRY3BA?issuepage=7) · DE  
+   S. 7: burmistrz Pagel z Białego Boru nie przyjął wyboru na burmistrza Frankenhausen. — Tekst rozpoznany maszynowo · XII 2026
+
+355. [„Die Presse”, Toruń, nr 239, 11 X 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6) · DE  
+   Kronika miejscowa z datą 10 października: zatwierdzono wybór Emila Penskiego na burmistrza. — Odczyt ze skanu · XII 2026
+
+356. [„Die Presse”, Toruń, nr 173, VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_173_169809/page/n5) · DE  
+   Wiadomość ze Złotowa z 23 lipca: sprzedaż dóbr Ebersfelde koło Białego Boru. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
