@@ -384,6 +384,10 @@ Wiosną 1848 roku w Berlinie była rewolucja. Król obiecał konstytucję. W 
 
 Był nim klub konstytucyjny z Białego Boru. Odpowiedział szlachcie listem otwartym. Wydrukowała go w czerwcu gazeta aż z Wesel nad Renem. Klub zaczął od drwiny: „Do wysoko urodzonych i szlachetnych krzyżowców”. A potem: „Prowokujecie wojnę domową!” [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=2) Przypomniał czasy, gdy mieszczanom ze strachu biło serce, kiedy do miasta przyjeżdżał pan radca. Szlachta mówi teraz ładnie o ludzie, ale to tylko przynęta na haczyku. „Tym razem jeszcze nie bierzemy”, odpisał klub. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CJBN47GWDKYK4ZFLA6MTTYJ2ZXPRP5OU?issuepage=3) Dokończenie wyszło trzy dni później. Klub był za królem, ale z konstytucją. Bez ludzi z berlińskich barykad, pisał, nie byłoby obiecanych wolności. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2)
 
+![Zakończenie listu](assets/u_klub1848_148.webp)
+
+„Otwarty list klubu konstytucyjnego w Baldenburgu. Dokończenie”. Tak zaczyna się druga część listu w gazecie z Wesel z 24 czerwca 1848 roku. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2)
+
 W lipcu klub napisał do parlamentu. Rząd zaczął już pod Drezdenkiem budować wielką kolej na wschód. O jej trasie, pisał klub, powinni zdecydować posłowie, a nie sam rząd. Podpisali się też magistrat, radni oraz czterdziestu obywateli i właścicieli dóbr z okolicy. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5HQRVVXALW2UOA4WLKWUVCGTPXR2CX2P?issuepage=7) Pierwszy pociąg przyjechał tu dopiero trzydzieści lat później, inną linią. Nazwisk członków klubu nie znamy.
 
 ### Święci bez ubrań
@@ -2505,7 +2509,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 3: dalszy ciąg listu klubu; zakończenie wyszło w następnym numerze — Odczyt ze skanu · XII 2026
 
 257. [Der Volksfreund, 24 VI 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAHZQDVMXRUSAPDQL4CUVSBXFMGZHIYX?issuepage=2) · DE  
-   S. 2: zakończenie listu klubu, bez nazwisk — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: zakończenie listu klubu, bez nazwisk — Odczyt ze skanu · XII 2026
 
 258. [Berlinische Nachrichten, 16 VII 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5HQRVVXALW2UOA4WLKWUVCGTPXR2CX2P?issuepage=7) · DE  
    S. 7: pismo z 9 lipca do parlamentu w sprawie trasy kolei na wschód — Odczyt ze skanu · XII 2026
