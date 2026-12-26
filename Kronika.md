@@ -2596,7 +2596,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 298. [Der Staatszionist, 2 VI 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U3OLFTJJ2RL4KOPITES3RJUUGWIRSYC?issuepage=8) · DE  
    S. 8: zebranie w synagodze w Bobolicach 12 maja 1935 roku. Wśród gości byli ludzie z Białego Boru. — Odczyt ze skanu · XII 2026
 
-299. [Informationsblätter, pismo niemieckich organizacji żydowskich, VIII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+299. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile. Baldenburg jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
 
 300. [Bochumer Anzeiger, 13 VII 1944](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2Y7CAQENEIY433L2GP62QIOAV3ED2AS?issuepage=3) · DE  
