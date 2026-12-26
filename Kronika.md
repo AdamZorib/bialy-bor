@@ -596,6 +596,26 @@ W szkole miejskiej działała kasa oszczędności, do której dzieci wpłacały
 
 Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. Łóżko kosztowało markę i dwadzieścia fenigów. „Las z dwóch stron dochodzi do miasta”, zachęcał. Można też było wynająć letnie mieszkanie w lesie. Gdzie? W dawnym foluszu. [75](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) Najpewniej w tym samym, który w 1815 roku udawał Paryż. [29](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Miasto miało już wtedy własną gazetę, „Baldenburger Anzeiger”. Wychodziła od 1902 roku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
+### Nowy burmistrz i nowy rektor
+
+Na początku 1910 roku miasto szukało burmistrza. Dawało 2100 marek rocznie i jeszcze 800 na biuro, tyle samo co dawniej. Podania przyjmowano do 31 stycznia. [243](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_009_165034/page/n6) W kwietniu rada jednogłośnie wybrała Pagela z Białogardu. Pracował tam w sądzie jako oskarżyciel w drobniejszych sprawach. [244](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) W czerwcu dostał takie samo zajęcie przy sądzie w Białym Borze, obok urzędu burmistrza. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n6)
+
+Zmienił się też kierownik szkoły, czyli rektor. Od 1 kwietnia miał nim być Moslehner, do tej pory nauczyciel w seminarium w Toruniu. [246](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_073_165098/page/n1) Jak długo został, nie wiemy. W 1915 roku rektorem był już Braun. [238](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_121_169003/page/n2)
+
+### Prąd z Białogardu
+
+W listopadzie 1910 roku dyrektor elektrowni w Białogardzie opowiadał w mieście, do czego przydaje się prąd. Dużą elektrownię dopiero budowano. [247](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_274_165422/page/n5) W grudniu rada miejska postanowiła przyłączyć do niej miasto. Wszyscy głosowali za. Sieć na ulicach miasto postanowiło zbudować samo. [248](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_287_165445/page/n5) Rok później elektrotechnik zakładał już przewody w aptece. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) Kiedy w mieście zapaliły się pierwsze elektryczne lampy, nie wiemy.
+
+![„Einstimmig”](assets/u_prad1910.webp)
+
+Po polsku: jednogłośnie. Uchwała rady o prądzie, wiadomość z 5 grudnia. [248](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_287_165445/page/n5)
+
+### Piąty radny odpada
+
+Pod koniec grudnia 1910 roku rada miejska sprawdzała, czy nowych radnych wybrano zgodnie z prawem. Uznała wybór Dittmanna, Kasiskego, Rothenberga i Lefevre’a. Wybór Westphala unieważniła. W każdej grupie wyborców połowa wybranych musiała mieć własny dom. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5) Westphal najpewniej domu nie miał. Tego dnia rada poprosiła też magistrat o wyższe pensje dla niższych urzędników. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5)
+
+Imion radnych gazeta nie podała. Podobne nazwisko, Lefèvre, nosił kupiec, którego żona w 1881 roku dostała kamieniem w głowę. [35](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=156) [34](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292) Czy to ta sama rodzina, nie wiemy.
+
 ### Listy z pogróżkami
 
 Jesienią 1911 roku duchowny Schlewe z Białego Boru wciąż dostawał listy z pogróżkami. Gazeta napisała, że były wyjątkowo podłe. Kto je pisał, na razie nie udało się ustalić. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1) Gazeta nie podała też, czego chciał ich autor.
@@ -1070,6 +1090,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1907** — Rektor szkoły skazany za pieniądze ze szkolnej kasy oszczędności. [203](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
 
+**IV 1910** — Rada jednogłośnie wybiera burmistrza Pagela. [244](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1)
+
+**XII 1910** — Rada postanawia przyłączyć miasto do elektrowni w Białogardzie. [248](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_287_165445/page/n5)
+
+**XII 1910** — Rada unieważnia wybór radnego Westphala. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5)
+
 **XI 1911** — Listy z pogróżkami do duchownego Schlewego. [232](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_262_166424/page/n1)
 
 **XII 1911** — Elektrotechnik znajduje 700 marek w ścianie apteki. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1)
@@ -1235,6 +1261,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Fritz Römer** — nauczyciel i botanik, 1905 rok
 
 **Waldemar Schultz** — burmistrz od lutego 1906 roku
+
+**Pagel** — burmistrz wybrany w kwietniu 1910 roku
 
 **Georg Maercker** — generał, urodzony w mieście
 
@@ -2091,6 +2119,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 242. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 1: Baldenburg, oba wyznania („par.”), sześć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+243. [„Die Presse”, Toruń, nr 9, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_009_165034/page/n6) · DE  
+   Wiadomość z Białego Boru z 6 stycznia: wolne miejsce burmistrza — Odczyt ze skanu · XII 2026
+
+244. [„Die Presse”, Toruń, nr 89, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) · DE  
+   Wiadomość z Białego Boru z 13 kwietnia: wybór burmistrza Pagela — Odczyt ze skanu · XII 2026
+
+245. [„Die Presse”, Toruń, nr 140, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n6) · DE  
+   Wiadomości sądowe z 17 czerwca: Pagel oskarżycielem w Białym Borze — Odczyt ze skanu · XII 2026
+
+246. [„Die Presse”, Toruń, nr 73, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_073_165098/page/n1) · DE  
+   Wiadomość z Białego Boru z 28 marca: nowy rektor Moslehner — Odczyt ze skanu · XII 2026
+
+247. [„Die Presse”, Toruń, nr 274, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_274_165422/page/n5) · DE  
+   Wiadomość z Białego Boru z 17 listopada: odczyt dyrektora elektrowni w Białogardzie — Odczyt ze skanu · XII 2026
+
+248. [„Die Presse”, Toruń, nr 287, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_287_165445/page/n5) · DE  
+   Wiadomość z Białego Boru z 5 grudnia: rada uchwala przyłączenie do elektrowni w Białogardzie — Odczyt ze skanu · XII 2026
+
+249. [„Die Presse”, Toruń, nr 303, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_303_165484/page/n5) · DE  
+   Wiadomość z Białego Boru z 22 grudnia: wybór czterech radnych uznany, Westphala unieważniony — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
