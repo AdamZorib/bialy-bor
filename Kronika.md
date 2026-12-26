@@ -448,7 +448,7 @@ Zwolnić jej nie chciał, bo potrzebował opieki. Poskarżył się najwyższej w
 
 ### Dworzec w polu
 
-W 1862 roku planowano kolej z Białogardu przez Biały Bór aż do Tczewa. [91](https://www.digitale-sammlungen.de/de/view/bsb10934031?page=815) Nie powstała. 1 października 1878 roku ruszyły za to pociągi ze Szczecinka do Słupska. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Tory ominęły miasto. Dworzec stoi półtora kilometra od rynku. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+W 1862 roku planowano kolej z Białogardu przez Biały Bór aż do Tczewa. [91](https://www.digitale-sammlungen.de/de/view/bsb10934031?page=815) W maju 1865 roku prosili o nią posłów jeszcze kupcy z Kołobrzegu. Chcieli też odnogi z Białego Boru do Słupska. [272](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBJDLFPDBXNF6FDDX4NV3LYEZLJQGOQB?issuepage=2) Linia do Tczewa nie powstała. 1 października 1878 roku ruszyły za to pociągi ze Szczecinka do Słupska. [85](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Tory ominęły miasto. Dworzec stoi półtora kilometra od rynku. [76](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
 
 ### Trąbka o dziewiątej
 
@@ -491,6 +491,10 @@ Jezioro Bielsko w wykazie towarzystwa rybackiego. Właściciele, głębokość 
 Struga płynęła przez Cieszęcino, Łobez i Bielsko. Za każdym jeziorem poruszała młyn: najpierw folusz, potem młyn miejski, na końcu młyn za Bielskiem. Ten ostatni miał już turbinę. W mieście były wtedy dwie farbiarnie i jedna garbarnia. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
 Jesienią 1892 roku gazeta podała, że Witt z Białego Boru, czeladnik bednarza, dostał medal za ratowanie życia. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n4) Kogo uratował i gdzie, nie wiemy.
+
+### Bednarz i robotnik
+
+Wiosną 1891 roku w Człuchowie powstał sąd do sporów o nowe renty dla starych i niezdolnych do pracy robotników. Ławników wybrano z dwóch stron. Pierwszy na liście pracodawców był mistrz bednarski Hermann Dahms z Białego Boru. Pierwszy na liście ubezpieczonych był Carl Bollmann, robotnik, też stąd. [273](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 ### Cztery tysiące metrów nad miastem
 
@@ -700,6 +704,12 @@ Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/
 
 Po polsku: zmiana właściciela. Baldenburg to Biały Bór, Klein Wittfelde to Białka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
 
+### Osiem kilometrów po kamieniach
+
+Casimirshof leżał osiem kilometrów od Białego Boru, już w powiecie bobolickim. Mieszkało tam 270 osób. Zboże i ziemniaki wozili na tutejszy dworzec. Jesienią 1912 roku ktoś opisał w berlińskiej gazecie, jak wygląda ta droga: góry, doły z wodą i kawałki kamieni. Trzy konie ciągnęły najwyżej 25 cetnarów, czyli tonę i ćwierć. Zimą, po śniegu, prawie nikt nie jeździł. Krótsza droga, nazywana kościelną, była tak wąska, że dwa wozy nie mogły się minąć. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2VWXPWQ7U3VQC62KGPHWFZBHNEUBR3RQ?issuepage=5)
+
+Właściciel tamtejszego majątku woził plony do pociągu całymi tygodniami. Kilka razy prosił landraturę o pomoc, ale nic nie wskórał. Autor listu pisał, że właściciel może w końcu sprzedać ziemię Polakowi. Takie sprzedaże nazwał godnymi ubolewania. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2VWXPWQ7U3VQC62KGPHWFZBHNEUBR3RQ?issuepage=5) Czy drogę naprawiono, nie wiemy.
+
 ### Szklarz na dachu
 
 W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszedł na dach swojego domu, żeby naprawić rynnę. Spadł i wkrótce umarł. Nie był to jego pierwszy wypadek. Kilka lat wcześniej wypadł z otworu w stodole prosto na żelazne widły do siana. Zęby wbiły mu się w pierś. Wtedy przeżył. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
@@ -799,6 +809,10 @@ W 1934 roku przy głównej drodze, najpewniej pod miastem, zbudowano betonowy 
 W 1985 roku gazeta pisała turystom, że w samym mieście wciąż stoją „domy-bunkry o grubych, betonowych ścianach zbrojonych stalą”. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3515)
 
 Dziś w południowo-zachodniej części miasta jest Szlak Zapomnianych Fortyfikacji. Ma niecałe trzy kilometry. Po drodze jest siedem schronów i ślady okopów. [185](https://bip.bialybor.com.pl/dokumenty/15201)
+
+### Samochód na zmianę
+
+W styczniu 1939 roku gazeta podała, że Bülow, szef zakładu w Białym Borze, kupił „KdF-Wagen”, czyli auto, które obiecywali Niemcom naziści. Jego pracownicy mieli nim na zmianę jeździć na wycieczki. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ETB7I6KSNZGWSGETBPA5O5QENPKDQYE?issuepage=14) Prasą kierowała wtedy władza i takie wiadomości miały ją chwalić. Takie auto spłacało się z góry, kupując co tydzień znaczki. Nikt z oszczędzających nie dostał swojego samochodu. [275](https://de.wikipedia.org/wiki/KdF-Wagen)
 
 ### Żydzi z Białego Boru
 
@@ -1140,6 +1154,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1891** — Wykaz jezior. Raków już nie ma. [187](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
+**V 1891** — Bednarz Dahms i robotnik Bollmann ławnikami w sądzie do spraw rent. [273](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
+
 **29 IX 1893** — Balon „Phönix” nad miastem. [67](https://www.digitale-sammlungen.de/de/view/bsb12023256?page=203)
 
 **26 VIII 1895** — Pogrzeb kanoniera. [206](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_201_257494/page/n1)
@@ -1197,6 +1213,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1912** — Widokówka od narzeczonej zdradza złodzieja. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
 
 **IV 1912** — Skarbnik Sperber daje bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5)
+
+**X 1912** — List do gazety o złej drodze z Casimirshof na dworzec. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2VWXPWQ7U3VQC62KGPHWFZBHNEUBR3RQ?issuepage=5)
 
 **21 IV 1913** — Szklarz Lewinsky ginie, naprawiając rynnę. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
 
@@ -2312,6 +2330,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 271. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
    akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
+
+272. [Staatsbürger-Zeitung, 25 V 1865](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBJDLFPDBXNF6FDDX4NV3LYEZLJQGOQB?issuepage=2) · DE  
+   S. 2: prośba kupców z Kołobrzegu w sprawie kolei. — Odczyt ze skanu · XII 2026
+
+273. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu rozjemczego w Człuchowie, wśród nich Dahms i Bollmann z Białego Boru. — Odczyt ze skanu · XII 2026
+
+274. [Berliner Neueste Nachrichten, 30 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2VWXPWQ7U3VQC62KGPHWFZBHNEUBR3RQ?issuepage=5) · DE  
+   S. 5: list w sprawie drogi z Casimirshof do Białego Boru. — Odczyt ze skanu · XII 2026
+
+275. [Wikipedia niemiecka, hasło „KdF-Wagen”](https://de.wikipedia.org/wiki/KdF-Wagen) · DE  
+   Jak spłacano auto znaczkami i dlaczego nikt z oszczędzających go nie dostał. — Opracowanie wtórne · odczyt XII 2026
+
+276. [Aachener Anzeiger, 21 I 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ETB7I6KSNZGWSGETBPA5O5QENPKDQYE?issuepage=14) · DE  
+   S. 14: samochód dla pracowników Bülowa. Prasa kierowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
