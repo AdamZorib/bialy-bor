@@ -476,7 +476,7 @@ Niektóre dzieci miały do szkoły w Białym Borze sześć albo siedem kilometr
 
 Radni Białego Boru nie chcieli budować rzeźni. Na początku marca 1897 roku urząd w Kwidzynie kazał więc wszystkim rzeźnikom w mieście pokazać pozwolenia. Nie miał go ani jeden. Wielu zabijało zwierzęta w stodole albo w oborze. [211](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n4) Potem wszyscy rzeźnicy z miasta stanęli za to przed sądem. Dwóch uniewinniono. Ośmiu dostało po jednej marce kary albo dzień aresztu. Odwołali się i 8 października 1897 roku przegrali. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_239_264763/page/n2) Dopiero 20 stycznia 1898 roku, w obecności starosty, uchwalono budowę. Potem poszło o pensję dozorcy rzeźni. Radni chcieli ustalić ją raz na zawsze, inaczej rzeźni miało nie być. Urząd się nie zgodził i kazał zaczynać budowę. Radni postanowili go pozwać. Z Kwidzyna przyszedł telegram: przyjedzie radca i naradzi się z miastem, zanim urząd użyje przymusu. Po długiej i gorącej dyskusji radni w końcu się zgodzili. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
 
-W maju 1897 roku poszło też o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy.
+W maju 1897 roku poszło też o szkołę. Była przepełniona i Kwidzyn żądał siódmej klasy i siódmego nauczyciela. Radni raz już odmówili. Teraz przyszedł nowy nakaz: klasa ma powstać, choćby pod przymusem, a zanim stanie budynek, trzeba wynająć izbę. Radni nie chcieli o tym słyszeć. Postanowili pozwać urząd. [212](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_118_264487/page/n4) Jak się to skończyło, nie wiemy. W wykazie szkół z listopada 1900 roku miasto ma nadal sześć posad nauczycieli. [242](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 Związek gimnastyków postawił w mieście halę do ćwiczeń, chociaż nie miał ani grosza. Hala kosztowała ponad trzy tysiące marek. Przewodniczący Sperber pożyczył od mieszkańców połowę, a resztę wzięto pod zastaw. 11 października 1896 roku przyjechali na otwarcie gimnastycy z Bobolic i Szczecinka. Był pochód przez miasto, występ i taniec. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_243_257806/page/n4) Potem związek chciał dostać osobowość prawną, czyli móc mieć własny majątek. Tym razem odmówił urząd w Kwidzynie. Zarząd napisał więc do samego cesarza. Też przyszła odmowa. [214](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_293_264834/page/n4)
 
@@ -2088,6 +2088,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 241. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
    S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 5 w Baldenburg — Odczyt ze skanu · XII 2026
+
+242. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 1: Baldenburg, oba wyznania („par.”), sześć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
