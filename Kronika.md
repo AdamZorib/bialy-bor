@@ -1128,6 +1128,20 @@ Półtora kilometra od rynku. Zdjęcie: Tomasz Sienicki, CC BY 3.0, Wikimedia Co
 
 W grudniu 1972 roku postanowiono, że miasto i okoliczne wsie będą miały wspólną radę i wspólny urząd. Gazeta policzyła wtedy, że w miasteczku mieszka prawie dwa tysiące ludzi, o czterystu więcej niż dwanaście lat wcześniej. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72421)
 
+### Koń w przyczepie, nawóz w wagonie
+
+W marcu 1972 roku gazeta opisała kontrolę samochodów pod Bobolicami. Patrol zatrzymał błękitnego forda z Belgii z elegancką przyczepą. Nie była kempingowa, jechał w niej koń kupiony w Białym Borze. [357](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545)
+
+Stado Ogierów miało też nawóz, na którym rosną pieczarki. W grudniu 1972 roku gazeta ogłosiła, że od nowego roku dostaną go hodowcy z województwa. [358](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72424) Było ich tam czterech. W październiku 1973 roku skarżyli się, że wolno im brać tylko z wysypiska przy torach, razem ze śmieciami, a świeży nawóz jedzie pod Łódź. Dziennikarz pojechał do dyrektora z inspektorem spółdzielni ogrodniczych, które skupowały pieczarki. „Nie mogę, teraz mamy załadować wagon dla Łodzi”, usłyszeli. Gazeta stanęła po stronie hodowców. Dlaczego stado wolało Łódź, nie wyjaśniła. [359](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
+
+### Ręce wikliniarek
+
+We wrześniu 1973 roku gazeta pisała, że zakład wikliniarski w Białym Borze plecie koszyki dla psów według włoskich i francuskich wzorów. Szły za granicę, a nazywano je tu „psiakami”. [360](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72776)
+
+Jesienią 1981 roku dziennikarz zajrzał do tego zakładu. Pleciono tam kołyski, kosze i tace. Pracowały tam prawie same kobiety. Jedna, jeszcze młoda, pokazała mu popękane dłonie, pełne małych ran. W rękawicach pleść się nie dało. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3623)
+
+Niektóre dojeżdżały z daleka, jedna aż 60 kilometrów. Chciały czasem przenocować w zakładzie, kiedy pracowały do późna. Kierownik się nie zgodził. Mówił o przepisach bezpieczeństwa i o tym, że pokoje są zajęte. Kobiety odpowiadały, że zwykle stoją puste. Prosiły, żeby nie podawać ich nazwisk, bo „w Białym Borze takie wieści roznoszą się szybko i szkodzą”. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3623)
+
 ### Pod pawilonami od świtu
 
 W październiku 1982 roku reporterka stanęła na rynku w tłumie. Ludzie czekali, aż coś wreszcie „rzucą”. „Kto to widział, żeby zmuszać człowieka do stania w kolejce od świtu do popołudnia, i to na darmo”, usłyszała. W piątek o 12.10 sklep mięsny był zamknięty. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3678)
@@ -1454,7 +1468,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **lato 1968** — Czterdzieści pięć dni „Pana Wołodyjowskiego”. [122](https://archive.org/details/film-1968-10-20-nr-42)
 
+**23 III 1972** — Gazeta o Belgu, który wiezie konia z Białego Boru. [357](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545)
+
 **XII 1972** — Zapada decyzja: miasto i wsie będą miały wspólną radę i urząd. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72421)
+
+**25 X 1973** — Gazeta: hodowcy pieczarek skarżą się na Stado Ogierów. [359](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
+
+**4 XI 1981** — Reportaż z zakładu wikliniarskiego. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3623)
 
 **lato 1983** — Maraton tańca i film, który trafił do Paryża. [168](https://archive.org/details/film-1986-12-07-nr-49) [169](https://archives.cinemadureel.org/?p=9058)
 
@@ -2807,6 +2827,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 356. [„Die Presse”, Toruń, nr 173, VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_173_169809/page/n5) · DE  
    Wiadomość ze Złotowa z 23 lipca: sprzedaż dóbr Ebersfelde koło Białego Boru. — Odczyt ze skanu · XII 2026
+
+357. [Głos Koszaliński, 23 III 1972, nr 83 (6204)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) · PL  
+   S. 4: kontrola pojazdów na drogach koło Bobolic, Belg z koniem kupionym w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+358. [Głos Koszaliński, 13 XII 1972, nr 348 (6469)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72424) · PL  
+   S. 4: „Będą pieczarki”, ustalenia w sprawie nawozu końskiego z Białego Boru. — Tekst rozpoznany maszynowo · XII 2026
+
+359. [Głos Koszaliński, 25 X 1973, nr 298 (6785)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404) · PL  
+   S. 4: skargi hodowców pieczarek na Państwowe Stado Ogierów i rozmowa z dyrektorem. — Tekst rozpoznany maszynowo · XII 2026
+
+360. [Głos Koszaliński, 27 IX 1973, nr 270 (6757)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72776) · PL  
+   S. 6: „Dla psiej arystokracji”, koszyki z Zakładu Wikliniarskiego w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
+
+361. [Głos Pomorza, 4 XI 1981, nr 220](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3623) · PL  
+   S. 5: reportaż Mirosława Kroma z zakładu wikliniarskiego w Białym Borze. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
