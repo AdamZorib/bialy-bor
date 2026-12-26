@@ -514,9 +514,17 @@ W sierpniu 1898 roku w Białym Borze zachorowało na odrę ponad 260 uczniów
 
 Jesienią 1898 roku w Białym Borze od dawna mówiono, że listy przychodzą naruszone. Ktoś doniósł o tym dyrekcji poczty w Bydgoszczy. Przyjechał inspektor i przesłuchał pracowników poczty i mieszkańców. Zebrał tyle dowodów przeciw kierownikowi poczty Wegnerowi, że ten sam zrezygnował. Zwolniono też listonosza Kanthacka młodszego, za różne przewinienia w służbie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) Co dokładnie zrobili, gazeta nie napisała.
 
+### Sto książek dla rzemieślników
+
+Latem 1899 roku towarzystwo rzemieślników z Białego Boru zapisało się do towarzystwa, które szerzyło oświatę wśród zwykłych ludzi. Dostało od niego sto książek. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) Podobne towarzystwo w [Człuchowie](https://adamzorib.github.io/czluchow/) miało kilka miesięcy później sto sześćdziesiąt tytułów. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_007_260106/page/n1)
+
+### Strzały w mieszkaniu krawca
+
+W niedzielę 3 grudnia 1899 roku po południu policja w Białym Borze dostała wiadomość. Jeden z krawców, znany z picia, strzelał w swoim mieszkaniu z rewolweru. Groził, że zabije każdego, kto spróbuje go powstrzymać. Burmistrz Hartmann wysłał policjanta Glashagena. Ten podszedł do sprawy tak zręcznie, że krawca udało się zaprowadzić do aresztu. O rannych gazeta nie pisze. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531/page/n2)
+
 ### Drugi raz
 
-W marcu 1900 roku w *Konitz*, czyli Chojnicach, zamordowano gimnazjalistę. Winnego nie znaleziono. Po okolicy rozeszła się plotka, że to mord rytualny dokonany przez Żydów. To było kłamstwo. Miało jednak skutki także w Białym Borze. Na początku kwietnia wybito szyby synagogi i okna wystawowe Blumenthala i Friedländera. Do szyb strzelano. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
+W marcu 1900 roku w *Konitz*, czyli Chojnicach, zamordowano gimnazjalistę. Winnego nie znaleziono. Po okolicy rozeszła się plotka, że to mord rytualny dokonany przez Żydów. To było kłamstwo. Miało jednak skutki także w Białym Borze. Na początku kwietnia wybito szyby synagogi i okna wystawowe Blumenthala i Friedländera. Do szyb strzelano. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) Handlarzowi Viktorowi Arndtowi wybito okno wystawowe, a w nocy rozbito jeszcze okiennice i drzwi. Miasto wystawiło dodatkowe nocne straże. [226](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
 
 Pod koniec miesiąca napastnicy weszli przez okna do środka. Odłamali ramiona trzech żyrandoli, rozbili miejsce kantora, zniszczyli ławki i zasłony. Miasto wyznaczyło sto marek nagrody. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798) Przysłano trzech dodatkowych żandarmów. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798) [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196) Jedna z antysemickich gazet zapytała, kto właściwie zniszczył synagogę. Pismo, które walczyło z antysemityzmem, odczytało to tak: gazeta chce zrzucić winę na samych Żydów. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129)
 
@@ -965,6 +973,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1898** — Odra. Szkoła zamknięta. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
 
 **jesień 1898** — Kierownik poczty rezygnuje po kontroli. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8)
+
+**VIII 1899** — Rzemieślnicy dostają sto książek. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4)
+
+**3 XII 1899** — Policjant sprytem zatrzymuje krawca z rewolwerem. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531/page/n2)
 
 **IV 1900** — Dwa napady na synagogę w jednym miesiącu. [36](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=129) [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311798)
 
@@ -1930,6 +1942,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 223. [„Der Gesellige”, Grudziądz, nr 253, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_253_264780/page/n4) · DE  
    Wiadomość z Białego Boru z 25 października: awantura w kościele — Odczyt ze skanu · XII 2026
+
+224. [„Der Gesellige”, Grudziądz, nr 287, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531/page/n2) · DE  
+   Wiadomość z Białego Boru z 4 grudnia: strzelanie w mieszkaniu — Odczyt ze skanu · XII 2026
+
+225. [„Der Gesellige”, Grudziądz, nr 7, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_007_260106/page/n1) · DE  
+   Wiadomość z Człuchowa z 8 stycznia: biblioteka towarzystwa rzemieślników — Odczyt ze skanu · XII 2026
+
+226. [„Der Gesellige”, Grudziądz, nr 85, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1) · DE  
+   Wiadomość o rozruchach w Białym Borze, kwiecień 1900 — Odczyt ze skanu · XII 2026
+
+227. [„Der Gesellige”, Grudziądz, nr 203, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) · DE  
+   Wiadomość z Białego Boru z 27 sierpnia: sto książek dla rzemieślników — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
