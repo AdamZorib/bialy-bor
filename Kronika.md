@@ -232,7 +232,7 @@ Szewcy z Białego Boru jeździli na jarmarki. 10 stycznia 1726 roku zarządca 
 
 ### Dwaj starostowie z jednego rodu
 
-W 1739 roku starostą w Czarnem był Ernest Weyher, a w Białym Borze jego krewny Jerzy Weyher z żoną Małgorzatą. 14 lutego król wyznaczył komisję, która miała ustalić granicę między nimi. [25](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) Co ustaliła, nie wiemy. W 1748 roku po Jerzym przyszedł jego syn, Franciszek Teodor. [285](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Łatwo go pomylić z kimś innym. Dwa lata wcześniej umarł drugi Franciszek Teodor Weyher, starosta Czarnego. [290](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf)
+W 1739 roku starostą w Czarnem był Ernest Weyher, a w Białym Borze jego krewny Jerzy Weyher z żoną Małgorzatą. 14 lutego król wyznaczył komisję, która miała ustalić granicę między nimi. [25](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) Co ustaliła, nie wiemy. W 1748 roku po Jerzym przyszedł jego syn, Franciszek Teodor. [285](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Łatwo go pomylić z kimś innym. Dwa lata wcześniej umarł drugi Franciszek Teodor Weyher, starosta Czarnego, najpewniej ojciec Ernesta. Według Kamińskiego Ernest objął starostwo dopiero po nim. Dlaczego już w 1739 roku nazwano go starostą, nie wiemy. [290](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf)
 
 ### Proboszcz ma tu mieszkać
 
