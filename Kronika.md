@@ -692,10 +692,6 @@ W kwietniu 1912 roku gazeta napisała, że skarbnik miejski Sperber podarował
 
 Po polsku: wspaniała brama na cmentarz. Baldenburg to Biały Bór. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5)
 
-### Szklarz na dachu
-
-W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszedł na dach swojego domu, żeby naprawić rynnę. Spadł i wkrótce umarł. Nie był to jego pierwszy wypadek. Kilka lat wcześniej wypadł z otworu w stodole prosto na żelazne widły do siana. Zęby wbiły mu się w pierś. Wtedy przeżył. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
-
 ### Rok w innych rękach
 
 Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [170](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeira z Poznania albo z prowincji poznańskiej. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. Von Gezierskiego uważała więc najpewniej za Polaka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
@@ -703,6 +699,10 @@ Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/
 ![„Besitzwechsel”](assets/u_wittfelde1913.webp)
 
 Po polsku: zmiana właściciela. Baldenburg to Biały Bór, Klein Wittfelde to Białka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+
+### Szklarz na dachu
+
+W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszedł na dach swojego domu, żeby naprawić rynnę. Spadł i wkrótce umarł. Nie był to jego pierwszy wypadek. Kilka lat wcześniej wypadł z otworu w stodole prosto na żelazne widły do siana. Zęby wbiły mu się w pierś. Wtedy przeżył. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
 
 ### Wielka wojna
 
