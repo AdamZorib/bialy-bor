@@ -510,6 +510,12 @@ W Białym Borze był sąd, a przy nim areszt. W sierpniu 1897 roku uciekł s
 
 W sierpniu 1898 roku w Białym Borze zachorowało na odrę ponad 260 uczniów. Landrat, czyli starosta, kazał zamknąć szkołę. Chorowali też starsi. Do połowy miesiąca zmarła jedna osoba. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
 
+### Trzy minuty za 25 fenigów
+
+We wrześniu 1898 roku gazeta z Grudziądza napisała o nowych połączeniach telefonicznych. Kto mieszkał w Białym Borze, mógł przyjść do miejscowego telegrafu i porozmawiać z Człuchowem, Debrznem i ponad trzydziestoma innymi miejscowościami. Trzy minuty kosztowały 25 fenigów, a powyżej 50 kilometrów markę. Drugie 25 fenigów płaciło się za to, że ktoś przyprowadził rozmówcę do aparatu. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+Gazeta spodziewała się, że ludzie, zwłaszcza na wsi, będą się na początku krępować. Była jednak pewna, że telefon wygra z telegramem. Za dziesięć słów z opłaconą odpowiedzią telegraf brał całą markę. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Naruszone listy
 
 Jesienią 1898 roku w Białym Borze od dawna mówiono, że listy przychodzą naruszone. Ktoś doniósł o tym dyrekcji poczty w Bydgoszczy. Przyjechał inspektor i przesłuchał pracowników poczty i mieszkańców. Zebrał tyle dowodów przeciw kierownikowi poczty Wegnerowi, że ten sam zrezygnował. Zwolniono też listonosza Kanthacka młodszego, za różne przewinienia w służbie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8) Co dokładnie zrobili, gazeta nie napisała.
@@ -1033,6 +1039,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1898** — Po długim sporze radni zgadzają się na rzeźnię. [215](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_201_259259/page/n1)
 
 **VIII 1898** — Odra. Szkoła zamknięta. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n4)
+
+**30 IX 1898** — Gazeta: z Białego Boru można już zadzwonić do ponad trzydziestu miejscowości. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **jesień 1898** — Kierownik poczty rezygnuje po kontroli. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_262_259323/page/n8)
 
@@ -2068,6 +2076,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 239. [Paweł Chwaluk, Agnieszka Chwaluk, „Zatrucie piestrzenicą kasztanowatą – zapomniany problem”, „Etnobiologia Polska”, tom 7, 2017](https://journals.ur.edu.pl/ep/article/view/8119) · PL  
    Artykuł lekarski: piestrzenica jest podobna do smardza i rośnie w tych samych miesiącach — Odczyt · XII 2026
+
+240. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
