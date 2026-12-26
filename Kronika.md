@@ -604,6 +604,14 @@ W lutym tego samego roku związek weteranów chciał założyć oddział dla m�
 
 W kwietniu 1912 roku skarbnik miejski Sperber podarował ewangelikom ozdobną bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5) Szesnaście lat wcześniej przewodniczący gimnastyków, też Sperber, pożyczał od mieszkańców pieniądze na halę do ćwiczeń. Czy to ten sam człowiek, nie wiemy.
 
+### Szklarz na dachu
+
+W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszedł na dach swojego domu, żeby naprawić rynnę. Spadł i wkrótce umarł. Nie był to jego pierwszy wypadek. Kilka lat wcześniej wypadł z otworu w stodole prosto na żelazne widły do siana. Zęby wbiły mu się w pierś. Wtedy przeżył. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
+
+### Rok w innych rękach
+
+Klein Wittfelde to dzisiejsza Białka. [236](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [170](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeira z Poznania albo z prowincji poznańskiej. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. Von Gezierskiego uważała więc najpewniej za Polaka. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+
 ### Wielka wojna
 
 W pruskich listach strat z lat 1914–1919 jest około czterystu wpisów, które indeks łączy z Białym Borem. To blisko trzysta różnych imion i nazwisk. Prawie przy dziewięćdziesięciu stoi słowo „tot”, czyli zabity. Najczęściej powtarza się nazwisko Gauerke. [172](https://doi.org/10.5281/zenodo.18330751) W 1910 roku miasto miało 2469 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61)
@@ -1025,6 +1033,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1912** — Widokówka od narzeczonej zdradza złodzieja. [231](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_062_166547/page/n5)
 
 **IV 1912** — Skarbnik Sperber daje bramę na cmentarz. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_082_166567/page/n5)
+
+**21 IV 1913** — Szklarz Lewinsky ginie, naprawiając rynnę. [235](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1)
+
+**XI 1913** — Majątek Klein Wittfelde zmienia właściciela. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
 
 **1927** — Schronisko młodzieżowe w wiatraku. [56](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
@@ -2009,6 +2021,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 234. [„Die Presse”, Toruń, nr 2, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_002_166470/page/n1) · DE  
    Wiadomość z Białego Boru z 29 grudnia: 700 marek w ścianie apteki — Odczyt ze skanu · XII 2026
+
+235. [„Die Presse”, Toruń, nr 96, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_096_168342/page/n1) · DE  
+   Wiadomość z Białego Boru z 22 kwietnia: wypadek szklarza — Odczyt ze skanu · XII 2026
+
+236. [Ehemalige Ostgebiete, spis dawnych i dzisiejszych nazw miejscowości](https://ehemalige-ostgebiete.de/en/place/14099-bialka) · DE  
+   Klein Wittfelde w powiecie Schlochau to dzisiejsza Białka — Strona internetowa · XII 2026
+
+237. [„Die Presse”, Toruń, nr 283, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1) · DE  
+   Wiadomość z Białego Boru z 30 listopada: sprzedaż majątku Klein Wittfelde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
