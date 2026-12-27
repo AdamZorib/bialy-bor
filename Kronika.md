@@ -26,6 +26,8 @@ Gdzie stał? Nie wiemy. Stara opowieść wskazuje półwysep na jeziorze Bielsko
 
 Najstarszy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej), którego treść znamy, ma datę 17 czerwca 1395 roku. Wielki mistrz Konrad von Jungingen wystawił go w swoim dworze w Czarnem. Prosili o to burmistrz, rada i „cała gmina”. Dokument nie zakładał miasta. Odnawiał przywilej, który „przed trzynastu laty” dał poprzednik mistrza, Konrad Zöllner. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-151)
+
 Trzynaście lat wcześniej był rok 1382. Zöllner rządził od 2 października, więc miasto powstało najpewniej pod koniec tego roku. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Pierwszy dokument zaginął. Nowy wspomina też o jakimś sporze, ale nie mówi, o co poszło. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Unsir stat Baldenburg”](assets/przywilej1395.webp)
@@ -42,7 +44,9 @@ Była też łaźnia. Czynsz z niej dzielono na trzy części: dla Krzyżaków, 
 
 ### Claws o dziwnym nazwisku
 
-W 1397 roku tutejszy urzędnik Heinrich Krischwitz był świadkiem założenia wsi Neufeld, dziś przy Brzeźnicy. Dostał ją człowiek zapisany jako Claws Czeensnyder, czyli „obcinacz palców u nóg”. Panske przypuszczał, że był to ktoś, kto usuwa odciski. Ziemia była licha. Przez siedem lat osadnicy nic nie płacili. Potem mieli dawać z łanu pół grzywny, dwie kury i trzy dni pracy. Zboża chciano od nich tylko korzec z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1397 roku tutejszy urzędnik Heinrich Krischwitz był świadkiem założenia wsi Neufeld. To najpewniej dzisiejsze Trzebiele koło Brzeźnicy. Dostał ją człowiek zapisany jako Claws Czeensnyder, czyli „obcinacz palców u nóg”. Panske przypuszczał, że był to ktoś, kto usuwa odciski. Ziemia była licha. Przez siedem lat osadnicy nic nie płacili. Potem mieli dawać z łanu pół grzywny, dwie kury i trzy dni pracy. Zboża chciano od nich tylko korzec z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-153)
 
 ### Czynsz za ziemię, której nie było
 
@@ -51,6 +55,8 @@ W 1408 roku miasto dostało trzeci przywilej. Skąd ta potrzeba? Są dwie odpo
 ### Wieś dla proboszcza
 
 10 sierpnia 1408 roku wielki mistrz Ulrich von Jungingen dał proboszczowi Peterowi Malzanowi całą wieś Bischofthum, czyli Biskupice. Miała sześćdziesiąt włók. Proboszcz dostał nawet prawo sądzenia i nikt nie miał mu się w to wtrącać. Tekst znamy z późniejszych odpisów. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Długo się tym nie cieszono. W opisie granicy z 1438 roku Biskupice są już po drugiej stronie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10101_300.202089289/page/n55/mode/1up)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-159)
 
 ### Przed Bożym Narodzeniem
 
@@ -90,6 +96,8 @@ Szczecinecczanie zatrzymali posłańca, a prokuratora napadli w polu i odebra
 
 Granicy z księstwem słupskim pilnowały drzewa. Opis z 1438 roku, wypisany ze starszego dokumentu, prowadzi od sosny z wyciętym rogiem do drzewa, w którym wyrąbano miecz i tarczę. Dalej linia biegnie „do dębu przy Baldenburgu”, a stamtąd prosto do mieczy przy drodze do Bobolic. [26](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-178)
+
 Prawie pięćset lat później historycy pokłócili się o ten dąb. Czy rósł pod samym miastem, czy daleko, przy ostatnich gospodarstwach? [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10101_300.202089289/page/n55/mode/1up)
 
 ### Dom, który nie zarabiał
@@ -98,11 +106,21 @@ W 1415 roku w krzyżackim domu leżało sześć strzelb na ołowiane kule i 
 
 Dom był za drogi. W 1443 roku prokurator zebrał z czynszów i zboża niecałe pięćdziesiąt grzywien, a wydał ponad dziewięćdziesiąt osiem. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Trzy lata później miasto zapłaciło mniej, niż powinno, bo część ziemi albo domów stała pusta. Prokurator miał trzy konie i zbroję na jednego człowieka. [13](https://doi.org/10.15762/ZH.2017.38)
 
+### Siedem łanów Massowa
+
+Mickes Massow uważał, że należy mu się siedem łanów pod Białym Borem, ponad sto hektarów. W sierpniu 1445 roku komtur z Człuchowa doniósł wielkiemu mistrzowi, że zawarto ugodę. [379](https://www.deutsche-digitale-bibliothek.de/item/VIVQFYIVVEGTB2GLTECA2NVFTDKALC3A) Spokoju nie było długo. W 1448 roku komtur znów pisał o tych łanach i o granicy koło miasta. [380](https://www.deutsche-digitale-bibliothek.de/item/Z3BCWSXXIZIJ4LSQAULRNSXMVMVUCNPQ) W czerwcu 1450 roku Massow napisał ze Słupska do samego wielkiego mistrza i żądał tych łanów. [381](https://www.deutsche-digitale-bibliothek.de/item/2BMGPBZGJMZBTR5AHPFBFV5BB2UG3SR4) Rok później nadal kłócił się z komturem, tym razem z powodu mieszkańców Białego Boru. [382](https://www.deutsche-digitale-bibliothek.de/item/4AMRD2WOU3KU3GPB3KZNIHM6VDV7GLTL) Listów nie widzieliśmy, znamy [ich opisy z katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-10250). Kto dostał ziemię, nie mówią.
+
+### Dokąd jedzie burmistrz?
+
+1 marca 1452 roku komtur z Człuchowa doniósł wielkiemu mistrzowi, że przez Biały Bór przejechał burmistrz Torunia. Podobno jechał do Lubeki. Inni uważali jednak, że do króla rzymskiego, czyli władcy Niemiec. [383](https://www.deutsche-digitale-bibliothek.de/item/6YUUDJC3IQ4FI3NL4RSSVEN4EENDGGVG) Dwa lata później Toruń i inne miasta zbuntowały się przeciw zakonowi. List znamy tylko [ze streszczenia w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-11106).
+
 ### Miasto zamiast pieniędzy
 
 W 1454 roku wybuchła wojna trzynastoletnia. Krzyżakom szybko zabrakło pieniędzy na wojsko. 27 lutego 1455 roku wielki mistrz oddał „nasze miasto i zamek Balde” dwóm rycerzom, Antoniemu von der Osten i Kordowi Glasenappowi. Mieli je trzymać, dopóki nie dostaną zapłaty za służbę. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up) Czterdzieści pięć lat wcześniej to właśnie Glasenapp z Bobolic spalił Biały Bór. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
 
 Rok później obaj pisali do wielkiego mistrza, że ponieśli w jego służbie wielkie straty i potrzebują pieniędzy. W 1457 roku Kord skarżył się na krzyżackich najemników z Chojnic. Zrobili mu szkodę, a do tego z niego drwili. Drwina, pisał, bolała bardziej. Zimą 1459 roku od ponad dziesięciu tygodni leżał chory na kamienie. Prosił, żeby lekarz mistrza przysłał mu lekarstwo, i to szybko. [28](https://www.digitale-sammlungen.de/de/view/bsb11736307?page=48)
+
+Zastaw tymczasem rósł. W październiku 1455 roku wielki mistrz wystawił nowy dokument. Obok miasta i zamku są w nim [Koczała](https://adamzorib.github.io/koczala/#zastaw1455) i „Weißenfelde”. Zamek miał pozostać otwarty dla zakonu, a zakon mógł wszystko wykupić. [384](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A) W 1456 roku do 2500 florenów dopisano jeszcze 3500. Rycerz von der Osten ma tu na imię Dionizy, a nie Antoni. Czy to ten sam człowiek, nie wiemy. [385](https://www.deutsche-digitale-bibliothek.de/item/YR2HH4YMDYGNKLVUOUFXXLXQKWIS56QL) Tak streszcza te dokumenty [katalog archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-13965).
 
 Miasto zastawiono też po drugiej stronie frontu. 19 lipca 1460 roku król Kazimierz Jagiellończyk zapisał za dług Włodkowi z Danaborza kilka miast i prawie czterdzieści wsi. Biały Bór też był na liście. Przy Chojnicach, Czarnem i Debrznie król zaznaczył, że trzyma je wróg. O Białym Borze tego nie napisał. [177](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
@@ -164,7 +182,7 @@ Latem 1611 roku na uniwersytet w Rostocku zapisał się „Iacobus Ferraeus Ba
 
 ### Trzydzieści lat na odbudowę
 
-Pierwsza wojna ze Szwedami zostawiła starostwo „zrujnowane i zniszczone”. 22 kwietnia 1638 roku król Władysław IV zapisał je na trzydzieści lat Andrzejowi Łaszewskiemu i jego żonie Helenie. Postawił warunek. Mieli sprowadzić tylu ludzi, ilu było dawniej, i odbudować domy. [7](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Helena była córką Michała Konarskiego. [284](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) W lipcu 1654 roku starostwo przejęli Franciszek Weyher i jego żona Barbara z Krokowskich. [7](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Pierwsza wojna ze Szwedami zostawiła starostwo „zrujnowane i zniszczone”. 22 kwietnia 1638 roku król Władysław IV zapisał je na trzydzieści lat Andrzejowi Łaszewskiemu i jego żonie Helenie. Postawił warunek. Mieli sprowadzić tylu ludzi, ilu było dawniej, i odbudować domy. [7](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Helena była córką Michała Konarskiego. Biały Bór dostali na całe życie już w 1623 roku. [284](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) W lipcu 1654 roku starostwo przejęli Franciszek Weyher i jego żona Barbara z Krokowskich. [7](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Strzał przed ołtarzem
 
@@ -424,7 +442,7 @@ Szosa, telegraf i kolej połączyły Biały Bór ze światem. Kościół na ryn
 
 ### Poczta, szosa, telegraf
 
-Od maja 1851 roku codziennie jeździł tędy dyliżans z Miastka do Człuchowa. [89](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Szosę do Miastka otwarto 1 maja 1862 roku. [101](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172) We wrześniu 1865 roku zaczął działać telegraf. [88](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951)
+Od maja 1851 roku codziennie jeździł tędy dyliżans z Miastka do Człuchowa. [89](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Szosę do Miastka otwarto 1 maja 1862 roku. [101](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172) We wrześniu 1865 roku zaczął działać telegraf. [88](https://www.digitale-sammlungen.de/de/view/bsb10486489?page=951) Od lipca 1875 roku poczta do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) wyjeżdżała stąd o 4.30 rano. Na miejscu była o 7.10, trochę przed wozem do Człuchowa i Chojnic. [373](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1)
 
 ### Pięć osób ze 168
 
@@ -437,6 +455,10 @@ Na początku 1862 roku gazety opisały małą wspólnotę religijną w Białym
 Wspólnota nie płaciła podatków na kościół i pisała do urzędów obraźliwe listy. Sprawa trafiła do prokuratora, ale odmówił oskarżenia. Uznał, że tych ludzi opanował religijny fanatyzm i nie odpowiadają za swoje czyny. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
 
 Dwa lata później inna gazeta wspomniała o „Obywatelach Syjonu” z Białego Boru. Była to bardzo mała grupa, która niedawno odeszła od baptystów. Nazywali się też „budowniczymi nowego Jeruzalem”. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPWNDYIMFLRZGG7B6BU5PPFHLWUMWCRZ?issuepage=6) To najpewniej ci sami ludzie. Pierwsza gazeta też pisała o znakach z Apokalipsy, a nowe Jeruzalem pochodzi z tej samej księgi Biblii. Nazwisk nie znamy.
+
+### Saniami nad morze
+
+Zimą, kiedy leżał śnieg, wielu gospodarzy z okręgu Białego Boru zarabiało na handlu. Ładowali na sanie deski, drewniane gonty na dachy i smołę i wieźli je do Koszalina i Kołobrzegu. Konie nie miały wtedy pracy w polu, a drewno w tutejszych lasach było dobre i tanie. Na początku 1862 roku handel przerwała odwilż. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1)
 
 ### Ogień w czasie nabożeństwa
 
@@ -527,6 +549,8 @@ Szkoła miejska w 1887 roku miała 404 uczniów i sześciu nauczycieli. Najst
 ### Pociąg ze Słupska
 
 Między Białym Borem a Reinfeldem, dzisiejszym Słosinkiem, stała przy torach budka Petersberg. Pracował w niej dróżnik Hoppe. 16 stycznia 1888 roku upadł na tory. W tej samej chwili nadjechał pociąg ze Słupska i go przejechał. Znaleziono go dopiero rano. Zostawił żonę i ośmioro nieletnich dzieci. [366](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1)
+
+W lutym 1889 roku pociąg przejechał Emila Gasta, gospodarza z Trzmielewa. Razem z innymi odśnieżał tory koło swojej wsi. Przez wichurę nie zauważył lokomotywy. Wkrótce potem umarł. [374](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_052_154169/page/n2)
 
 ### Sto dwadzieścia marek w cztery lata
 
@@ -798,7 +822,7 @@ W poniedziałek 21 kwietnia 1913 roku mistrz szklarski Bernhard Lewinsky wszed
 
 ### Rok w innych rękach
 
-Klein Wittfelde to dzisiejsza Białka. [238](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [172](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeira z Poznania albo z prowincji poznańskiej. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. Von Gezierskiego uważała więc najpewniej za Polaka. [239](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1)
+Klein Wittfelde to dzisiejsza Białka. [238](https://ehemalige-ostgebiete.de/en/place/14099-bialka) Był to majątek nad małym jeziorem, około czterech kilometrów na południe od miasta. [172](http://igrek.amzp.pl/TK25_2167) Miał 1200 mórg, czyli około 300 hektarów. W styczniu 1910 roku gazeta podała, że kupił go za 210 000 marek Robert Stelter z Poznania. Sprzedawca, Lucke, kilka lat wcześniej dał 110 000. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q222RQ5EQDEWUM5YPRFY763FHI3XCL5Y?issuepage=18) Mniej więcej pod koniec 1912 roku kupił go od Niemca pan von Gezierski. Po roku majątek przeszedł w ręce Dalbkermeyera spod Poznania. Kosztował 375 000 marek, razem ze zwierzętami i sprzętem. Gazeta z Torunia dodała, że jeszcze rok wcześniej okolica Białego Boru była „zawsze czysto niemiecka”. [239](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_283_168529/page/n1) Gazeta z Berlina napisała już wprost, że Dalbkermeyer kupił majątek „od Polaka von Jezierskiego”. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJQILAHBMKJ3ORWHP5KXR6ZU2IKBIDAL?issuepage=9) Trzecia nazwała sprzedającego Jagierskim. Podała, że półtora roku wcześniej zapłacił 300 000 marek. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAG245HKHHC7XWTME6BPBLLKSOVVG6RB?issuepage=3) Dalbkermeyer też nie został tu długo. Latem 1917 roku Klein Wittfelde kupił za 436 000 marek Freygang, dawny dzierżawca z innego majątku. Od kogo, gazeta nie napisała. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7)
 
 ![„Besitzwechsel”](assets/u_wittfelde1913.webp)
 
@@ -880,7 +904,7 @@ Jezioro nazywa się w jednej gazecie Ladessee, a w drugiej Ladesee. Może cho
 
 ### Nocleg w wiatraku
 
-Na wzgórzu za miastem stał wiatrak. W maju 1925 roku gazety pisały, że spłonął „do fundamentów”, a z nim czterdzieści do pięćdziesięciu cetnarów żyta. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V7AL723UXVJ43LGA5VMYHQUEMC45C2KV?issuepage=2) Mury musiały jednak ocaleć, bo w wiatraku urządzono potem schronisko młodzieżowe. [58](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Pod koniec lipca 1928 roku gazeta pokazała jego zdjęcie i podała, że właśnie je otwarto. Nad drzwiami widać napis „Hindenburg-Jugendherberge”. Schronisko nazwano więc na cześć ówczesnego prezydenta Niemiec. [269](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4) Strona dawnych mieszkańców podaje rok 1927, [58](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) ale gazeta jest bliższa wydarzeń. Na mapie z 1936 roku schronisko jest podpisane. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
+Na wzgórzu za miastem stał wiatrak. W maju 1925 roku gazety pisały, że spłonął „do fundamentów”, a z nim czterdzieści do pięćdziesięciu cetnarów żyta. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V7AL723UXVJ43LGA5VMYHQUEMC45C2KV?issuepage=2) Mury musiały jednak ocaleć, bo w wiatraku urządzono potem schronisko młodzieżowe. [58](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Pod koniec lipca 1928 roku gazeta pokazała jego zdjęcie i podała, że właśnie je otwarto. Nad drzwiami widać napis „Hindenburg-Jugendherberge”. Schronisko nazwano więc na cześć ówczesnego prezydenta Niemiec. [269](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RPYZDBFPIDJK5YF6PKXRIRYDCMO5AVA?issuepage=4) Strona dawnych mieszkańców pisze, że budowano je w 1927 roku. [58](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg) Jedno zgadza się z drugim: najpierw budowa, rok później otwarcie. Na mapie z 1936 roku schronisko jest podpisane. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2167_Baldenburg_1936.jpg)
 
 ![Schronisko w wiatraku](assets/u_schronisko1928.webp)
 
@@ -1270,13 +1294,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1395** — Wielki mistrz odnawia przywilej. To najstarszy, którego treść znamy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**19 IV 1397** — Komtur daje sołtysowi Clawsowi do zasiedlenia wieś „Nuenfelt”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **10 VIII 1408** — Proboszcz dostaje wieś Biskupice. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **XII 1410** — Ludzie z księstwa słupskiego palą miasto. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
 
+**1438** — Opis granicy z księstwem słupskim, „do dębu przy Baldenburgu”. [26](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **1443** — Dom prokuratora wydaje dwa razy więcej, niż zarabia. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**22 VIII 1445** — Ugoda z Mickesem Massowem o siedem łanów pod miastem. [379](https://www.deutsche-digitale-bibliothek.de/item/VIVQFYIVVEGTB2GLTECA2NVFTDKALC3A)
+
+**15 VI 1450** — Massow znów żąda siedmiu łanów. [381](https://www.deutsche-digitale-bibliothek.de/item/2BMGPBZGJMZBTR5AHPFBFV5BB2UG3SR4)
+
+**1 III 1452** — List o przejeździe burmistrza Torunia. [383](https://www.deutsche-digitale-bibliothek.de/item/6YUUDJC3IQ4FI3NL4RSSVEN4EENDGGVG)
+
 **27 II 1455** — Wielki mistrz oddaje miasto w zastaw dwóm rycerzom. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
+
+**14 X 1455** — Do zastawu dochodzi Koczała. [384](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A)
 
 **27 X 1466** — Król oddaje miasto w zastaw, osiem dni po pokoju. [17](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10098_300.206601044/page/n18/mode/1up)
 
@@ -1334,6 +1370,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **koniec 1861** — W mieście mieszka pięcioro baptystów ze zboru w Czarnem. [243](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
+**Zima 1862** — Odwilż przerywa handel deskami i smołą. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1)
+
 **II 1862** — Gazeta pisze niechętnie o małej wspólnocie religijnej. Przewodzi jej żona krawca. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GBXQK57ZCPKZD7EBWY772WQHORALMH7E?issuepage=6)
 
 **1 V 1862** — Otwarcie szosy do Miastka. [101](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=172)
@@ -1363,6 +1401,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 III 1888** — Dawny kasjer miejski skazany na dwa lata za 120 marek. [367](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2)
 
 **IX 1888** — Ślub dwojga osiemdziesięciosześciolatków w Brzeźnicy. [368](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_225_153911/page/n2)
+
+**II 1889** — Przy odśnieżaniu torów ginie gospodarz z Trzmielewa. [374](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_052_154169/page/n2)
 
 **V 1889** — Majątek Neufeld zmienia właściciela. [365](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_114_154284/page/n1)
 
@@ -1418,6 +1458,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 V 1909** — Upadłość mistrza budowlanego Bülowa. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6X4QB5CVAK5KB5WQHJFIZWUH5TEOSOSF?issuepage=26)
 
+**I 1910** — Robert Stelter kupuje Klein Wittfelde. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q222RQ5EQDEWUM5YPRFY763FHI3XCL5Y?issuepage=18)
+
 **IV 1910** — Rada jednogłośnie wybiera burmistrza Pagela. [246](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1)
 
 **XII 1910** — Rada postanawia przyłączyć miasto do elektrowni w Białogardzie. [250](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_287_165445/page/n5)
@@ -1443,6 +1485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1916** — Gazeta: Emil Penski zatwierdzony na burmistrza. [354](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_239_169875/page/n6)
 
 **6 V 1917** — Sędzia Strömer umiera w niewoli w Chabarowsku. [363](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_159_170146/page/n6)
+
+**VIII 1917** — Klein Wittfelde kupuje Freygang. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7)
 
 **III 1918** — Policjant skazany za kradzież miejskich pieniędzy. [292](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYJUWXDTBX5532UYNSXOI55MC4WL66XT?issuepage=5)
 
@@ -2901,6 +2945,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 371. [„Danziger Zeitung”, nr 9507, 30 XII 1875, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) · DE  
    Uchwała sejmiku powiatu człuchowskiego o oddaniu części powiatu Pomorzu i głosy przeciw. W druku jest „im Reichtage”, najpewniej zamiast „im Kreistage”, w sejmiku. — Odczyt ze skanu · XII 2026
 
+372. [„Danziger Zeitung”, nr 1157, 7 II 1862, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1) · DE  
+   Wiadomość „znad granicy Prus Zachodnich i Pomorza”: wilk z nadleśnictwa Zanderbrück i zimowy handel chłopów z okręgu Baldenburg. — Odczyt ze skanu · XII 2026
+
+373. [„Danziger Zeitung”, nr 9208, 7 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1) · DE  
+   Poczty, które przestają jeździć 15 lipca 1875 roku, i godziny nowych od 16 lipca. — Odczyt ze skanu · XII 2026
+
+374. [„Thorner Presse”, nr 52, 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_052_154169/page/n2) · DE  
+   S. 3, wiadomość z Białego Boru z 27 lutego: gospodarz ginie przy odśnieżaniu torów koło Stremlau. — Odczyt ze skanu · XII 2026
+
+375. [„Deutsche Tageszeitung”, Berlin, 10 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJQILAHBMKJ3ORWHP5KXR6ZU2IKBIDAL?issuepage=9) · DE  
+   S. 9: Dalbkermeyer z Kobylepola kupił Klein Wittfelde „od Polaka v. Jezierskiego”. — Odczyt ze skanu · XII 2026
+
+376. [„Vorwärts”, Berlin, 7 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAG245HKHHC7XWTME6BPBLLKSOVVG6RB?issuepage=3) · DE  
+   S. 3: ceny majątku Klein Wittfelde, właściciel zapisany jako Jagierski. Półtora roku wcześniej zapłacił 300 000 marek. — Odczyt ze skanu · XII 2026
+
+377. [„Deutsche Tageszeitung”, Berlin, 21 VIII 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7) · DE  
+   S. 7: Freygang kupił Klein Wittfelde za 436 000 marek. — Odczyt ze skanu · XII 2026
+
+378. [„Deutsche Tageszeitung”, Berlin, 15 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q222RQ5EQDEWUM5YPRFY763FHI3XCL5Y?issuepage=18) · DE  
+   S. 18: Lucke sprzedał Klein Wittfelde Robertowi Stelterowi z Poznania za 210 000 marek, sam dał 110 000. — Odczyt ze skanu · XII 2026
+
+379. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 8869a](https://www.deutsche-digitale-bibliothek.de/item/VIVQFYIVVEGTB2GLTECA2NVFTDKALC3A) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 22 VIII 1445: ugoda z Mickesem Massowem i prokuratorem z Białego Boru o siedem łanów pod miastem. — Opis w katalogu archiwum · XII 2026
+
+380. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 9545](https://www.deutsche-digitale-bibliothek.de/item/Z3BCWSXXIZIJ4LSQAULRNSXMVMVUCNPQ) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 4 VI 1448: granica koło Białego Boru i siedem łanów Massowa. — Opis w katalogu archiwum · XII 2026
+
+381. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10250](https://www.deutsche-digitale-bibliothek.de/item/2BMGPBZGJMZBTR5AHPFBFV5BB2UG3SR4) · DE  
+   List Mickesa Massowa do wielkiego mistrza, Słupsk, 15 VI 1450: żąda od komtura z Człuchowa siedmiu łanów pod Białym Borem. — Opis w katalogu archiwum · XII 2026
+
+382. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10975](https://www.deutsche-digitale-bibliothek.de/item/4AMRD2WOU3KU3GPB3KZNIHM6VDV7GLTL) · DE  
+   List Ludekego Massowa i Jerslafa Zitzewitza do prokuratora w Bytowie, przed 26 XI 1451: spór Mickesa Massowa z komturem z Człuchowa z powodu mieszkańców Białego Boru. — Opis w katalogu archiwum · XII 2026
+
+383. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 11106](https://www.deutsche-digitale-bibliothek.de/item/6YUUDJC3IQ4FI3NL4RSSVEN4EENDGGVG) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 1 III 1452: burmistrz Torunia przejechał przez Biały Bór, podobno do Lubeki. — Opis w katalogu archiwum · XII 2026
+
+384. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 13965](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A) · DE  
+   Dokument wielkiego mistrza, 14 X 1455. Rycerz Anthonius von der Oeste i Cordt Glasenapp dostają miasto i zamek Biały Bór z „Fließenstein” i „Weißenfelde”, z prawem wykupu. — Opis w katalogu archiwum · XII 2026
+
+385. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 28900](https://www.deutsche-digitale-bibliothek.de/item/YR2HH4YMDYGNKLVUOUFXXLXQKWIS56QL) · DE  
+   Dokument wielkiego mistrza, 1456 r., najpewniej 4 VIII: rycerz Dionysius von der Oesten i Conrad Glasenapp dostają na Białym Borze jeszcze 3500 florenów, do wcześniejszych 2500. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i rosyjskie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i rosyjskie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Białego Boru, w: Ziemia Czarne, https://adamzorib.github.io/bialy-bor/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
