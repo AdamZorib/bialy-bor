@@ -986,7 +986,7 @@ Po wojnie z rynku zostały głównie schody do domów, których nie było. Przy
 
 ### Trzy naboje
 
-W 1945 roku pewien osadnik dostał zadanie: uruchomić gorzelnię między Białym Borem a Szczecinkiem. Radzieccy żołnierze przyjeżdżali po spirytus i kilka razy doszło do strzelaniny. Do obrony dostał stary niemiecki karabin i trzy naboje. Musiał też podpisać, że żadnego Rosjanina nie zastrzeli. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+W 1945 roku pewien osadnik dostał zadanie: uruchomić gorzelnię między Białym Borem a Szczecinkiem. Radzieccy żołnierze przyjeżdżali po spirytus i kilka razy doszło do strzelaniny. Do obrony dostał stary niemiecki karabin i trzy naboje. Musiał też podpisać, że żadnego Rosjanina nie zastrzeli. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Skąd się tam wziął, opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#gorzelnia).
 
 ### Nazwa ze znakiem zapytania
 
