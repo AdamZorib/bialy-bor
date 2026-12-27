@@ -438,6 +438,12 @@ Wspólnota nie płaciła podatków na kościół i pisała do urzędów obraźl
 
 Dwa lata później inna gazeta wspomniała o „Obywatelach Syjonu” z Białego Boru. Była to bardzo mała grupa, która niedawno odeszła od baptystów. Nazywali się też „budowniczymi nowego Jeruzalem”. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPWNDYIMFLRZGG7B6BU5PPFHLWUMWCRZ?issuepage=6) To najpewniej ci sami ludzie. Pierwsza gazeta też pisała o znakach z Apokalipsy, a nowe Jeruzalem pochodzi z tej samej księgi Biblii. Nazwisk nie znamy.
 
+### Ogień w czasie nabożeństwa
+
+W niedzielę 17 października 1869 roku zapaliły się stodoły za miastem. W kościele trwało przedpołudniowe nabożeństwo. Spłonęło około dwudziestu stodół, a z nimi całe zbiory z tego roku. Dachy były ze słomy, a prywatne towarzystwa nie chciały takich ubezpieczać. Gazeta przypomniała, że mieszkańcom i bez tego nie wiodło się najlepiej. [369](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604086/page/n1) Szesnaście lat wcześniej spłonęły tu trzydzieści cztery stodoły.
+
+Około sześciu tygodni przed pożarem w mieście i w kilku wsiach powiatu bydło chorowało na zaraźliwą pryszczycę. [370](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603988/page/n1) Więcej o tym pisze [kronika Brzeźna](https://adamzorib.github.io/brzezno-szlacheckie/#zaraza1869).
+
 ### Dwóch ludzi z jednego pułku
 
 W styczniu 1871 roku Prusacy bili się z Francuzami pod Dijon. Niemiecki kapelan spisywał tych, których pochował. Wśród nich jest dwóch ludzi z Białego Boru, obaj z 21 pułku piechoty. 31 stycznia pobłogosławił ciało sierżanta Carla Roggenbucka. 7 lutego pochował Alberta Reimanna i mówił o wierności „aż do śmierci”. [90](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
@@ -466,7 +472,7 @@ Doktor Putz przypomniał sobie artykuł z gazety lekarskiej. Wstrzyknął dziew
 
 ### Oddać miasto Pomorzu
 
-Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na Pomorze, do powiatu miasteckiego. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896) Nic z tego nie wyszło. Do tego powiatu Biały Bór trafił dopiero 1 stycznia 1958 roku. [103](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+Jesienią 1875 roku rząd chciał przenieść Biały Bór z Prus Zachodnich na Pomorze, do powiatu miasteckiego. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0483_NDIGCZAS041932_112504896) Pod koniec grudnia gazeta z Gdańska podała, że sejmik w Człuchowie zgodził się oddać część powiatu sąsiadom z Pomorza. Która to część, nie napisała. Nie mogło chodzić o samo miasto, bo w oddawanej części mieszkali głównie niemieccy katolicy, a w Białym Borze było ich niewielu. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) [46](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Dlatego przeciw głosowali przede wszystkim jedyny Polak w sejmiku i dwaj niemieccy katolicy. Polacy i katolicy szli do wyborów razem, a ostatnie wygrali bardzo małą różnicą głosów. Bez tych wsi mogliby przegrać. Uchwała potrzebowała jeszcze zgody sejmu i rządu. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) Nic z tego nie wyszło. Do tego powiatu Biały Bór trafił dopiero 1 stycznia 1958 roku. [103](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### Ręka na ramieniu
 
@@ -517,6 +523,18 @@ Firma „H. Kohls” należała do kupca Hermanna Kohlsa, najpewniej tego z ksi�
 ### Sześćdziesiąt siedem dzieci na nauczyciela
 
 Szkoła miejska w 1887 roku miała 404 uczniów i sześciu nauczycieli. Najstarszy miał sześćdziesiąt cztery lata, najmłodszy dwadzieścia dwa. [79](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf) W tamtym roku założono też związek kobiet. Co środę czterdzieści pań szyło w hotelowej sali ubrania dla miejscowych biednych, na Boże Narodzenie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84455)
+
+### Pociąg ze Słupska
+
+Między Białym Borem a Reinfeldem, dzisiejszym Słosinkiem, stała przy torach budka Petersberg. Pracował w niej dróżnik Hoppe. 16 stycznia 1888 roku upadł na tory. W tej samej chwili nadjechał pociąg ze Słupska i go przejechał. Znaleziono go dopiero rano. Zostawił żonę i ośmioro nieletnich dzieci. [366](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1)
+
+### Sto dwadzieścia marek w cztery lata
+
+9 marca 1888 roku przed sądem przysięgłych w Chojnicach stanął dawny kasjer miejskiej kasy z Białego Boru. Gazeta podała tylko pierwszą literę nazwiska, F. Miał 72 lata i żył w dostatku. Przyznał się, że przez cztery lata trzydzieści jeden razy sfałszował zapisy. Zabrał w ten sposób razem 120 marek. Sąd uznał okoliczności łagodzące i skazał go na dwa lata więzienia. [367](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2)
+
+### Ślub po osiemdziesiątce
+
+We wrześniu 1888 roku urzędnik stanu cywilnego w Brzeźnicy udzielił niezwykłego ślubu. Pan młody był [dożywotnikiem](https://adamzorib.github.io/czarne/slownik.html#dozywotnik) z wybudowania pod Grabowem i miał 86 lat. Panna młoda, wdowa, też miała 86 lat. [368](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_225_153911/page/n2) Imion gazeta nie podała.
 
 ### Dwaj rybacy i trzy jeziora
 
@@ -574,7 +592,7 @@ Ta sama gazeta pisała, że parafia ewangelicka kupi do kościoła organy za 420
 
 ### Spirytus z kartofli
 
-30 marca 1897 roku uchwalono statut wspólnej gorzelni w Neufeld. Pod koniec kwietnia sąd w Białym Borze wpisał ją do rejestru spółdzielni. Członkowie mieli razem robić spirytus ze swoich kartofli i zboża, a resztkami po pędzeniu karmić zwierzęta. W zarządzie byli trzej właściciele majątków: Carl Mecke z Neufeld, Andreas Bethge z Marienhütte i Carl Schultz z Briesnitz, czyli Brzeźnicy. [309](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZPZE7ZT2T2WUZSWZYAXPMEHADACHYUV?issuepage=28) Neufeld leżało koło Brzeźnicy. Założono je pięćset lat wcześniej, w 1397 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+30 marca 1897 roku uchwalono statut wspólnej gorzelni w Neufeld. Pod koniec kwietnia sąd w Białym Borze wpisał ją do rejestru spółdzielni. Członkowie mieli razem robić spirytus ze swoich kartofli i zboża, a resztkami po pędzeniu karmić zwierzęta. W zarządzie byli trzej właściciele majątków: Carl Mecke z Neufeld, Andreas Bethge z Marienhütte i Carl Schultz z Briesnitz, czyli Brzeźnicy. [309](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZPZE7ZT2T2WUZSWZYAXPMEHADACHYUV?issuepage=28) Neufeld leżało koło Brzeźnicy. Założono je pięćset lat wcześniej, w 1397 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wiosną 1889 roku właściciel Bandemer sprzedał majątek Zimmermannowi spod Magdeburga za 109 000 marek. Było to około 1000 mórg, czyli 250 hektarów. [365](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_114_154284/page/n1)
 
 Udział kosztował 40 marek. Za długi gorzelni członek odpowiadał do 1600 marek od każdego udziału. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOT6NGHSULORL3AYMLLOAD375DS5KIDI?issuepage=29) W październiku 1906 roku wpisano do zarządu barona von Massenbacha z Hohenstein. [311](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDX2YUTVFAHGZP7TUWZTLHAQFUGEHHIL?issuepage=31) W sierpniu 1911 roku gazeta podała, że Mecke sprzedał Neufeld rolnikowi Weisemu z [Prusinowa](https://adamzorib.github.io/prusinowo/#synowie). Majątek miał 312 hektarów i kosztował 285 000 marek. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Dwa lata później udział w gorzelni podniesiono do 80 marek, a do zarządu wszedł Hans Weise z Neufeld. [312](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21)
 
@@ -1324,7 +1342,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1867** — Trwa sprawa o prawo łowienia w trzech jeziorach. [280](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
+**17 X 1869** — Podczas nabożeństwa płonie około dwudziestu stodół. [369](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604086/page/n1)
+
 **1871** — Kościół na rynku po wielkiej przebudowie. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269) [187](https://bip.bialybor.com.pl/dokumenty/15201)
+
+**XII 1875** — Gazeta: sejmik zgadza się oddać część powiatu Pomorzu. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1)
 
 **X 1876** — Gazety piszą o starym Schachcie, któremu odmówiono komunii. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76FQCQATQY3CCDWCQBXR3775BKFOLPXY?issuepage=3)
 
@@ -1335,6 +1357,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1881** — Napad na Żydów. Czterdzieści dwie wybite szyby synagogi. [36](https://www.digitale-sammlungen.de/de/view/bsb11482974?page=292)
 
 **X 1887** — Firma kupca Haupta przechodzi na wdowę i dzieci. [301](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KMNQ3KB2QMN5WYJPFTWGT46EBVTIC46V?issuepage=17)
+
+**16 I 1888** — Pociąg ze Słupska zabija dróżnika Hoppego. [366](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1)
+
+**9 III 1888** — Dawny kasjer miejski skazany na dwa lata za 120 marek. [367](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2)
+
+**IX 1888** — Ślub dwojga osiemdziesięciosześciolatków w Brzeźnicy. [368](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_225_153911/page/n2)
+
+**V 1889** — Majątek Neufeld zmienia właściciela. [365](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_114_154284/page/n1)
 
 **II 1891** — Wykaz jezior. Raków już nie ma. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n130)
 
@@ -2849,6 +2879,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 364. [„Die Presse”, Toruń, nr 103, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) · DE  
    Wiadomość z Chojnic z 29 kwietnia: wyrok z 1 marca i decyzja Sądu Rzeszy. Miasto nazwano tu „Rastenburg”, ale nazwisko skazanego jest to samo co w gazecie z 5 III 1918. — Odczyt ze skanu · XII 2026
+
+365. [„Thorner Presse”, Toruń, nr 114, maj 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_114_154284/page/n1) · DE  
+   Wiadomość z Białego Boru z 12 maja: sprzedaż majątku Neufeld. — Odczyt ze skanu · XII 2026
+
+366. [„Thorner Presse”, nr 19, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_019_153474/page/n1) · DE  
+   S. 2, wiadomość z Białego Boru z 18 stycznia: śmierć dróżnika Hoppego przy budce Petersberg. — Odczyt ze skanu · XII 2026
+
+367. [„Thorner Presse”, nr 62, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2) · DE  
+   S. 3, wiadomość z Chojnic z 9 marca: wyrok na dawnego kasjera F. z Baldenburga. — Odczyt ze skanu · XII 2026
+
+368. [„Thorner Presse”, nr 225, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_225_153911/page/n2) · DE  
+   S. 3, wiadomość z Białego Boru z 21 września: ślub w urzędzie w Briesnitz, pan młody z Abbau Grabau. — Odczyt ze skanu · XII 2026
+
+369. [„Danziger Zeitung”, nr 5728, 24 X 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604086/page/n1) · DE  
+   Wiadomość z Człuchowa z 22 października: pożar w niedzielę podczas nabożeństwa. — Odczyt ze skanu · XII 2026
+
+370. [„Danziger Zeitung”, nr 5649, 8 IX 1869, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603988/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 września: „Maul- und Klauenseuche”, dziesięć miejscowości i jarmark w Brzeźnie. — Odczyt ze skanu · XII 2026
+
+371. [„Danziger Zeitung”, nr 9507, 30 XII 1875, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) · DE  
+   Uchwała sejmiku powiatu człuchowskiego o oddaniu części powiatu Pomorzu i głosy przeciw. W druku jest „im Reichtage”, najpewniej zamiast „im Kreistage”, w sejmiku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
