@@ -756,6 +756,10 @@ W szkole miejskiej działała kasa oszczędności, do której dzieci wpłacały
 
 Miasto odkryło, że ma jeziora. W 1909 roku przewodnik polecał trzy hotele. Łóżko kosztowało markę i dwadzieścia fenigów. „Las z dwóch stron dochodzi do miasta”, zachęcał. Można też było wynająć letnie mieszkanie w lesie. Gdzie? W dawnym foluszu. [77](https://dlibra.bibliotekaelblaska.pl//Content/18777/PDF%20czarno-bia%C5%82y/34503_cz-b_300.pdf) Najpewniej w tym samym, który w 1815 roku udawał Paryż. [31](https://www.digitale-sammlungen.de/de/view/bsb11038067?page=80) Miasto miało już wtedy własną gazetę, „Baldenburger Anzeiger”. Wychodziła od 1902 roku. [58](https://www.schlochau.de/kreis-schlochau/staedte/baldenburg)
 
+### Listonosz w stawie
+
+Pod koniec lipca 1909 roku listonosz, który rozwoził pocztę po wsiach, wjechał wozem do stawu miejskiego. Chciał umyć wóz. Nagle zapadł się razem z nim pod wodę. Ludzie przybiegli i go uratowali. Koń utonął. [386](https://pbc.gda.pl/dlibra/publication/edition/41920) Nazwiska listonosza gazeta nie podała.
+
 ### Nowy burmistrz i nowy rektor
 
 Na początku 1910 roku miasto szukało burmistrza. Dawało 2100 marek rocznie i jeszcze 800 na biuro, tyle samo co dawniej. Podania przyjmowano do 31 stycznia. [245](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_009_165034/page/n6) W kwietniu rada jednogłośnie wybrała Pagela z Białogardu. Pracował tam w sądzie jako oskarżyciel w drobniejszych sprawach. [246](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) W czerwcu dostał takie samo zajęcie przy sądzie w Białym Borze, obok urzędu burmistrza. [247](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n6)
@@ -1457,6 +1461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1907** — Rektor szkoły skazany za pieniądze ze szkolnej kasy oszczędności. [205](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599319/page/n1)
 
 **11 V 1909** — Upadłość mistrza budowlanego Bülowa. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6X4QB5CVAK5KB5WQHJFIZWUH5TEOSOSF?issuepage=26)
+
+**VII 1909** — Listonosz wjeżdża wozem do stawu, koń tonie. [386](https://pbc.gda.pl/dlibra/publication/edition/41920)
 
 **I 1910** — Robert Stelter kupuje Klein Wittfelde. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q222RQ5EQDEWUM5YPRFY763FHI3XCL5Y?issuepage=18)
 
@@ -2986,6 +2992,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 385. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 28900](https://www.deutsche-digitale-bibliothek.de/item/YR2HH4YMDYGNKLVUOUFXXLXQKWIS56QL) · DE  
    Dokument wielkiego mistrza, 1456 r., najpewniej 4 VIII: rycerz Dionysius von der Oesten i Conrad Glasenapp dostają na Białym Borze jeszcze 3500 florenów, do wcześniejszych 2500. — Opis w katalogu archiwum · XII 2026
+
+386. [„Konitzer Tageblatt”, Chojnice, nr 177, 31 VII 1909](https://pbc.gda.pl/dlibra/publication/edition/41920) · DE  
+   S. 3, wiadomość z Białego Boru z 28 lipca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
