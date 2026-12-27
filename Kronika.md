@@ -38,13 +38,13 @@ Początek przywileju w druku z 1921 roku. Wielki mistrz odnawia dokument, kt�
 
 Miasto dostało 150 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Sto z nich płaciło czynsz: pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) i dwie kury z każdej, na świętego Marcina. Dwanaście wolnych włók miał wójt, sześć proboszcz. Trzydzieści dwie były wspólne. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Trzy jeziora Krzyżacy zostawili sobie. Zrobili jednak wyjątek. Proboszcz, wójt i rada mogli mieć po jednej łódce i łowić małymi sieciami „na potrzeby swojego stołu”. Mieszczanie mogli zbierać w krzyżackich lasach leżące drewno, „jak daleko zdołają je przywieźć”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Trzy jeziora Krzyżacy zostawili sobie. Zrobili jednak wyjątek. Na jeziorze Bielsko i na najwyższym stawie młyńskim proboszcz, wójt i rada mogli mieć po jednej łódce i łowić małymi sieciami „na potrzeby swojego stołu”. Mieszczanie mogli zbierać w krzyżackich lasach leżące drewno, „jak daleko zdołają je przywieźć”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Była też łaźnia. Czynsz z niej dzielono na trzy części: dla Krzyżaków, wójta i miasta. Były ławy, na których sprzedawali piekarze, rzeźnicy i szewcy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Claws o dziwnym nazwisku
 
-W 1397 roku tutejszy urzędnik Heinrich Krischwitz był świadkiem założenia wsi Neufeld. To najpewniej dzisiejsze Trzebiele koło Brzeźnicy. Dostał ją człowiek zapisany jako Claws Czeensnyder, czyli „obcinacz palców u nóg”. Panske przypuszczał, że był to ktoś, kto usuwa odciski. Ziemia była licha. Przez siedem lat osadnicy nic nie płacili. Potem mieli dawać z łanu pół grzywny, dwie kury i trzy dni pracy. Zboża chciano od nich tylko korzec z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1397 roku tutejszy urzędnik Heinrich Krischwitz był świadkiem założenia wsi Neufeld. To najpewniej dzisiejsze Trzebiele koło Brzeźnicy. Dostał ją człowiek zapisany jako Claws Czeensnyder. Panske czytał to nazwisko jako „obcinacz palców u nóg” i przypuszczał, że był to ktoś, kto usuwa odciski. Ziemia była licha. Przez siedem lat osadnicy nic nie płacili. Potem mieli dawać z łanu pół grzywny, dwie kury i trzy dni pracy. Zboża chciano od nich tylko korzec z łanu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-153)
 
@@ -94,7 +94,7 @@ Szczecinecczanie zatrzymali posłańca, a prokuratora napadli w polu i odebra
 
 ### Dąb i miecze
 
-Granicy z księstwem słupskim pilnowały drzewa. Opis z 1438 roku, wypisany ze starszego dokumentu, prowadzi od sosny z wyciętym rogiem do drzewa, w którym wyrąbano miecz i tarczę. Dalej linia biegnie „do dębu przy Baldenburgu”, a stamtąd prosto do mieczy przy drodze do Bobolic. [26](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Granicy z księstwem słupskim pilnowały drzewa. Opis z 1438 roku, wypisany z głównego dokumentu, może starszego, prowadzi od sosny z wyciętym rogiem do drzewa, w którym wyrąbano miecz i tarczę. Dalej linia biegnie „do dębu przy Baldenburgu”, a stamtąd prosto do mieczy przy drodze do Bobolic. [26](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-178)
 
